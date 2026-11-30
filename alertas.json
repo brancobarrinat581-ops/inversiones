@@ -1,5 +1,5 @@
 {
- "ts": "2026-11-30T11:13:06.782Z",
+ "ts": "2026-11-30T14:13:40.294Z",
  "avisadas": [
   "reb-Tecnologia e IA-2026-10",
   "justo-UBER-70",
@@ -74,7 +74,8 @@
   "tesis-MCD-atencion-crecimiento",
   "tesis-VIST-atencion-balances",
   "mov-NU-2026-11-27",
-  "manual-2026-10-30-3"
+  "manual-2026-10-30-3",
+  "mov-MU-2026-11-30"
  ],
  "alertas": [
   {
@@ -108,6 +109,12 @@
    "texto": "Cotiza US$107.04 y la referencia con 20% de margen de seguridad es US$110.00. El objetivo promedio de los analistas es US$188.37944. Perfil Agresivo. Coinbase. Sus ingresos siguen al precio de las criptomonedas. Muy ciclica. Ojo: ya tenes IBIT, asi que se superpone."
   },
   {
+   "tipo": "movimiento",
+   "clave": "mov-MU-2026-11-30",
+   "titulo": "MU se movio +8.1% hoy",
+   "texto": "Tu posicion vale $943.500, arriba de lo habitual."
+  },
+  {
    "tipo": "manual",
    "clave": "manual-2026-10-30-3",
    "titulo": "Los fondos IOL llevan 31 dias sin actualizar",
@@ -117,31 +124,31 @@
    "tipo": "tesis",
    "clave": "tesis-META-atencion-balances",
    "titulo": "META: una señal para mirar",
-   "texto": "• Fallo los ultimos 2 balances seguidos Son $689.100 de tu cartera. Una sola señal puede ser un mal trimestre: mirala, no corras."
+   "texto": "• Fallo los ultimos 2 balances seguidos Son $691.500 de tu cartera. Una sola señal puede ser un mal trimestre: mirala, no corras."
   },
   {
    "tipo": "tesis",
    "clave": "tesis-MCD-atencion-crecimiento",
    "titulo": "MCD: una señal para mirar",
-   "texto": "• Ventas creciendo 1%, por debajo del 5% que le pedis a una madura Son $495.600 de tu cartera. Una sola señal puede ser un mal trimestre: mirala, no corras."
+   "texto": "• Ventas creciendo 1%, por debajo del 5% que le pedis a una madura Son $491.760 de tu cartera. Una sola señal puede ser un mal trimestre: mirala, no corras."
   },
   {
    "tipo": "tesis",
    "clave": "tesis-VIST-atencion-balances",
    "titulo": "VIST: una señal para mirar",
-   "texto": "• Fallo los ultimos 2 balances seguidos Son $380.400 de tu cartera. Una sola señal puede ser un mal trimestre: mirala, no corras."
+   "texto": "• Fallo los ultimos 2 balances seguidos Son $372.000 de tu cartera. Una sola señal puede ser un mal trimestre: mirala, no corras."
   },
   {
    "tipo": "rebalanceo",
    "clave": "reb-Nucleo-2026-11",
    "titulo": "Nucleo esta en 9.4% y tu objetivo es 20%",
-   "texto": "Son 1.226.902 pesos de diferencia."
+   "texto": "Son 1.226.998 pesos de diferencia."
   },
   {
    "tipo": "rebalanceo",
    "clave": "reb-Tecnologia e IA-2026-11",
-   "titulo": "Tecnologia e IA esta en 47.5% y tu objetivo es 35%",
-   "texto": "Son 1.451.681 pesos de diferencia."
+   "titulo": "Tecnologia e IA esta en 47.7% y tu objetivo es 35%",
+   "texto": "Son 1.464.995 pesos de diferencia."
   }
  ]
 }
