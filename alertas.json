@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-01T01:49:53.583Z",
+ "ts": "2026-12-01T03:46:36.807Z",
  "avisadas": [
   "reb-Tecnologia e IA-2026-10",
   "justo-UBER-70",
@@ -77,7 +77,11 @@
   "manual-2026-10-30-3",
   "mov-MU-2026-11-30",
   "mov-PANW-2026-11-30",
-  "justo-AMD-500"
+  "justo-AMD-500",
+  "mov-MU-2026-12-01",
+  "mov-PANW-2026-12-01",
+  "reb-Nucleo-2026-12",
+  "reb-Tecnologia e IA-2026-12"
  ],
  "alertas": [
   {
@@ -106,20 +110,20 @@
   },
   {
    "tipo": "movimiento",
-   "clave": "mov-MU-2026-11-30",
+   "clave": "mov-MU-2026-12-01",
    "titulo": "MU se movio +7.5% hoy",
    "texto": "Tu posicion vale $975.100, arriba de lo habitual."
   },
   {
    "tipo": "movimiento",
-   "clave": "mov-PANW-2026-11-30",
+   "clave": "mov-PANW-2026-12-01",
    "titulo": "PANW se movio +10.4% hoy",
    "texto": "Tu posicion vale $427.500, arriba de lo habitual."
   },
   {
    "tipo": "manual",
    "clave": "manual-2026-10-30-3",
-   "titulo": "Los fondos IOL llevan 31 dias sin actualizar",
+   "titulo": "Los fondos IOL llevan 32 dias sin actualizar",
    "texto": "El precio de IOLCAMA e IOLDOLD se carga a mano en precios-manuales.json y la ultima vez fue el 2026-10-30. Son $1.728.638 de tu cartera valuados con un precio viejo."
   },
   {
@@ -142,13 +146,13 @@
   },
   {
    "tipo": "rebalanceo",
-   "clave": "reb-Nucleo-2026-11",
+   "clave": "reb-Nucleo-2026-12",
    "titulo": "Nucleo esta en 9.4% y tu objetivo es 20%",
    "texto": "Son 1.238.042 pesos de diferencia."
   },
   {
    "tipo": "rebalanceo",
-   "clave": "reb-Tecnologia e IA-2026-11",
+   "clave": "reb-Tecnologia e IA-2026-12",
    "titulo": "Tecnologia e IA esta en 48.1% y tu objetivo es 35%",
    "texto": "Son 1.531.579 pesos de diferencia."
   }
