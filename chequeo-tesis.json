@@ -1,5 +1,5 @@
 {
- "ts": "2026-11-30T04:18:53.309Z",
+ "ts": "2026-12-01T00:10:20.494Z",
  "fuente": "Yahoo Finance via analysts.json",
  "posiciones": {
   "NVDA": {
@@ -137,6 +137,20 @@
    ],
    "margenHoy": 46.077
   },
+  "PANW": {
+   "tk": "PANW",
+   "perfil": "expansion",
+   "estado": "intacta",
+   "señales": [],
+   "ok": [
+    "crece 39%",
+    "margen 5%",
+    "genera US$ 4.5B de caja libre",
+    "deuda 9",
+    "4 de 4 balances superados"
+   ],
+   "margenHoy": 4.947
+  },
   "ADBE": {
    "tk": "ADBE",
    "perfil": "madura",
@@ -150,12 +164,6 @@
     "4 de 4 balances superados"
    ],
    "margenHoy": 36.323001999999995
-  },
-  "IBIT": {
-   "tk": "IBIT",
-   "perfil": "indice",
-   "sinChequeo": true,
-   "señales": []
   },
   "PAMP": {
    "tk": "PAMP",
@@ -171,19 +179,11 @@
    ],
    "margenHoy": 18.029
   },
-  "PANW": {
-   "tk": "PANW",
-   "perfil": "expansion",
-   "estado": "intacta",
-   "señales": [],
-   "ok": [
-    "crece 39%",
-    "margen 5%",
-    "genera US$ 4.5B de caja libre",
-    "deuda 9",
-    "4 de 4 balances superados"
-   ],
-   "margenHoy": 4.947
+  "IBIT": {
+   "tk": "IBIT",
+   "perfil": "indice",
+   "sinChequeo": true,
+   "señales": []
   },
   "VIST": {
    "tk": "VIST",
