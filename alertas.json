@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-01T21:05:53.340Z",
+ "ts": "2026-12-01T22:25:05.265Z",
  "avisadas": [
   "reb-Tecnologia e IA-2026-10",
   "justo-UBER-70",
@@ -89,7 +89,7 @@
    "tipo": "precio-justo",
    "clave": "justo-UBER-70",
    "titulo": "UBER esta en precio de compra",
-   "texto": "Cotiza US$65.97 y la referencia con 20% de margen de seguridad es US$70.00. El objetivo promedio de los analistas es US$98.16174. Movilidad y delivery, ya genera caja libre positiva."
+   "texto": "Cotiza US$65.96 y la referencia con 20% de margen de seguridad es US$70.00. El objetivo promedio de los analistas es US$98.16174. Movilidad y delivery, ya genera caja libre positiva."
   },
   {
    "tipo": "precio-justo",
@@ -101,7 +101,7 @@
    "tipo": "precio-justo",
    "clave": "justo-ORCL-110",
    "titulo": "ORCL esta en precio de compra",
-   "texto": "Cotiza US$109.18 y la referencia con 20% de margen de seguridad es US$110.00. El objetivo promedio de los analistas es US$236.184. Perfil Agresivo. Oracle. El caso tipico de apuesta: se endeudo fuerte para construir centros de datos de IA. Si los contratos se cumplen, la suba es grande; si no, queda con mucha deuda y poco crecimiento. Los fundamentos hoy no la respaldan, la tesis es la remontada."
+   "texto": "Cotiza US$109.23 y la referencia con 20% de margen de seguridad es US$110.00. El objetivo promedio de los analistas es US$236.184. Perfil Agresivo. Oracle. El caso tipico de apuesta: se endeudo fuerte para construir centros de datos de IA. Si los contratos se cumplen, la suba es grande; si no, queda con mucha deuda y poco crecimiento. Los fundamentos hoy no la respaldan, la tesis es la remontada."
   },
   {
    "tipo": "precio-justo",
@@ -116,6 +116,12 @@
    "texto": "Cotiza US$109.59 y la referencia con 20% de margen de seguridad es US$110.00. El objetivo promedio de los analistas es US$187.74055. Perfil Agresivo. Coinbase. Sus ingresos siguen al precio de las criptomonedas. Muy ciclica. Ojo: ya tenes IBIT, asi que se superpone."
   },
   {
+   "tipo": "movimiento",
+   "clave": "mov-ACN-2026-12-01",
+   "titulo": "ACN se movio -8.0% hoy",
+   "texto": "Tu posicion vale $518.635, abajo de lo habitual."
+  },
+  {
    "tipo": "manual",
    "clave": "manual-2026-10-30-3",
    "titulo": "Los fondos IOL llevan 32 dias sin actualizar",
@@ -125,31 +131,31 @@
    "tipo": "tesis",
    "clave": "tesis-META-atencion-balances",
    "titulo": "META: una señal para mirar",
-   "texto": "• Fallo los ultimos 2 balances seguidos Son $712.200 de tu cartera. Una sola señal puede ser un mal trimestre: mirala, no corras."
+   "texto": "• Fallo los ultimos 2 balances seguidos Son $711.900 de tu cartera. Una sola señal puede ser un mal trimestre: mirala, no corras."
   },
   {
    "tipo": "tesis",
    "clave": "tesis-MCD-atencion-crecimiento",
    "titulo": "MCD: una señal para mirar",
-   "texto": "• Ventas creciendo 1%, por debajo del 5% que le pedis a una madura Son $475.920 de tu cartera. Una sola señal puede ser un mal trimestre: mirala, no corras."
+   "texto": "• Ventas creciendo 1%, por debajo del 5% que le pedis a una madura Son $475.680 de tu cartera. Una sola señal puede ser un mal trimestre: mirala, no corras."
   },
   {
    "tipo": "tesis",
    "clave": "tesis-VIST-atencion-balances",
    "titulo": "VIST: una señal para mirar",
-   "texto": "• Fallo los ultimos 2 balances seguidos Son $372.000 de tu cartera. Una sola señal puede ser un mal trimestre: mirala, no corras."
+   "texto": "• Fallo los ultimos 2 balances seguidos Son $371.040 de tu cartera. Una sola señal puede ser un mal trimestre: mirala, no corras."
   },
   {
    "tipo": "rebalanceo",
    "clave": "reb-Nucleo-2026-12",
    "titulo": "Nucleo esta en 9.4% y tu objetivo es 20%",
-   "texto": "Son 1.240.789 pesos de diferencia."
+   "texto": "Son 1.235.623 pesos de diferencia."
   },
   {
    "tipo": "rebalanceo",
    "clave": "reb-Tecnologia e IA-2026-12",
-   "titulo": "Tecnologia e IA esta en 48.3% y tu objetivo es 35%",
-   "texto": "Son 1.557.067 pesos de diferencia."
+   "titulo": "Tecnologia e IA esta en 48.2% y tu objetivo es 35%",
+   "texto": "Son 1.539.483 pesos de diferencia."
   }
  ]
 }
