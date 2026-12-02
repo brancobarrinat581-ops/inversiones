@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-02T02:05:57.299Z",
+ "ts": "2026-12-02T05:36:12.893Z",
  "avisadas": [
   "reb-Tecnologia e IA-2026-10",
   "justo-UBER-70",
@@ -82,7 +82,8 @@
   "mov-PANW-2026-12-01",
   "reb-Nucleo-2026-12",
   "reb-Tecnologia e IA-2026-12",
-  "mov-ACN-2026-12-01"
+  "mov-ACN-2026-12-01",
+  "mov-ACN-2026-12-02"
  ],
  "alertas": [
   {
@@ -117,14 +118,14 @@
   },
   {
    "tipo": "movimiento",
-   "clave": "mov-ACN-2026-12-01",
+   "clave": "mov-ACN-2026-12-02",
    "titulo": "ACN se movio -8.0% hoy",
    "texto": "Tu posicion vale $518.635, abajo de lo habitual."
   },
   {
    "tipo": "manual",
    "clave": "manual-2026-10-30-3",
-   "titulo": "Los fondos IOL llevan 32 dias sin actualizar",
+   "titulo": "Los fondos IOL llevan 33 dias sin actualizar",
    "texto": "El precio de IOLCAMA e IOLDOLD se carga a mano en precios-manuales.json y la ultima vez fue el 2026-10-30. Son $1.728.638 de tu cartera valuados con un precio viejo."
   },
   {
