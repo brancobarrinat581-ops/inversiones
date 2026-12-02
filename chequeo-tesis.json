@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-01T17:31:37.755Z",
+ "ts": "2026-12-02T15:42:07.516Z",
  "fuente": "Yahoo Finance via analysts.json",
  "posiciones": {
   "NVDA": {
@@ -16,6 +16,12 @@
    ],
    "margenHoy": 66.082
   },
+  "SPY": {
+   "tk": "SPY",
+   "perfil": "indice",
+   "sinChequeo": true,
+   "señales": []
+  },
   "MSFT": {
    "tk": "MSFT",
    "perfil": "madura",
@@ -30,18 +36,6 @@
    ],
    "margenHoy": 47.104
   },
-  "SPY": {
-   "tk": "SPY",
-   "perfil": "indice",
-   "sinChequeo": true,
-   "señales": []
-  },
-  "PRMCAPB": {
-   "tk": "PRMCAPB",
-   "perfil": "indice",
-   "sinChequeo": true,
-   "señales": []
-  },
   "MU": {
    "tk": "MU",
    "perfil": "expansion",
@@ -55,6 +49,12 @@
     "4 de 4 balances superados"
    ],
    "margenHoy": 74.586
+  },
+  "PRMCAPB": {
+   "tk": "PRMCAPB",
+   "perfil": "indice",
+   "sinChequeo": true,
+   "señales": []
   },
   "NU": {
    "tk": "NU",
@@ -151,6 +151,12 @@
    ],
    "margenHoy": 4.947
   },
+  "IBIT": {
+   "tk": "IBIT",
+   "perfil": "indice",
+   "sinChequeo": true,
+   "señales": []
+  },
   "ADBE": {
    "tk": "ADBE",
    "perfil": "madura",
@@ -178,12 +184,6 @@
     "4 de 4 balances superados"
    ],
    "margenHoy": 18.029
-  },
-  "IBIT": {
-   "tk": "IBIT",
-   "perfil": "indice",
-   "sinChequeo": true,
-   "señales": []
   },
   "VIST": {
    "tk": "VIST",
