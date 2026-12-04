@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-03T20:15:36.663Z",
+ "ts": "2026-12-04T11:35:47.961Z",
  "fuente": "Yahoo Finance via analysts.json",
  "posiciones": {
   "NVDA": {
@@ -22,20 +22,6 @@
    "sinChequeo": true,
    "señales": []
   },
-  "MSFT": {
-   "tk": "MSFT",
-   "perfil": "madura",
-   "estado": "intacta",
-   "señales": [],
-   "ok": [
-    "crece 19%",
-    "margen 47%",
-    "genera US$ 3.0B de caja libre",
-    "deuda 28",
-    "4 de 4 balances superados"
-   ],
-   "margenHoy": 47.104
-  },
   "MU": {
    "tk": "MU",
    "perfil": "expansion",
@@ -49,6 +35,20 @@
     "4 de 4 balances superados"
    ],
    "margenHoy": 74.586
+  },
+  "MSFT": {
+   "tk": "MSFT",
+   "perfil": "madura",
+   "estado": "intacta",
+   "señales": [],
+   "ok": [
+    "crece 19%",
+    "margen 47%",
+    "genera US$ 3.0B de caja libre",
+    "deuda 28",
+    "4 de 4 balances superados"
+   ],
+   "margenHoy": 47.104
   },
   "PRMCAPB": {
    "tk": "PRMCAPB",
@@ -120,20 +120,6 @@
    ],
    "margenHoy": 7.422
   },
-  "PANW": {
-   "tk": "PANW",
-   "perfil": "expansion",
-   "estado": "intacta",
-   "señales": [],
-   "ok": [
-    "crece 39%",
-    "margen 5%",
-    "genera US$ 4.5B de caja libre",
-    "deuda 9",
-    "4 de 4 balances superados"
-   ],
-   "margenHoy": 4.947
-  },
   "MCD": {
    "tk": "MCD",
    "perfil": "madura",
@@ -150,6 +136,20 @@
     "4 de 4 balances superados"
    ],
    "margenHoy": 46.077
+  },
+  "PANW": {
+   "tk": "PANW",
+   "perfil": "expansion",
+   "estado": "intacta",
+   "señales": [],
+   "ok": [
+    "crece 39%",
+    "margen 5%",
+    "genera US$ 4.5B de caja libre",
+    "deuda 9",
+    "4 de 4 balances superados"
+   ],
+   "margenHoy": 4.947
   },
   "ADBE": {
    "tk": "ADBE",
@@ -203,20 +203,6 @@
    ],
    "margenHoy": 37.557998
   },
-  "GOOGL": {
-   "tk": "GOOGL",
-   "perfil": "expansion",
-   "estado": "intacta",
-   "señales": [],
-   "ok": [
-    "crece 25%",
-    "margen 33%",
-    "caja negativa pero creciendo: es inversion, no fuga",
-    "deuda 22",
-    "3 de 4 balances superados"
-   ],
-   "margenHoy": 33.321
-  },
   "NFLX": {
    "tk": "NFLX",
    "perfil": "madura",
@@ -230,6 +216,20 @@
     "3 de 4 balances superados"
    ],
    "margenHoy": 31.296000000000003
+  },
+  "GOOGL": {
+   "tk": "GOOGL",
+   "perfil": "expansion",
+   "estado": "intacta",
+   "señales": [],
+   "ok": [
+    "crece 25%",
+    "margen 33%",
+    "caja negativa pero creciendo: es inversion, no fuga",
+    "deuda 22",
+    "3 de 4 balances superados"
+   ],
+   "margenHoy": 33.321
   }
  }
 }
