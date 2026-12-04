@@ -1,7 +1,13 @@
 {
- "ts": "2026-12-04T11:35:47.961Z",
+ "ts": "2026-12-04T22:36:23.320Z",
  "fuente": "Yahoo Finance via analysts.json",
  "posiciones": {
+  "SPY": {
+   "tk": "SPY",
+   "perfil": "indice",
+   "sinChequeo": true,
+   "señales": []
+  },
   "NVDA": {
    "tk": "NVDA",
    "perfil": "expansion",
@@ -15,12 +21,6 @@
     "4 de 4 balances superados"
    ],
    "margenHoy": 66.082
-  },
-  "SPY": {
-   "tk": "SPY",
-   "perfil": "indice",
-   "sinChequeo": true,
-   "señales": []
   },
   "MU": {
    "tk": "MU",
@@ -106,20 +106,6 @@
    ],
    "margenHoy": 16.419001
   },
-  "MELI": {
-   "tk": "MELI",
-   "perfil": "expansion",
-   "estado": "intacta",
-   "señales": [],
-   "ok": [
-    "crece 45%",
-    "margen 7%",
-    "caja negativa pero creciendo: es inversion, no fuga",
-    "deuda 197",
-    "2 de 4 balances superados"
-   ],
-   "margenHoy": 7.422
-  },
   "MCD": {
    "tk": "MCD",
    "perfil": "madura",
@@ -136,6 +122,20 @@
     "4 de 4 balances superados"
    ],
    "margenHoy": 46.077
+  },
+  "MELI": {
+   "tk": "MELI",
+   "perfil": "expansion",
+   "estado": "intacta",
+   "señales": [],
+   "ok": [
+    "crece 45%",
+    "margen 7%",
+    "caja negativa pero creciendo: es inversion, no fuga",
+    "deuda 197",
+    "2 de 4 balances superados"
+   ],
+   "margenHoy": 7.422
   },
   "PANW": {
    "tk": "PANW",
@@ -179,12 +179,6 @@
    ],
    "margenHoy": 18.029
   },
-  "IBIT": {
-   "tk": "IBIT",
-   "perfil": "indice",
-   "sinChequeo": true,
-   "señales": []
-  },
   "VIST": {
    "tk": "VIST",
    "perfil": "expansion",
@@ -202,6 +196,12 @@
     "deuda 99"
    ],
    "margenHoy": 37.557998
+  },
+  "IBIT": {
+   "tk": "IBIT",
+   "perfil": "indice",
+   "sinChequeo": true,
+   "señales": []
   },
   "NFLX": {
    "tk": "NFLX",
