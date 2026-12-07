@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-05T02:57:00.928Z",
+ "ts": "2026-12-07T11:05:58.560Z",
  "avisadas": [
   "reb-Tecnologia e IA-2026-10",
   "justo-UBER-70",
@@ -88,7 +88,9 @@
   "mov-IBIT-2026-12-03",
   "mov-PANW-2026-12-04",
   "mov-IBIT-2026-12-04",
-  "mov-NVDA-2026-12-04"
+  "mov-NVDA-2026-12-04",
+  "mov-NVDA-2026-12-07",
+  "bal-ADBE-2026-12-09"
  ],
  "alertas": [
   {
@@ -116,40 +118,34 @@
    "texto": "Cotiza US$451.14 y la referencia con 20% de margen de seguridad es US$500.00. El objetivo promedio de los analistas es US$646.82446. Perfil Agresivo. AMD. El competidor de Nvidia en chips de IA. Si gana participacion, el salto es grande; si no, queda segunda."
   },
   {
-   "tipo": "precio-justo",
-   "clave": "justo-COIN-110",
-   "titulo": "COIN esta en precio de compra",
-   "texto": "Cotiza US$91.32 y la referencia con 20% de margen de seguridad es US$110.00. El objetivo promedio de los analistas es US$187.74055. Perfil Agresivo. Coinbase. Sus ingresos siguen al precio de las criptomonedas. Muy ciclica. Ojo: ya tenes IBIT, asi que se superpone."
+   "tipo": "movimiento",
+   "clave": "mov-NVDA-2026-12-07",
+   "titulo": "NVDA se movio -7.5% hoy",
+   "texto": "Tu posicion vale $1.046.480, abajo de lo habitual."
   },
   {
-   "tipo": "movimiento",
-   "clave": "mov-NVDA-2026-12-04",
-   "titulo": "NVDA se movio -7.6% hoy",
-   "texto": "Tu posicion vale $1.045.450, abajo de lo habitual."
-  },
-  {
-   "tipo": "movimiento",
-   "clave": "mov-IBIT-2026-12-04",
-   "titulo": "IBIT se movio -7.5% hoy",
-   "texto": "Tu posicion vale $336.700, abajo de lo habitual."
+   "tipo": "balance",
+   "clave": "bal-ADBE-2026-12-09",
+   "titulo": "ADBE presenta balance en 2 dias",
+   "texto": "Presenta balance el 2026-12-09. Lo tenes en cartera."
   },
   {
    "tipo": "manual",
    "clave": "manual-2026-10-30-3",
-   "titulo": "Los fondos IOL llevan 35 dias sin actualizar",
+   "titulo": "Los fondos IOL llevan 38 dias sin actualizar",
    "texto": "El precio de IOLCAMA e IOLDOLD se carga a mano en precios-manuales.json y la ultima vez fue el 2026-10-30. Son $1.728.638 de tu cartera valuados con un precio viejo."
   },
   {
    "tipo": "tesis",
    "clave": "tesis-META-atencion-balances",
    "titulo": "META: una señal para mirar",
-   "texto": "• Fallo los ultimos 2 balances seguidos Son $686.100 de tu cartera. Una sola señal puede ser un mal trimestre: mirala, no corras."
+   "texto": "• Fallo los ultimos 2 balances seguidos Son $685.500 de tu cartera. Una sola señal puede ser un mal trimestre: mirala, no corras."
   },
   {
    "tipo": "tesis",
    "clave": "tesis-MCD-atencion-crecimiento",
    "titulo": "MCD: una señal para mirar",
-   "texto": "• Ventas creciendo 1%, por debajo del 5% que le pedis a una madura Son $498.240 de tu cartera. Una sola señal puede ser un mal trimestre: mirala, no corras."
+   "texto": "• Ventas creciendo 1%, por debajo del 5% que le pedis a una madura Son $497.520 de tu cartera. Una sola señal puede ser un mal trimestre: mirala, no corras."
   },
   {
    "tipo": "tesis",
@@ -161,13 +157,13 @@
    "tipo": "rebalanceo",
    "clave": "reb-Nucleo-2026-12",
    "titulo": "Nucleo esta en 9.5% y tu objetivo es 20%",
-   "texto": "Son 1.195.549 pesos de diferencia."
+   "texto": "Son 1.192.292 pesos de diferencia."
   },
   {
    "tipo": "rebalanceo",
    "clave": "reb-Tecnologia e IA-2026-12",
-   "titulo": "Tecnologia e IA esta en 48.6% y tu objetivo es 35%",
-   "texto": "Son 1.555.142 pesos de diferencia."
+   "titulo": "Tecnologia e IA esta en 48.5% y tu objetivo es 35%",
+   "texto": "Son 1.543.865 pesos de diferencia."
   }
  ]
 }
