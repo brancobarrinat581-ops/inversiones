@@ -1,9 +1,29 @@
 {
- "ts": "2026-12-07T09:56:57.947Z",
+ "ts": "2026-12-08T00:36:48.147Z",
  "fuente": "Yahoo Finance via analysts.json",
  "posiciones": {
   "SPY": {
    "tk": "SPY",
+   "perfil": "indice",
+   "sinChequeo": true,
+   "señales": []
+  },
+  "MSFT": {
+   "tk": "MSFT",
+   "perfil": "madura",
+   "estado": "intacta",
+   "señales": [],
+   "ok": [
+    "crece 19%",
+    "margen 47%",
+    "genera US$ 3.0B de caja libre",
+    "deuda 28",
+    "4 de 4 balances superados"
+   ],
+   "margenHoy": 47.104
+  },
+  "PRMCAPB": {
+   "tk": "PRMCAPB",
    "perfil": "indice",
    "sinChequeo": true,
    "señales": []
@@ -36,43 +56,11 @@
    ],
    "margenHoy": 74.586
   },
-  "MSFT": {
-   "tk": "MSFT",
-   "perfil": "madura",
-   "estado": "intacta",
-   "señales": [],
-   "ok": [
-    "crece 19%",
-    "margen 47%",
-    "genera US$ 3.0B de caja libre",
-    "deuda 28",
-    "4 de 4 balances superados"
-   ],
-   "margenHoy": 47.104
-  },
-  "PRMCAPB": {
-   "tk": "PRMCAPB",
-   "perfil": "indice",
-   "sinChequeo": true,
-   "señales": []
-  },
   "IOLDOLD": {
    "tk": "IOLDOLD",
    "perfil": "indice",
    "sinChequeo": true,
    "señales": []
-  },
-  "NU": {
-   "tk": "NU",
-   "perfil": "expansion",
-   "estado": "intacta",
-   "señales": [],
-   "ok": [
-    "crece 34%",
-    "margen 51%",
-    "2 de 4 balances superados"
-   ],
-   "margenHoy": 50.895999999999994
   },
   "META": {
    "tk": "META",
@@ -91,6 +79,18 @@
     "deuda 42"
    ],
    "margenHoy": 37.777
+  },
+  "NU": {
+   "tk": "NU",
+   "perfil": "expansion",
+   "estado": "intacta",
+   "señales": [],
+   "ok": [
+    "crece 34%",
+    "margen 51%",
+    "2 de 4 balances superados"
+   ],
+   "margenHoy": 50.895999999999994
   },
   "ACN": {
    "tk": "ACN",
