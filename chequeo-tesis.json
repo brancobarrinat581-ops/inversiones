@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-09T12:57:57.648Z",
+ "ts": "2026-12-10T05:48:20.939Z",
  "fuente": "Yahoo Finance via analysts.json",
  "posiciones": {
   "SPY": {
@@ -22,6 +22,20 @@
    ],
    "margenHoy": 47.104
   },
+  "MU": {
+   "tk": "MU",
+   "perfil": "expansion",
+   "estado": "intacta",
+   "señales": [],
+   "ok": [
+    "crece 379%",
+    "margen 75%",
+    "genera US$ 29.1B de caja libre",
+    "deuda 4",
+    "4 de 4 balances superados"
+   ],
+   "margenHoy": 74.586
+  },
   "PRMCAPB": {
    "tk": "PRMCAPB",
    "perfil": "indice",
@@ -42,19 +56,17 @@
    ],
    "margenHoy": 66.082
   },
-  "MU": {
-   "tk": "MU",
+  "NU": {
+   "tk": "NU",
    "perfil": "expansion",
    "estado": "intacta",
    "señales": [],
    "ok": [
-    "crece 379%",
-    "margen 75%",
-    "genera US$ 29.1B de caja libre",
-    "deuda 4",
-    "4 de 4 balances superados"
+    "crece 34%",
+    "margen 51%",
+    "2 de 4 balances superados"
    ],
-   "margenHoy": 74.586
+   "margenHoy": 50.895999999999994
   },
   "IOLDOLD": {
    "tk": "IOLDOLD",
@@ -79,18 +91,6 @@
     "deuda 42"
    ],
    "margenHoy": 37.777
-  },
-  "NU": {
-   "tk": "NU",
-   "perfil": "expansion",
-   "estado": "intacta",
-   "señales": [],
-   "ok": [
-    "crece 34%",
-    "margen 51%",
-    "2 de 4 balances superados"
-   ],
-   "margenHoy": 50.895999999999994
   },
   "ACN": {
    "tk": "ACN",
@@ -151,20 +151,6 @@
    ],
    "margenHoy": 4.947
   },
-  "ADBE": {
-   "tk": "ADBE",
-   "perfil": "madura",
-   "estado": "intacta",
-   "señales": [],
-   "ok": [
-    "crece 13%",
-    "margen 36%",
-    "genera US$ 9.3B de caja libre",
-    "deuda 58",
-    "4 de 4 balances superados"
-   ],
-   "margenHoy": 36.323001999999995
-  },
   "PAMP": {
    "tk": "PAMP",
    "perfil": "expansion",
@@ -178,6 +164,20 @@
     "4 de 4 balances superados"
    ],
    "margenHoy": 18.029
+  },
+  "ADBE": {
+   "tk": "ADBE",
+   "perfil": "madura",
+   "estado": "intacta",
+   "señales": [],
+   "ok": [
+    "crece 13%",
+    "margen 36%",
+    "genera US$ 9.3B de caja libre",
+    "deuda 58",
+    "4 de 4 balances superados"
+   ],
+   "margenHoy": 36.323001999999995
   },
   "VIST": {
    "tk": "VIST",
