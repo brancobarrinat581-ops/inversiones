@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-10T02:53:56.569Z",
+ "ts": "2026-12-10T04:02:36.637Z",
  "avisadas": [
   "reb-Tecnologia e IA-2026-10",
   "justo-UBER-70",
@@ -97,7 +97,9 @@
   "mov-MU-2026-12-09",
   "manual-2026-10-30-4",
   "mov-NU-2026-12-09",
-  "mov-IBIT-2026-12-09"
+  "mov-IBIT-2026-12-09",
+  "mov-MU-2026-12-10",
+  "mov-NU-2026-12-10"
  ],
  "alertas": [
   {
@@ -126,26 +128,20 @@
   },
   {
    "tipo": "movimiento",
-   "clave": "mov-MU-2026-12-09",
+   "clave": "mov-MU-2026-12-10",
    "titulo": "MU se movio +7.8% hoy",
    "texto": "Tu posicion vale $1.021.600, arriba de lo habitual."
   },
   {
    "tipo": "movimiento",
-   "clave": "mov-NU-2026-12-09",
+   "clave": "mov-NU-2026-12-10",
    "titulo": "NU se movio +8.1% hoy",
    "texto": "Tu posicion vale $761.790, arriba de lo habitual."
   },
   {
-   "tipo": "balance",
-   "clave": "bal-ADBE-2026-12-09",
-   "titulo": "ADBE presenta balance hoy",
-   "texto": "Presenta balance el 2026-12-09. Lo tenes en cartera."
-  },
-  {
    "tipo": "manual",
    "clave": "manual-2026-10-30-4",
-   "titulo": "Los fondos IOL llevan 40 dias sin actualizar",
+   "titulo": "Los fondos IOL llevan 41 dias sin actualizar",
    "texto": "El precio de IOLCAMA e IOLDOLD se carga a mano en precios-manuales.json y la ultima vez fue el 2026-10-30. Son $1.728.638 de tu cartera valuados con un precio viejo."
   },
   {
