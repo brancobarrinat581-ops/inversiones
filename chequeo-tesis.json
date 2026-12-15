@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-14T02:32:46.251Z",
+ "ts": "2026-12-15T08:45:38.173Z",
  "fuente": "Yahoo Finance via analysts.json",
  "posiciones": {
   "MU": {
@@ -56,6 +56,18 @@
    ],
    "margenHoy": 66.082
   },
+  "NU": {
+   "tk": "NU",
+   "perfil": "expansion",
+   "estado": "intacta",
+   "señales": [],
+   "ok": [
+    "crece 34%",
+    "margen 51%",
+    "2 de 4 balances superados"
+   ],
+   "margenHoy": 50.895999999999994
+  },
   "META": {
    "tk": "META",
    "perfil": "madura",
@@ -73,18 +85,6 @@
     "deuda 42"
    ],
    "margenHoy": 37.777
-  },
-  "NU": {
-   "tk": "NU",
-   "perfil": "expansion",
-   "estado": "intacta",
-   "señales": [],
-   "ok": [
-    "crece 34%",
-    "margen 51%",
-    "2 de 4 balances superados"
-   ],
-   "margenHoy": 50.895999999999994
   },
   "IOLDOLD": {
    "tk": "IOLDOLD",
