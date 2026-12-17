@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-17T01:49:16.520Z",
+ "ts": "2026-12-17T08:08:41.907Z",
  "avisadas": [
   "reb-Tecnologia e IA-2026-10",
   "justo-UBER-70",
@@ -106,7 +106,9 @@
   "bal-ACN-2026-12-17",
   "mov-ACN-2026-12-15",
   "justo-COIN-85",
-  "mov-MU-2026-12-16"
+  "mov-MU-2026-12-16",
+  "justo-JPM-297",
+  "mov-MU-2026-12-17"
  ],
  "alertas": [
   {
@@ -117,9 +119,9 @@
   },
   {
    "tipo": "precio-justo",
-   "clave": "justo-JPM-298",
+   "clave": "justo-JPM-297",
    "titulo": "JPM esta en precio de compra",
-   "texto": "Cotiza US$292.01 y la referencia con 20% de margen de seguridad es US$298.33. El objetivo promedio de los analistas es US$372.91666. Perfil Moderado. JPMorgan. El banco mas solido de Estados Unidos. Le va bien con tasas altas, sufre si hay recesion."
+   "texto": "Cotiza US$292.01 y la referencia con 20% de margen de seguridad es US$297.47. El objetivo promedio de los analistas es US$371.83334. Perfil Moderado. JPMorgan. El banco mas solido de Estados Unidos. Le va bien con tasas altas, sufre si hay recesion."
   },
   {
    "tipo": "precio-justo",
@@ -129,26 +131,26 @@
   },
   {
    "tipo": "movimiento",
-   "clave": "mov-MU-2026-12-16",
+   "clave": "mov-MU-2026-12-17",
    "titulo": "MU se movio +7.4% hoy",
    "texto": "Tu posicion vale $1.128.000, arriba de lo habitual."
   },
   {
    "tipo": "balance",
    "clave": "bal-MU-2026-12-17",
-   "titulo": "MU presenta balance mañana",
+   "titulo": "MU presenta balance hoy",
    "texto": "Presenta balance el 2026-12-17. Lo tenes en cartera."
   },
   {
    "tipo": "balance",
    "clave": "bal-ACN-2026-12-17",
-   "titulo": "ACN presenta balance mañana",
+   "titulo": "ACN presenta balance hoy",
    "texto": "Presenta balance el 2026-12-17. Lo tenes en cartera."
   },
   {
    "tipo": "manual",
    "clave": "manual-2026-10-30-4",
-   "titulo": "Los fondos IOL llevan 47 dias sin actualizar",
+   "titulo": "Los fondos IOL llevan 48 dias sin actualizar",
    "texto": "El precio de IOLCAMA e IOLDOLD se carga a mano en precios-manuales.json y la ultima vez fue el 2026-10-30. Son $1.728.638 de tu cartera valuados con un precio viejo."
   },
   {
