@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-16T20:22:44.087Z",
+ "ts": "2026-12-17T03:20:14.242Z",
  "fuente": "Yahoo Finance via analysts.json",
  "posiciones": {
   "MU": {
@@ -123,20 +123,6 @@
    ],
    "margenHoy": 46.077
   },
-  "MELI": {
-   "tk": "MELI",
-   "perfil": "expansion",
-   "estado": "intacta",
-   "señales": [],
-   "ok": [
-    "crece 45%",
-    "margen 7%",
-    "caja negativa pero creciendo: es inversion, no fuga",
-    "deuda 197",
-    "2 de 4 balances superados"
-   ],
-   "margenHoy": 7.422
-  },
   "PANW": {
    "tk": "PANW",
    "perfil": "expansion",
@@ -150,6 +136,20 @@
     "4 de 4 balances superados"
    ],
    "margenHoy": 4.947
+  },
+  "MELI": {
+   "tk": "MELI",
+   "perfil": "expansion",
+   "estado": "intacta",
+   "señales": [],
+   "ok": [
+    "crece 45%",
+    "margen 7%",
+    "caja negativa pero creciendo: es inversion, no fuga",
+    "deuda 197",
+    "2 de 4 balances superados"
+   ],
+   "margenHoy": 7.422
   },
   "PAMP": {
    "tk": "PAMP",
