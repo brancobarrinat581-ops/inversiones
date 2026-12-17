@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-17T03:20:14.242Z",
+ "ts": "2026-12-17T17:15:58.241Z",
  "fuente": "Yahoo Finance via analysts.json",
  "posiciones": {
   "MU": {
@@ -22,6 +22,20 @@
    "sinChequeo": true,
    "señales": []
   },
+  "NVDA": {
+   "tk": "NVDA",
+   "perfil": "expansion",
+   "estado": "intacta",
+   "señales": [],
+   "ok": [
+    "crece 103%",
+    "margen 66%",
+    "genera US$ 77.3B de caja libre",
+    "deuda 15",
+    "4 de 4 balances superados"
+   ],
+   "margenHoy": 66.082
+  },
   "PRMCAPB": {
    "tk": "PRMCAPB",
    "perfil": "indice",
@@ -41,20 +55,6 @@
     "4 de 4 balances superados"
    ],
    "margenHoy": 47.104
-  },
-  "NVDA": {
-   "tk": "NVDA",
-   "perfil": "expansion",
-   "estado": "intacta",
-   "señales": [],
-   "ok": [
-    "crece 103%",
-    "margen 66%",
-    "genera US$ 77.3B de caja libre",
-    "deuda 15",
-    "4 de 4 balances superados"
-   ],
-   "margenHoy": 66.082
   },
   "META": {
    "tk": "META",
@@ -123,20 +123,6 @@
    ],
    "margenHoy": 46.077
   },
-  "PANW": {
-   "tk": "PANW",
-   "perfil": "expansion",
-   "estado": "intacta",
-   "señales": [],
-   "ok": [
-    "crece 39%",
-    "margen 5%",
-    "genera US$ 4.5B de caja libre",
-    "deuda 9",
-    "4 de 4 balances superados"
-   ],
-   "margenHoy": 4.947
-  },
   "MELI": {
    "tk": "MELI",
    "perfil": "expansion",
@@ -150,6 +136,20 @@
     "2 de 4 balances superados"
    ],
    "margenHoy": 7.422
+  },
+  "PANW": {
+   "tk": "PANW",
+   "perfil": "expansion",
+   "estado": "intacta",
+   "señales": [],
+   "ok": [
+    "crece 39%",
+    "margen 5%",
+    "genera US$ 4.5B de caja libre",
+    "deuda 9",
+    "4 de 4 balances superados"
+   ],
+   "margenHoy": 4.947
   },
   "PAMP": {
    "tk": "PAMP",
