@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-17T17:15:58.241Z",
+ "ts": "2026-12-17T22:54:37.714Z",
  "fuente": "Yahoo Finance via analysts.json",
  "posiciones": {
   "MU": {
@@ -106,6 +106,20 @@
    ],
    "margenHoy": 16.419001
   },
+  "PANW": {
+   "tk": "PANW",
+   "perfil": "expansion",
+   "estado": "intacta",
+   "señales": [],
+   "ok": [
+    "crece 39%",
+    "margen 5%",
+    "genera US$ 4.5B de caja libre",
+    "deuda 9",
+    "4 de 4 balances superados"
+   ],
+   "margenHoy": 4.947
+  },
   "MCD": {
    "tk": "MCD",
    "perfil": "madura",
@@ -136,20 +150,6 @@
     "2 de 4 balances superados"
    ],
    "margenHoy": 7.422
-  },
-  "PANW": {
-   "tk": "PANW",
-   "perfil": "expansion",
-   "estado": "intacta",
-   "señales": [],
-   "ok": [
-    "crece 39%",
-    "margen 5%",
-    "genera US$ 4.5B de caja libre",
-    "deuda 9",
-    "4 de 4 balances superados"
-   ],
-   "margenHoy": 4.947
   },
   "PAMP": {
    "tk": "PAMP",
