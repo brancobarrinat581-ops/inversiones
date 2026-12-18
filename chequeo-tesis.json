@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-18T02:29:37.788Z",
+ "ts": "2026-12-18T16:51:51.625Z",
  "fuente": "Yahoo Finance via analysts.json",
  "posiciones": {
   "MU": {
@@ -36,12 +36,6 @@
    ],
    "margenHoy": 66.082
   },
-  "PRMCAPB": {
-   "tk": "PRMCAPB",
-   "perfil": "indice",
-   "sinChequeo": true,
-   "señales": []
-  },
   "MSFT": {
    "tk": "MSFT",
    "perfil": "madura",
@@ -55,6 +49,12 @@
     "4 de 4 balances superados"
    ],
    "margenHoy": 47.104
+  },
+  "PRMCAPB": {
+   "tk": "PRMCAPB",
+   "perfil": "indice",
+   "sinChequeo": true,
+   "señales": []
   },
   "META": {
    "tk": "META",
