@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-18T00:45:23.092Z",
+ "ts": "2026-12-18T07:51:05.954Z",
  "avisadas": [
   "reb-Tecnologia e IA-2026-10",
   "justo-UBER-70",
@@ -109,7 +109,8 @@
   "mov-MU-2026-12-16",
   "justo-JPM-297",
   "mov-MU-2026-12-17",
-  "mov-NVDA-2026-12-17"
+  "mov-NVDA-2026-12-17",
+  "mov-NVDA-2026-12-18"
  ],
  "alertas": [
   {
@@ -120,26 +121,14 @@
   },
   {
    "tipo": "movimiento",
-   "clave": "mov-NVDA-2026-12-17",
+   "clave": "mov-NVDA-2026-12-18",
    "titulo": "NVDA se movio +11.1% hoy",
    "texto": "Tu posicion vale $1.033.090, arriba de lo habitual."
   },
   {
-   "tipo": "balance",
-   "clave": "bal-MU-2026-12-17",
-   "titulo": "MU presenta balance hoy",
-   "texto": "Presenta balance el 2026-12-17. Lo tenes en cartera."
-  },
-  {
-   "tipo": "balance",
-   "clave": "bal-ACN-2026-12-17",
-   "titulo": "ACN presenta balance hoy",
-   "texto": "Presenta balance el 2026-12-17. Lo tenes en cartera."
-  },
-  {
    "tipo": "manual",
    "clave": "manual-2026-10-30-4",
-   "titulo": "Los fondos IOL llevan 48 dias sin actualizar",
+   "titulo": "Los fondos IOL llevan 49 dias sin actualizar",
    "texto": "El precio de IOLCAMA e IOLDOLD se carga a mano en precios-manuales.json y la ultima vez fue el 2026-10-30. Son $1.728.638 de tu cartera valuados con un precio viejo."
   },
   {
