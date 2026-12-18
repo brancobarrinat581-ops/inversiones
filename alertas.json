@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-18T15:30:25.010Z",
+ "ts": "2026-12-18T15:41:00.811Z",
  "avisadas": [
   "reb-Tecnologia e IA-2026-10",
   "justo-UBER-70",
@@ -111,26 +111,33 @@
   "mov-MU-2026-12-17",
   "mov-NVDA-2026-12-17",
   "mov-NVDA-2026-12-18",
-  "mov-MU-2026-12-18"
+  "mov-MU-2026-12-18",
+  "mov-PANW-2026-12-18"
  ],
  "alertas": [
   {
    "tipo": "precio-justo",
    "clave": "justo-GOOGL-300",
    "titulo": "GOOGL esta en precio de compra",
-   "texto": "Cotiza US$279.33 y la referencia con 20% de margen de seguridad es US$300.00. El objetivo promedio de los analistas es US$391.43307. Perfil Moderado. Alphabet. Publicidad que genera mucha caja, mas la nube y la apuesta a IA. La causa antimonopolio es el riesgo a seguir."
+   "texto": "Cotiza US$278.76 y la referencia con 20% de margen de seguridad es US$300.00. El objetivo promedio de los analistas es US$391.43307. Perfil Moderado. Alphabet. Publicidad que genera mucha caja, mas la nube y la apuesta a IA. La causa antimonopolio es el riesgo a seguir."
   },
   {
    "tipo": "precio-justo",
    "clave": "justo-AMD-500",
    "titulo": "AMD esta en precio de compra",
-   "texto": "Cotiza US$498.82 y la referencia con 20% de margen de seguridad es US$500.00. El objetivo promedio de los analistas es US$643.1306. Perfil Agresivo. AMD. El competidor de Nvidia en chips de IA. Si gana participacion, el salto es grande; si no, queda segunda."
+   "texto": "Cotiza US$499.73 y la referencia con 20% de margen de seguridad es US$500.00. El objetivo promedio de los analistas es US$643.1306. Perfil Agresivo. AMD. El competidor de Nvidia en chips de IA. Si gana participacion, el salto es grande; si no, queda segunda."
   },
   {
    "tipo": "movimiento",
    "clave": "mov-MU-2026-12-18",
-   "titulo": "MU se movio -9.0% hoy",
-   "texto": "Tu posicion vale $1.081.100, abajo de lo habitual."
+   "titulo": "MU se movio -9.5% hoy",
+   "texto": "Tu posicion vale $1.076.000, abajo de lo habitual."
+  },
+  {
+   "tipo": "movimiento",
+   "clave": "mov-PANW-2026-12-18",
+   "titulo": "PANW se movio +7.0% hoy",
+   "texto": "Tu posicion vale $521.700, arriba de lo habitual."
   },
   {
    "tipo": "manual",
@@ -142,31 +149,31 @@
    "tipo": "tesis",
    "clave": "tesis-META-atencion-balances",
    "titulo": "META: una señal para mirar",
-   "texto": "• Fallo los ultimos 2 balances seguidos Son $778.500 de tu cartera. Una sola señal puede ser un mal trimestre: mirala, no corras."
+   "texto": "• Fallo los ultimos 2 balances seguidos Son $779.625 de tu cartera. Una sola señal puede ser un mal trimestre: mirala, no corras."
   },
   {
    "tipo": "tesis",
    "clave": "tesis-MCD-atencion-crecimiento",
    "titulo": "MCD: una señal para mirar",
-   "texto": "• Ventas creciendo 1%, por debajo del 5% que le pedis a una madura Son $490.800 de tu cartera. Una sola señal puede ser un mal trimestre: mirala, no corras."
+   "texto": "• Ventas creciendo 1%, por debajo del 5% que le pedis a una madura Son $492.000 de tu cartera. Una sola señal puede ser un mal trimestre: mirala, no corras."
   },
   {
    "tipo": "tesis",
    "clave": "tesis-VIST-atencion-balances",
    "titulo": "VIST: una señal para mirar",
-   "texto": "• Fallo los ultimos 2 balances seguidos Son $357.600 de tu cartera. Una sola señal puede ser un mal trimestre: mirala, no corras."
+   "texto": "• Fallo los ultimos 2 balances seguidos Son $357.360 de tu cartera. Una sola señal puede ser un mal trimestre: mirala, no corras."
   },
   {
    "tipo": "rebalanceo",
    "clave": "reb-Nucleo-2026-12",
    "titulo": "Nucleo esta en 9.3% y tu objetivo es 20%",
-   "texto": "Son 1.224.987 pesos de diferencia."
+   "texto": "Son 1.224.530 pesos de diferencia."
   },
   {
    "tipo": "rebalanceo",
    "clave": "reb-Tecnologia e IA-2026-12",
    "titulo": "Tecnologia e IA esta en 48.5% y tu objetivo es 35%",
-   "texto": "Son 1.550.500 pesos de diferencia."
+   "texto": "Son 1.552.538 pesos de diferencia."
   }
  ]
 }
