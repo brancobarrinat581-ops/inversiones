@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-19T02:18:45.928Z",
+ "ts": "2026-12-19T15:58:26.324Z",
  "fuente": "Yahoo Finance via analysts.json",
  "posiciones": {
   "MU": {
@@ -8,13 +8,13 @@
    "estado": "intacta",
    "señales": [],
    "ok": [
-    "crece 379%",
-    "margen 75%",
-    "genera US$ 29.1B de caja libre",
-    "deuda 4",
+    "crece 366%",
+    "margen 80%",
+    "genera US$ 43.8B de caja libre",
+    "deuda 3",
     "4 de 4 balances superados"
    ],
-   "margenHoy": 74.586
+   "margenHoy": 79.69500000000001
   },
   "SPY": {
    "tk": "SPY",
@@ -95,16 +95,20 @@
   "ACN": {
    "tk": "ACN",
    "perfil": "madura",
-   "estado": "intacta",
-   "señales": [],
+   "estado": "atencion",
+   "señales": [
+    {
+     "clave": "crecimiento",
+     "texto": "Ventas creciendo 4%, por debajo del 5% que le pedis a una madura"
+    }
+   ],
    "ok": [
-    "crece 6%",
     "margen 16%",
-    "genera US$ 10.7B de caja libre",
-    "deuda 40",
+    "genera US$ 9.5B de caja libre",
+    "deuda 43",
     "4 de 4 balances superados"
    ],
-   "margenHoy": 16.419001
+   "margenHoy": 16.476
   },
   "PANW": {
    "tk": "PANW",
