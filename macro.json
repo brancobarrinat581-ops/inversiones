@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-19T22:17:13.146Z",
+ "ts": "2026-12-20T01:59:48.146Z",
  "fuente": "BCRA (api.bcra.gob.ar)",
  "inflacionMensual": {
   "valor": 1.5,
@@ -27,7 +27,7 @@
  },
  "inflacion12m": 31.9,
  "ultimoIntento": {
-  "ts": "2026-12-19T22:17:13.146Z",
+  "ts": "2026-12-20T01:59:48.146Z",
   "ok": true
  },
  "_ayuda": "Lo completa scripts/macro.js en cada corrida del analisis. Si el BCRA no responde, se conserva lo ultimo que vino."
