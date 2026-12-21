@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-19T00:39:06.446Z",
+ "ts": "2026-12-21T08:31:03.539Z",
  "avisadas": [
   "reb-Tecnologia e IA-2026-10",
   "justo-UBER-70",
@@ -113,7 +113,9 @@
   "mov-NVDA-2026-12-18",
   "mov-MU-2026-12-18",
   "mov-PANW-2026-12-18",
-  "mov-ACN-2026-12-18"
+  "mov-ACN-2026-12-18",
+  "manual-2026-10-30-5",
+  "tesis-ACN-atencion-crecimiento"
  ],
  "alertas": [
   {
@@ -124,39 +126,45 @@
   },
   {
    "tipo": "manual",
-   "clave": "manual-2026-10-30-4",
-   "titulo": "Los fondos IOL llevan 49 dias sin actualizar",
+   "clave": "manual-2026-10-30-5",
+   "titulo": "Los fondos IOL llevan 52 dias sin actualizar",
    "texto": "El precio de IOLCAMA e IOLDOLD se carga a mano en precios-manuales.json y la ultima vez fue el 2026-10-30. Son $1.728.638 de tu cartera valuados con un precio viejo."
   },
   {
    "tipo": "tesis",
    "clave": "tesis-META-atencion-balances",
    "titulo": "META: una señal para mirar",
-   "texto": "• Fallo los ultimos 2 balances seguidos Son $778.125 de tu cartera. Una sola señal puede ser un mal trimestre: mirala, no corras."
+   "texto": "• Fallo los ultimos 2 balances seguidos Son $778.500 de tu cartera. Una sola señal puede ser un mal trimestre: mirala, no corras."
+  },
+  {
+   "tipo": "tesis",
+   "clave": "tesis-ACN-atencion-crecimiento",
+   "titulo": "ACN: una señal para mirar",
+   "texto": "• Ventas creciendo 4%, por debajo del 5% que le pedis a una madura Son $525.200 de tu cartera. Una sola señal puede ser un mal trimestre: mirala, no corras."
   },
   {
    "tipo": "tesis",
    "clave": "tesis-MCD-atencion-crecimiento",
    "titulo": "MCD: una señal para mirar",
-   "texto": "• Ventas creciendo 1%, por debajo del 5% que le pedis a una madura Son $493.920 de tu cartera. Una sola señal puede ser un mal trimestre: mirala, no corras."
+   "texto": "• Ventas creciendo 1%, por debajo del 5% que le pedis a una madura Son $493.200 de tu cartera. Una sola señal puede ser un mal trimestre: mirala, no corras."
   },
   {
    "tipo": "tesis",
    "clave": "tesis-VIST-atencion-balances",
    "titulo": "VIST: una señal para mirar",
-   "texto": "• Fallo los ultimos 2 balances seguidos Son $353.280 de tu cartera. Una sola señal puede ser un mal trimestre: mirala, no corras."
+   "texto": "• Fallo los ultimos 2 balances seguidos Son $353.040 de tu cartera. Una sola señal puede ser un mal trimestre: mirala, no corras."
   },
   {
    "tipo": "rebalanceo",
    "clave": "reb-Nucleo-2026-12",
    "titulo": "Nucleo esta en 9.3% y tu objetivo es 20%",
-   "texto": "Son 1.239.153 pesos de diferencia."
+   "texto": "Son 1.240.716 pesos de diferencia."
   },
   {
    "tipo": "rebalanceo",
    "clave": "reb-Tecnologia e IA-2026-12",
-   "titulo": "Tecnologia e IA esta en 48.8% y tu objetivo es 35%",
-   "texto": "Son 1.606.756 pesos de diferencia."
+   "titulo": "Tecnologia e IA esta en 48.9% y tu objetivo es 35%",
+   "texto": "Son 1.612.664 pesos de diferencia."
   }
  ]
 }
