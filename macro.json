@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-24T17:50:18.330Z",
+ "ts": "2026-12-24T23:35:10.126Z",
  "fuente": "BCRA (api.bcra.gob.ar)",
  "inflacionMensual": {
   "valor": 1.5,
@@ -20,14 +20,14 @@
   "id": 29
  },
  "plazoFijo": {
-  "valor": 23.6875,
-  "fecha": "2026-12-22",
+  "valor": 23.25,
+  "fecha": "2026-12-23",
   "descripcion": "Tasa de interés BADLAR de bancos privados",
   "id": 7
  },
  "inflacion12m": 31.9,
  "ultimoIntento": {
-  "ts": "2026-12-24T17:50:18.330Z",
+  "ts": "2026-12-24T23:35:10.126Z",
   "ok": true
  },
  "_ayuda": "Lo completa scripts/macro.js en cada corrida del analisis. Si el BCRA no responde, se conserva lo ultimo que vino."
