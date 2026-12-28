@@ -1,278 +1,278 @@
 {
-  "ts": "2026-12-28T19:59:50.484Z",
-  "ccl": 1743.9,
-  "mep": 1651.2,
+  "ts": "2026-12-28T20:10:23.397Z",
+  "ccl": 1743.5,
+  "mep": 1652,
   "cclSrc": "dolarapi",
   "count": 35,
   "real": 33,
   "stale": 0,
   "prices": {
     "ADBE": {
-      "usd": 207.56,
+      "usd": 207.42,
       "ars": 8230,
       "changePct": -1.2,
       "src": "Yahoo .BA",
       "stale": false,
-      "asOf": "2026-12-28T19:59:50.484Z"
+      "asOf": "2026-12-28T20:10:23.397Z"
     },
     "MELI": {
-      "usd": 1516.245,
-      "ars": 22010,
-      "changePct": -1.78,
+      "usd": 1517.11,
+      "ars": 22020,
+      "changePct": -1.74,
       "src": "Yahoo .BA",
       "stale": false,
-      "asOf": "2026-12-28T19:59:50.484Z"
+      "asOf": "2026-12-28T20:10:23.397Z"
     },
     "MSFT": {
-      "usd": 464.43,
+      "usd": 464.5,
       "ars": 27040,
       "changePct": -0.95,
       "src": "Yahoo .BA",
       "stale": false,
-      "asOf": "2026-12-28T19:59:50.484Z"
+      "asOf": "2026-12-28T20:10:23.397Z"
     },
     "MU": {
-      "usd": 742.37,
-      "ars": 259575,
-      "changePct": -2.84,
+      "usd": 743.34,
+      "ars": 259500,
+      "changePct": -2.87,
       "src": "Yahoo .BA",
       "stale": false,
-      "asOf": "2026-12-28T19:59:50.484Z"
+      "asOf": "2026-12-28T20:10:23.397Z"
     },
     "NVDA": {
-      "usd": 141.72,
-      "ars": 10270,
-      "changePct": -0.96,
+      "usd": 141.93,
+      "ars": 10290,
+      "changePct": -0.77,
       "src": "Yahoo .BA",
       "stale": false,
-      "asOf": "2026-12-28T19:59:50.484Z"
+      "asOf": "2026-12-28T20:10:23.397Z"
     },
     "PANW": {
-      "usd": 498.43,
+      "usd": 498.958,
       "ars": 17440,
       "changePct": -0.97,
       "src": "Yahoo .BA",
       "stale": false,
-      "asOf": "2026-12-28T19:59:50.484Z"
+      "asOf": "2026-12-28T20:10:23.397Z"
     },
     "SPY": {
-      "usd": 738.405,
-      "ars": 21490,
-      "changePct": -0.88,
+      "usd": 738.545,
+      "ars": 21470,
+      "changePct": -0.97,
       "src": "Yahoo .BA",
       "stale": false,
-      "asOf": "2026-12-28T19:59:50.484Z"
+      "asOf": "2026-12-28T20:10:23.397Z"
     },
     "ACN": {
-      "usd": 228.165,
+      "usd": 227.69,
       "ars": 5315,
       "changePct": 1.43,
       "src": "Yahoo .BA",
       "stale": false,
-      "asOf": "2026-12-28T19:59:50.484Z"
+      "asOf": "2026-12-28T20:10:23.397Z"
     },
     "MCD": {
-      "usd": 289.15,
-      "ars": 21000,
-      "changePct": 0.1,
+      "usd": 289.095,
+      "ars": 20970,
+      "changePct": -0.05,
       "src": "Yahoo .BA",
       "stale": false,
-      "asOf": "2026-12-28T19:59:50.484Z"
+      "asOf": "2026-12-28T20:10:23.397Z"
     },
     "META": {
-      "usd": 728.564,
-      "ars": 53000,
-      "changePct": -1.67,
+      "usd": 729.205,
+      "ars": 52925,
+      "changePct": -1.81,
       "src": "Yahoo .BA",
       "stale": false,
-      "asOf": "2026-12-28T19:59:50.484Z"
+      "asOf": "2026-12-28T20:10:23.397Z"
     },
     "NU": {
-      "usd": 13.2,
+      "usd": 13.217,
       "ars": 11460,
       "changePct": -2.55,
       "src": "Yahoo .BA",
       "stale": false,
-      "asOf": "2026-12-28T19:59:50.484Z"
+      "asOf": "2026-12-28T20:10:23.397Z"
     },
     "IBIT": {
-      "usd": 27.47,
-      "ars": 4790,
-      "changePct": -3.23,
+      "usd": 27.52,
+      "ars": 4780,
+      "changePct": -3.43,
       "src": "Yahoo .BA",
       "stale": false,
-      "asOf": "2026-12-28T19:59:50.484Z"
+      "asOf": "2026-12-28T20:10:23.397Z"
     },
     "ICLN": {
-      "usd": 14.87,
-      "ars": 5185,
-      "changePct": -1.8,
+      "usd": 14.88,
+      "ars": 5205,
+      "changePct": -1.42,
       "src": "Yahoo .BA",
       "stale": false,
-      "asOf": "2026-12-28T19:59:50.484Z"
+      "asOf": "2026-12-28T20:10:23.397Z"
     },
     "PAMP": {
-      "usd": 71.46,
-      "ars": 4977.5,
-      "changePct": -2.69,
+      "usd": 71.212,
+      "ars": 4975,
+      "changePct": -2.74,
       "src": "Yahoo .BA",
       "stale": false,
-      "asOf": "2026-12-28T19:59:50.484Z"
+      "asOf": "2026-12-28T20:10:23.397Z"
     },
     "GGAL": {
-      "usd": 31.83,
-      "ars": 5535,
-      "changePct": -1.25,
+      "usd": 31.905,
+      "ars": 5545,
+      "changePct": -1.07,
       "src": "Yahoo .BA",
       "stale": false,
-      "asOf": "2026-12-28T19:59:50.484Z"
+      "asOf": "2026-12-28T20:10:23.397Z"
     },
     "YPF": {
-      "usd": 37.67,
-      "ars": 6595,
-      "changePct": -0.83,
+      "usd": 37.708,
+      "ars": 6590,
+      "changePct": -0.9,
       "src": "Yahoo .BA",
       "stale": false,
-      "asOf": "2026-12-28T19:59:50.484Z"
+      "asOf": "2026-12-28T20:10:23.397Z"
     },
     "BMA": {
-      "usd": 59.03,
-      "ars": 10220,
-      "changePct": -2.67,
+      "usd": 59.26,
+      "ars": 10270,
+      "changePct": -2.19,
       "src": "Yahoo .BA",
       "stale": false,
-      "asOf": "2026-12-28T19:59:50.484Z"
+      "asOf": "2026-12-28T20:10:23.397Z"
     },
     "VIST": {
-      "usd": 52.165,
-      "ars": 30340,
-      "changePct": -0.33,
+      "usd": 52.14,
+      "ars": 30380,
+      "changePct": -0.2,
       "src": "Yahoo .BA",
       "stale": false,
-      "asOf": "2026-12-28T19:59:50.484Z"
+      "asOf": "2026-12-28T20:10:23.397Z"
     },
     "NFLX": {
-      "usd": 64.925,
-      "ars": 2363,
-      "changePct": -1.66,
+      "usd": 64.88,
+      "ars": 2360,
+      "changePct": -1.79,
       "src": "Yahoo .BA",
       "stale": false,
-      "asOf": "2026-12-28T19:59:50.484Z"
+      "asOf": "2026-12-28T20:10:23.397Z"
     },
     "UBER": {
-      "usd": 61.155,
-      "ars": 53250,
-      "changePct": -1.75,
+      "usd": 61.125,
+      "ars": 53275,
+      "changePct": -1.71,
       "src": "Yahoo .BA",
       "stale": false,
-      "asOf": "2026-12-28T19:59:50.484Z"
+      "asOf": "2026-12-28T20:10:23.397Z"
     },
     "VST": {
-      "usd": 147.38,
-      "ars": 9870,
-      "changePct": -1.6,
+      "usd": 147.505,
+      "ars": 9875,
+      "changePct": -1.55,
       "src": "Yahoo .BA",
       "stale": false,
-      "asOf": "2026-12-28T19:59:50.484Z"
+      "asOf": "2026-12-28T20:10:23.397Z"
     },
     "KO": {
-      "usd": 94.99,
+      "usd": 94.975,
       "ars": 33140,
       "changePct": 0.18,
       "src": "Yahoo .BA",
       "stale": false,
-      "asOf": "2026-12-28T19:59:50.484Z"
+      "asOf": "2026-12-28T20:10:23.397Z"
     },
     "JNJ": {
-      "usd": 260.24,
-      "ars": 30340,
-      "changePct": 0.4,
+      "usd": 260.08,
+      "ars": 30240,
+      "changePct": 0.07,
       "src": "Yahoo .BA",
       "stale": false,
-      "asOf": "2026-12-28T19:59:50.484Z"
+      "asOf": "2026-12-28T20:10:23.397Z"
     },
     "PG": {
-      "usd": 175.705,
-      "ars": 20440,
-      "changePct": -0.82,
+      "usd": 175.762,
+      "ars": 20430,
+      "changePct": -0.87,
       "src": "Yahoo .BA",
       "stale": false,
-      "asOf": "2026-12-28T19:59:50.484Z"
+      "asOf": "2026-12-28T20:10:23.397Z"
     },
     "WMT": {
-      "usd": 124.59,
-      "ars": 12060,
-      "changePct": -0.58,
+      "usd": 124.66,
+      "ars": 12040,
+      "changePct": -0.74,
       "src": "Yahoo .BA",
       "stale": false,
-      "asOf": "2026-12-28T19:59:50.484Z"
+      "asOf": "2026-12-28T20:10:23.397Z"
     },
     "GOOGL": {
-      "usd": 290.62,
-      "ars": 8740,
-      "changePct": -1.8,
+      "usd": 290.52,
+      "ars": 8750,
+      "changePct": -1.69,
       "src": "Yahoo .BA",
       "stale": false,
-      "asOf": "2026-12-28T19:59:50.484Z"
+      "asOf": "2026-12-28T20:10:23.397Z"
     },
     "V": {
-      "usd": 446.96,
-      "ars": 43300,
-      "changePct": -0.69,
+      "usd": 447,
+      "ars": 43320,
+      "changePct": -0.64,
       "src": "Yahoo .BA",
       "stale": false,
-      "asOf": "2026-12-28T19:59:50.484Z"
+      "asOf": "2026-12-28T20:10:23.397Z"
     },
     "COST": {
-      "usd": 1055.05,
+      "usd": 1056.11,
       "ars": 38380,
       "changePct": -0.52,
       "src": "Yahoo .BA",
       "stale": false,
-      "asOf": "2026-12-28T19:59:50.484Z"
+      "asOf": "2026-12-28T20:10:23.397Z"
     },
     "JPM": {
-      "usd": 311.365,
-      "ars": 36260,
-      "changePct": -0.82,
+      "usd": 311.29,
+      "ars": 36240,
+      "changePct": -0.88,
       "src": "Yahoo .BA",
       "stale": false,
-      "asOf": "2026-12-28T19:59:50.484Z"
+      "asOf": "2026-12-28T20:10:23.397Z"
     },
     "ORCL": {
-      "usd": 117.41,
-      "ars": 68200,
-      "changePct": -2.81,
+      "usd": 117.43,
+      "ars": 68150,
+      "changePct": -2.89,
       "src": "Yahoo .BA",
       "stale": false,
-      "asOf": "2026-12-28T19:59:50.484Z"
+      "asOf": "2026-12-28T20:10:23.397Z"
     },
     "PLTR": {
-      "usd": 206.91,
-      "ars": 120475,
-      "changePct": -1.25,
+      "usd": 207.12,
+      "ars": 120400,
+      "changePct": -1.31,
       "src": "Yahoo .BA",
       "stale": false,
-      "asOf": "2026-12-28T19:59:50.484Z"
+      "asOf": "2026-12-28T20:10:23.397Z"
     },
     "AMD": {
-      "usd": 477.22,
-      "ars": 83300,
-      "changePct": -1.1,
+      "usd": 478.31,
+      "ars": 83425,
+      "changePct": -0.95,
       "src": "Yahoo .BA",
       "stale": false,
-      "asOf": "2026-12-28T19:59:50.484Z"
+      "asOf": "2026-12-28T20:10:23.397Z"
     },
     "COIN": {
-      "usd": 98.01,
-      "ars": 6315,
-      "changePct": -4.75,
+      "usd": 98.16,
+      "ars": 6335,
+      "changePct": -4.45,
       "src": "Yahoo .BA",
       "stale": false,
-      "asOf": "2026-12-28T19:59:50.484Z"
+      "asOf": "2026-12-28T20:10:23.397Z"
     },
     "IOLDOLD": {
-      "usd": 0.9953,
+      "usd": 0.9955,
       "ars": 1735.67,
       "changePct": 0,
       "src": "Manual",
@@ -280,7 +280,7 @@
       "asOf": "2026-10-30"
     },
     "PRMCAPB": {
-      "usd": 0.1088,
+      "usd": 0.1089,
       "ars": 189.785248,
       "changePct": 0,
       "src": "Manual",
