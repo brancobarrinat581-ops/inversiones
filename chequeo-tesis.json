@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-29T04:42:39.757Z",
+ "ts": "2026-12-29T18:58:34.705Z",
  "fuente": "Yahoo Finance via analysts.json",
  "posiciones": {
   "SPY": {
@@ -36,6 +36,12 @@
    ],
    "margenHoy": 47.104
   },
+  "PRMCAPB": {
+   "tk": "PRMCAPB",
+   "perfil": "indice",
+   "sinChequeo": true,
+   "señales": []
+  },
   "MU": {
    "tk": "MU",
    "perfil": "expansion",
@@ -49,12 +55,6 @@
     "4 de 4 balances superados"
    ],
    "margenHoy": 79.69500000000001
-  },
-  "PRMCAPB": {
-   "tk": "PRMCAPB",
-   "perfil": "indice",
-   "sinChequeo": true,
-   "señales": []
   },
   "META": {
    "tk": "META",
@@ -124,20 +124,6 @@
    ],
    "margenHoy": 4.947
   },
-  "MELI": {
-   "tk": "MELI",
-   "perfil": "expansion",
-   "estado": "intacta",
-   "señales": [],
-   "ok": [
-    "crece 45%",
-    "margen 7%",
-    "caja negativa pero creciendo: es inversion, no fuga",
-    "deuda 197",
-    "2 de 4 balances superados"
-   ],
-   "margenHoy": 7.422
-  },
   "MCD": {
    "tk": "MCD",
    "perfil": "madura",
@@ -154,6 +140,20 @@
     "4 de 4 balances superados"
    ],
    "margenHoy": 46.077
+  },
+  "MELI": {
+   "tk": "MELI",
+   "perfil": "expansion",
+   "estado": "intacta",
+   "señales": [],
+   "ok": [
+    "crece 45%",
+    "margen 7%",
+    "caja negativa pero creciendo: es inversion, no fuga",
+    "deuda 197",
+    "2 de 4 balances superados"
+   ],
+   "margenHoy": 7.422
   },
   "PAMP": {
    "tk": "PAMP",
