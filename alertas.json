@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-29T01:44:54.749Z",
+ "ts": "2026-12-29T03:45:49.999Z",
  "avisadas": [
   "reb-Tecnologia e IA-2026-10",
   "justo-UBER-70",
@@ -115,7 +115,8 @@
   "mov-PANW-2026-12-18",
   "mov-ACN-2026-12-18",
   "manual-2026-10-30-5",
-  "tesis-ACN-atencion-crecimiento"
+  "tesis-ACN-atencion-crecimiento",
+  "manual-2026-10-30-6"
  ],
  "alertas": [
   {
@@ -132,8 +133,8 @@
   },
   {
    "tipo": "manual",
-   "clave": "manual-2026-10-30-5",
-   "titulo": "Los fondos IOL llevan 59 dias sin actualizar",
+   "clave": "manual-2026-10-30-6",
+   "titulo": "Los fondos IOL llevan 60 dias sin actualizar",
    "texto": "El precio de IOLCAMA e IOLDOLD se carga a mano en precios-manuales.json y la ultima vez fue el 2026-10-30. Son $1.728.638 de tu cartera valuados con un precio viejo."
   },
   {
