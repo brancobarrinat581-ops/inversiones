@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-30T08:00:39.833Z",
+ "ts": "2026-12-30T18:32:49.288Z",
  "fuente": "Yahoo Finance via analysts.json",
  "posiciones": {
   "SPY": {
@@ -22,6 +22,12 @@
    ],
    "margenHoy": 47.104
   },
+  "PRMCAPB": {
+   "tk": "PRMCAPB",
+   "perfil": "indice",
+   "sinChequeo": true,
+   "señales": []
+  },
   "NVDA": {
    "tk": "NVDA",
    "perfil": "expansion",
@@ -35,12 +41,6 @@
     "4 de 4 balances superados"
    ],
    "margenHoy": 66.082
-  },
-  "PRMCAPB": {
-   "tk": "PRMCAPB",
-   "perfil": "indice",
-   "sinChequeo": true,
-   "señales": []
   },
   "MU": {
    "tk": "MU",
@@ -92,6 +92,20 @@
    "sinChequeo": true,
    "señales": []
   },
+  "PANW": {
+   "tk": "PANW",
+   "perfil": "expansion",
+   "estado": "intacta",
+   "señales": [],
+   "ok": [
+    "crece 39%",
+    "margen 5%",
+    "genera US$ 4.5B de caja libre",
+    "deuda 9",
+    "4 de 4 balances superados"
+   ],
+   "margenHoy": 4.947
+  },
   "ACN": {
    "tk": "ACN",
    "perfil": "madura",
@@ -109,20 +123,6 @@
     "4 de 4 balances superados"
    ],
    "margenHoy": 16.476
-  },
-  "PANW": {
-   "tk": "PANW",
-   "perfil": "expansion",
-   "estado": "intacta",
-   "señales": [],
-   "ok": [
-    "crece 39%",
-    "margen 5%",
-    "genera US$ 4.5B de caja libre",
-    "deuda 9",
-    "4 de 4 balances superados"
-   ],
-   "margenHoy": 4.947
   },
   "MCD": {
    "tk": "MCD",
