@@ -88,6 +88,12 @@ async function traerFondos() {
 // con includes() matchearia "Balanz Clase A", porque la b de Balanz cuenta. Las
 // palabras largas si van por pedazo, para que "dolar" matchee "dolares".
 function buscar(todos, texto) {
+  // El nombre completo gana sobre los parciales. Sin esto, "Premier Capital -
+  // Clase B" matcheaba tambien "Premier Capital RP D.596 - Clase B", un fondo
+  // discontinuado con datos de 2020, porque tiene todas esas palabras adentro.
+  const exacto = todos.filter((f) => norm(f.fondo) === norm(texto));
+  if (exacto.length) return exacto;
+
   const palabras = norm(texto)
     .split(/[\s\-–—]+/)
     .filter(Boolean);
