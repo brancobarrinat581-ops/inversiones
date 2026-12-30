@@ -1,6 +1,7 @@
 {
-  "_ayuda": "Fondos sin cotizacion publica. Actualiza solo 'ars' con el valor de la cuota y movele la 'fecha'. El valor en dolares se calcula solo al CCL, para que toda la cartera use el mismo tipo de cambio.",
+  "_ayuda": "Precio de los fondos. Los que tienen 'fondo' los actualiza solo scripts/precios-fondos.js desde la API de CAFCI y no hay que tocarlos. Los que no lo tienen se cargan a mano: poner el valor de la cuotaparte en 'ars' y mover la 'fecha'. El valor en dolares lo calcula la app al CCL, para que toda la cartera use el mismo tipo de cambio.",
+  "_como_agregar": "Para que un fondo se actualice solo necesita 'fondo' con el nombre que usa la API. Para averiguarlo, correr el workflow 'Buscar fondos (diagnostico)' desde Actions con parte del nombre. La API publica el valor por mil cuotapartes, asi que casi siempre va tambien 'factor': 0.001. Un fondo en dolares lleva ademas 'moneda': 'usd' y se convierte al CCL.",
   "fecha": "2026-10-30",
   "IOLDOLD": { "ars": 1735.67 },
-  "PRMCAPB": { "ars": 189.785248 }
+  "PRMCAPB": { "ars": 189.785248, "fondo": "Premier Capital - Clase B", "factor": 0.001 }
 }

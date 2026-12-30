@@ -31,6 +31,12 @@ jobs:
             "https://bezxlrkolpfaeqvyxckj.supabase.co/rest/v1/operaciones?select=id&limit=1" \
             -H "apikey: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImJlenhscmtvbHBmYWVxdnl4Y2tqIiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODM5ODcwOTYsImV4cCI6MjA5OTU2MzA5Nn0.ZbHLp-0f8M7quTPA8QUM5a64LuDxdFSs5Q1u9xGej8Y"
 
+      # Antes que los precios: fetch-prices lee precios-manuales.json, asi que el
+      # valor de cuotaparte tiene que estar actualizado cuando llega ahi. Si la
+      # API de CAFCI no responde, el archivo queda como estaba y se sigue igual.
+      - name: Precio de los fondos
+        run: node scripts/precios-fondos.js || true
+
       - name: Fetch Prices
         run: node scripts/fetch-prices.js
 
@@ -60,7 +66,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add prices.json history.json alertas.json
+          git add prices.json history.json alertas.json precios-manuales.json
           if git diff --staged --quiet; then
             echo "No changes"
           else

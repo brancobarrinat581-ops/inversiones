@@ -15,10 +15,22 @@
 //                                                para descubrir como se llama uno
 //
 // Como se configura un fondo, en precios-manuales.json:
-//   "IOLDOLD": { "ars": 1735.67, "fondo": "IOL Dolar Ahorro Plus - Clase A" }
+//   "PRMCAPB": { "ars": 193.561707, "fondo": "Premier Capital - Clase B", "factor": 0.001 }
+//   "IOLDOLD": { "ars": 1926, "fondo": "IOL Dolar Ahorro Plus - Clase C",
+//                "factor": 0.001, "moneda": "usd" }
 // El campo "fondo" es el nombre que trae la API. Puede ser parcial: alcanza con
 // que las palabras esten todas en el nombre y que la busqueda de un solo
 // resultado. Un fondo sin "fondo" se sigue cargando a mano, igual que antes.
+//
+// "factor": la API publica el valor por MIL cuotapartes, asi que casi siempre va
+// 0.001. Se vio comparando: Premier Capital Clase B daba 193561.707 contra los
+// 189.785248 del archivo, exactamente 1019,9 veces mas.
+//
+// "moneda": "usd" para un fondo en dolares. El archivo guarda todo en pesos y el
+// resto de la app deriva el dolar al CCL, asi que un fondo en dolares se
+// convierte aca al mismo CCL. Si no, la cartera mezcla dos tipos de cambio: a
+// IOLDOLD ya le paso, con ars 1685,28 y usd 1,09 cargados a mano, que implicaban
+// un dolar de 1546 mientras el resto se valuaba a 1610.
 //
 // Si el nombre no aparece, o aparece mas de una vez, o el salto de precio es
 // mayor al que explican los dias transcurridos, el script NO toca el archivo y
@@ -125,6 +137,13 @@ function diasEntre(a, b) {
     process.exit(0);
   }
 
+  // El CCL con el que la app valua todo. Solo hace falta para los fondos en
+  // dolares; si no esta, esos no se tocan y los demas se actualizan igual.
+  let ccl = 0;
+  try {
+    ccl = Number(JSON.parse(fs.readFileSync(path.join(ROOT, "prices.json"), "utf8")).ccl) || 0;
+  } catch (e) {}
+
   const man = JSON.parse(fs.readFileSync(ARCHIVO, "utf8"));
   const tickers = Object.keys(man).filter((k) => !k.startsWith("_") && k !== "fecha");
   let cambios = 0;
@@ -152,10 +171,20 @@ function diasEntre(a, b) {
     }
 
     const f = r[0];
-    const nuevo = Number(f.vcp) * (cfg.factor != null ? Number(cfg.factor) : 1);
+    let nuevo = Number(f.vcp) * (cfg.factor != null ? Number(cfg.factor) : 1);
     if (!isFinite(nuevo) || nuevo <= 0) {
       problemas.push(`${tk}: la API trajo un vcp invalido (${f.vcp})`);
       return;
+    }
+
+    // Fondo en dolares: el archivo lleva pesos, asi que se pasa al mismo CCL que
+    // usa el resto de la app. Redondeo a 2 decimales porque es un precio en pesos.
+    if (String(cfg.moneda || "").toLowerCase() === "usd") {
+      if (!ccl) {
+        problemas.push(`${tk}: es un fondo en dolares y no pude leer el CCL de prices.json`);
+        return;
+      }
+      nuevo = Math.round(nuevo * ccl * 100) / 100;
     }
 
     const viejo = Number(cfg.ars);
