@@ -8,7 +8,7 @@ on:
   workflow_dispatch:
     inputs:
       texto:
-        description: 'Palabras que tiene que tener el nombre del fondo (ej: iol dolar)'
+        description: 'Palabras del nombre del fondo (ej: iol dolar). Poner "--seco" para ver que actualizaria sin tocar nada.'
         required: true
         default: 'iol'
 
@@ -21,4 +21,11 @@ jobs:
         with:
           node-version: '20'
       - name: Buscar
-        run: node scripts/precios-fondos.js --buscar "${{ inputs.texto }}"
+        env:
+          TEXTO: ${{ inputs.texto }}
+        run: |
+          if [ "$TEXTO" = "--seco" ]; then
+            node scripts/precios-fondos.js --seco
+          else
+            node scripts/precios-fondos.js --buscar "$TEXTO"
+          fi

@@ -10,6 +10,8 @@
 //
 // Uso:
 //   node scripts/precios-fondos.js             actualiza precios-manuales.json
+//   node scripts/precios-fondos.js --seco        hace todo pero no escribe nada,
+//                                                para ver que haria
 //   node scripts/precios-fondos.js --buscar iol  lista los fondos que contienen
 //                                                "iol" en el nombre, con su vcp,
 //                                                para descubrir como se llama uno
@@ -111,6 +113,7 @@ function diasEntre(a, b) {
 (async () => {
   const args = process.argv.slice(2);
   const iBuscar = args.indexOf("--buscar");
+  const seco = args.includes("--seco");
 
   const { todos, fallaron } = await traerFondos();
   if (fallaron.length) console.log("Categorias que no respondieron: " + fallaron.join(", "));
@@ -219,8 +222,12 @@ function diasEntre(a, b) {
   if (cambios) {
     man.fecha = fechaMasNueva;
     man._fuente = "API ArgentinaDatos (datos CAFCI/CNV) via scripts/precios-fondos.js";
-    fs.writeFileSync(ARCHIVO, JSON.stringify(man, null, 2) + "\n");
-    console.log(`\n✅ ${cambios} fondo(s) actualizado(s). Fecha del archivo: ${man.fecha}`);
+    if (seco) {
+      console.log(`\n🔍 Modo seco: escribiria ${cambios} fondo(s) y la fecha ${man.fecha}. No toco nada.`);
+    } else {
+      fs.writeFileSync(ARCHIVO, JSON.stringify(man, null, 2) + "\n");
+      console.log(`\n✅ ${cambios} fondo(s) actualizado(s). Fecha del archivo: ${man.fecha}`);
+    }
   } else {
     console.log("\nNada que escribir.");
   }
