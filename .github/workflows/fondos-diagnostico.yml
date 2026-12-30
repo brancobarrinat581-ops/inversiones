@@ -1,0 +1,24 @@
+name: Buscar fondos (diagnostico)
+
+# Se corre a mano desde la pestaña Actions. Sirve para averiguar con que nombre
+# exacto la API de CAFCI publica un fondo, antes de configurarlo en
+# precios-manuales.json. No escribe nada en el repo.
+
+on:
+  workflow_dispatch:
+    inputs:
+      texto:
+        description: 'Palabras que tiene que tener el nombre del fondo (ej: iol dolar)'
+        required: true
+        default: 'iol'
+
+jobs:
+  buscar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Buscar
+        run: node scripts/precios-fondos.js --buscar "${{ inputs.texto }}"
