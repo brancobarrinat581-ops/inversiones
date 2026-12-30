@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-29T18:58:34.705Z",
+ "ts": "2026-12-30T00:48:59.372Z",
  "fuente": "Yahoo Finance via analysts.json",
  "posiciones": {
   "SPY": {
@@ -7,20 +7,6 @@
    "perfil": "indice",
    "sinChequeo": true,
    "señales": []
-  },
-  "NVDA": {
-   "tk": "NVDA",
-   "perfil": "expansion",
-   "estado": "intacta",
-   "señales": [],
-   "ok": [
-    "crece 103%",
-    "margen 66%",
-    "genera US$ 77.3B de caja libre",
-    "deuda 15",
-    "4 de 4 balances superados"
-   ],
-   "margenHoy": 66.082
   },
   "MSFT": {
    "tk": "MSFT",
@@ -35,6 +21,20 @@
     "4 de 4 balances superados"
    ],
    "margenHoy": 47.104
+  },
+  "NVDA": {
+   "tk": "NVDA",
+   "perfil": "expansion",
+   "estado": "intacta",
+   "señales": [],
+   "ok": [
+    "crece 103%",
+    "margen 66%",
+    "genera US$ 77.3B de caja libre",
+    "deuda 15",
+    "4 de 4 balances superados"
+   ],
+   "margenHoy": 66.082
   },
   "PRMCAPB": {
    "tk": "PRMCAPB",
