@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-31T00:30:47.345Z",
+ "ts": "2026-12-31T08:00:35.448Z",
  "tickers": {
   "NVDA": {
    "name": "NVIDIA",
@@ -136,9 +136,9 @@
    "analysts": 59,
    "pe": 14.6799135,
    "forwardPE": 8.21303,
-   "peg": 0.16,
+   "peg": 0.15,
    "source": "Yahoo Finance",
-   "updated": "2026-12-31T00:29:39.192Z",
+   "updated": "2026-12-31T07:59:38.354Z",
    "margenBruto": 0.74921,
    "margenOperativo": 0.66082,
    "margenNeto": 0.62535,
@@ -160,9 +160,9 @@
    "analysts": 59,
    "pe": 24.059708,
    "forwardPE": 19.832462,
-   "peg": 1.54,
+   "peg": 1.51,
    "source": "Yahoo Finance",
-   "updated": "2026-12-31T00:29:39.665Z",
+   "updated": "2026-12-31T07:59:38.835Z",
    "margenBruto": 0.81034,
    "margenOperativo": 0.37777,
    "margenNeto": 0.31145,
@@ -186,7 +186,7 @@
    "forwardPE": 19.076014,
    "peg": 1.46,
    "source": "Yahoo Finance",
-   "updated": "2026-12-31T00:29:40.102Z",
+   "updated": "2026-12-31T07:59:39.313Z",
    "margenBruto": 0.67657,
    "margenOperativo": 0.47104,
    "margenNeto": 0.41169998,
@@ -208,9 +208,9 @@
    "analysts": 33,
    "pe": 11.044882,
    "forwardPE": 6.5504003,
-   "peg": 0.88,
+   "peg": 0.87,
    "source": "Yahoo Finance",
-   "updated": "2026-12-31T00:29:40.534Z",
+   "updated": "2026-12-31T07:59:39.795Z",
    "margenBruto": 0.88908,
    "margenOperativo": 0.35388002,
    "margenNeto": 0.27374,
@@ -234,7 +234,7 @@
    "forwardPE": 3.3636773,
    "peg": 0.08,
    "source": "Yahoo Finance",
-   "updated": "2026-12-31T00:29:40.979Z",
+   "updated": "2026-12-31T07:59:40.267Z",
    "margenBruto": 0.84639,
    "margenOperativo": 0.79695,
    "margenNeto": 0.69306,
@@ -256,9 +256,9 @@
    "analysts": 53,
    "pe": 917.4035,
    "forwardPE": 106.10728,
-   "peg": 17,
+   "peg": 17.51,
    "source": "Yahoo Finance",
-   "updated": "2026-12-31T00:29:41.424Z",
+   "updated": "2026-12-31T07:59:40.757Z",
    "margenBruto": 0.68958,
    "margenOperativo": 0.04947,
    "margenNeto": 0.03654,
@@ -282,7 +282,7 @@
    "forwardPE": 27.83619,
    "peg": 0.45,
    "source": "Yahoo Finance",
-   "updated": "2026-12-31T00:29:41.855Z",
+   "updated": "2026-12-31T07:59:41.200Z",
    "margenBruto": 0.46658,
    "margenOperativo": 0.07422,
    "margenNeto": 0.049060002,
@@ -306,7 +306,7 @@
    "forwardPE": null,
    "peg": null,
    "source": "Yahoo Finance",
-   "updated": "2026-12-31T00:29:42.268Z",
+   "updated": "2026-12-31T07:59:41.638Z",
    "margenBruto": null,
    "margenOperativo": null,
    "margenNeto": null,
@@ -328,9 +328,9 @@
    "analysts": 25,
    "pe": 16.424006,
    "forwardPE": 14.769817,
-   "peg": 2.06,
+   "peg": 2.07,
    "source": "Yahoo Finance",
-   "updated": "2026-12-31T00:29:42.705Z",
+   "updated": "2026-12-31T07:59:42.125Z",
    "margenBruto": 0.32076,
    "margenOperativo": 0.16476,
    "margenNeto": 0.114779994,
@@ -352,9 +352,9 @@
    "analysts": 30,
    "pe": 22.841772,
    "forwardPE": 21.192326,
-   "peg": 4.22,
+   "peg": 4.2,
    "source": "Yahoo Finance",
-   "updated": "2026-12-31T00:29:43.132Z",
+   "updated": "2026-12-31T07:59:42.608Z",
    "margenBruto": 0.5762,
    "margenOperativo": 0.46077,
    "margenNeto": 0.32377,
@@ -376,9 +376,9 @@
    "analysts": 23,
    "pe": 16.0125,
    "forwardPE": 12.219202,
-   "peg": 0.14,
+   "peg": 0.13,
    "source": "Yahoo Finance",
-   "updated": "2026-12-31T00:29:43.933Z",
+   "updated": "2026-12-31T07:59:43.492Z",
    "margenBruto": 0,
    "margenOperativo": 0.50896,
    "margenNeto": 0.43014,
@@ -402,7 +402,7 @@
    "forwardPE": 5.9928164,
    "peg": 0.2,
    "source": "Yahoo Finance",
-   "updated": "2026-12-31T00:29:44.342Z",
+   "updated": "2026-12-31T07:59:43.935Z",
    "margenBruto": 0.32555,
    "margenOperativo": 0.18029,
    "margenNeto": 0.25841,
@@ -417,16 +417,16 @@
   },
   "VIST": {
    "price": 51.64,
-   "target": 90.83968,
-   "targetHigh": 124.91881,
-   "targetLow": 65.32741,
-   "consensus": "strong_buy",
+   "target": 90.96968,
+   "targetHigh": 125.09757,
+   "targetLow": 65.42089,
+   "consensus": null,
    "analysts": 12,
    "pe": 7.283498,
    "forwardPE": 4.7441306,
    "peg": 0.02,
    "source": "Yahoo Finance",
-   "updated": "2026-12-31T00:29:44.761Z",
+   "updated": "2026-12-31T07:59:44.379Z",
    "margenBruto": 0.82458,
    "margenOperativo": 0.37557998,
    "margenNeto": 0.19655001,
@@ -450,7 +450,7 @@
    "forwardPE": 5.270039,
    "peg": 0.22,
    "source": "Yahoo Finance",
-   "updated": "2026-12-31T00:29:45.168Z",
+   "updated": "2026-12-31T07:59:44.834Z",
    "margenBruto": 0,
    "margenOperativo": 0.08123,
    "margenNeto": 0.07256,
@@ -468,13 +468,13 @@
    "target": 61.09231,
    "targetHigh": 84,
    "targetLow": 47,
-   "consensus": "buy",
+   "consensus": null,
    "analysts": 13,
    "pe": 7.003683,
    "forwardPE": 6.416334,
    "peg": 0.14,
    "source": "Yahoo Finance",
-   "updated": "2026-12-31T00:29:45.583Z",
+   "updated": "2026-12-31T07:59:45.277Z",
    "margenBruto": 0.38741,
    "margenOperativo": 0.22389,
    "margenNeto": 0.09759,
@@ -496,9 +496,9 @@
    "analysts": 44,
    "pe": 18,
    "forwardPE": 16.57088,
-   "peg": 0.71,
+   "peg": 0.7,
    "source": "Yahoo Finance",
-   "updated": "2026-12-31T00:29:46.020Z",
+   "updated": "2026-12-31T07:59:45.758Z",
    "margenBruto": 0.50685,
    "margenOperativo": 0.31296,
    "margenNeto": 0.29691,
@@ -513,16 +513,16 @@
   },
   "UBER": {
    "price": 58.27,
-   "target": 94.67217,
+   "target": 94.56348,
    "targetHigh": 150,
    "targetLow": 46,
    "consensus": "buy",
    "analysts": 46,
    "pe": 34.27647,
    "forwardPE": 13.232296,
-   "peg": 0.72,
+   "peg": 0.71,
    "source": "Yahoo Finance",
-   "updated": "2026-12-31T00:29:46.453Z",
+   "updated": "2026-12-31T07:59:46.276Z",
    "margenBruto": 0.41441002,
    "margenOperativo": 0.12444,
    "margenNeto": 0.061300002,
@@ -544,9 +544,9 @@
    "analysts": 23,
    "pe": 19.254053,
    "forwardPE": 14.487919,
-   "peg": 1.82,
+   "peg": 1.77,
    "source": "Yahoo Finance",
-   "updated": "2026-12-31T00:29:46.929Z",
+   "updated": "2026-12-31T07:59:46.750Z",
    "margenBruto": 0.41519,
    "margenOperativo": 0.22999,
    "margenNeto": 0.13148,
@@ -568,9 +568,9 @@
    "analysts": 25,
    "pe": 27.59824,
    "forwardPE": 26.632595,
-   "peg": 2.59,
+   "peg": 2.57,
    "source": "Yahoo Finance",
-   "updated": "2026-12-31T00:29:47.338Z",
+   "updated": "2026-12-31T07:59:47.224Z",
    "margenBruto": 0.62318003,
    "margenOperativo": 0.32172,
    "margenNeto": 0.28654,
@@ -592,9 +592,9 @@
    "analysts": 22,
    "pe": 39.139603,
    "forwardPE": 22.937101,
-   "peg": 7.37,
+   "peg": 7.31,
    "source": "Yahoo Finance",
-   "updated": "2026-12-31T00:29:47.757Z",
+   "updated": "2026-12-31T07:59:47.691Z",
    "margenBruto": 0.67775,
    "margenOperativo": 0.26588,
    "margenNeto": 0.16203,
@@ -616,9 +616,9 @@
    "analysts": 23,
    "pe": 26.18223,
    "forwardPE": 23.369228,
-   "peg": 6.68,
+   "peg": 6.62,
    "source": "Yahoo Finance",
-   "updated": "2026-12-31T00:29:48.185Z",
+   "updated": "2026-12-31T07:59:48.157Z",
    "margenBruto": 0.50591,
    "margenOperativo": 0.24885,
    "margenNeto": 0.18229,
@@ -640,9 +640,9 @@
    "analysts": 42,
    "pe": 47.061073,
    "forwardPE": 38.20709,
-   "peg": 2.12,
+   "peg": 2.1,
    "source": "Yahoo Finance",
-   "updated": "2026-12-31T00:29:48.611Z",
+   "updated": "2026-12-31T07:59:48.648Z",
    "margenBruto": 0.2492,
    "margenOperativo": 0.04073,
    "margenNeto": 0.02802,
@@ -664,9 +664,9 @@
    "analysts": 56,
    "pe": 14.728459,
    "forwardPE": 18.236317,
-   "peg": 0.5,
+   "peg": 0.49,
    "source": "Yahoo Finance",
-   "updated": "2026-12-31T00:29:49.037Z",
+   "updated": "2026-12-31T07:59:49.132Z",
    "margenBruto": 0.60857,
    "margenOperativo": 0.33321,
    "margenNeto": 0.50031,
@@ -688,9 +688,9 @@
    "analysts": 38,
    "pe": 35.591164,
    "forwardPE": 25.836338,
-   "peg": 2.14,
+   "peg": 2.12,
    "source": "Yahoo Finance",
-   "updated": "2026-12-31T00:29:49.465Z",
+   "updated": "2026-12-31T07:59:49.620Z",
    "margenBruto": 0.97678,
    "margenOperativo": 0.66306996,
    "margenNeto": 0.51203996,
@@ -712,9 +712,9 @@
    "analysts": 36,
    "pe": 48.076183,
    "forwardPE": 42.04508,
-   "peg": 3.57,
+   "peg": 3.56,
    "source": "Yahoo Finance",
-   "updated": "2026-12-31T00:29:49.891Z",
+   "updated": "2026-12-31T07:59:50.105Z",
    "margenBruto": 0.12637,
    "margenOperativo": 0.03748,
    "margenNeto": 0.03125,
@@ -736,9 +736,9 @@
    "analysts": 24,
    "pe": 12.928691,
    "forwardPE": 12.039186,
-   "peg": 1.52,
+   "peg": 1.51,
    "source": "Yahoo Finance",
-   "updated": "2026-12-31T00:29:50.346Z",
+   "updated": "2026-12-31T07:59:50.564Z",
    "margenBruto": 0,
    "margenOperativo": 0.44787997,
    "margenNeto": 0.34592,
@@ -760,9 +760,9 @@
    "analysts": 41,
    "pe": 19.354948,
    "forwardPE": 10.4357395,
-   "peg": 1.78,
+   "peg": 1.75,
    "source": "Yahoo Finance",
-   "updated": "2026-12-31T00:29:50.775Z",
+   "updated": "2026-12-31T07:59:51.054Z",
    "margenBruto": 0.61937,
    "margenOperativo": 0.35271,
    "margenNeto": 0.22804001,
@@ -782,11 +782,11 @@
    "targetLow": 80,
    "consensus": "buy",
    "analysts": 33,
-   "pe": 149.94366,
+   "pe": 146.84137,
    "forwardPE": 82.93215,
-   "peg": 1.41,
+   "peg": 1.44,
    "source": "Yahoo Finance",
-   "updated": "2026-12-31T00:29:51.194Z",
+   "updated": "2026-12-31T07:59:51.522Z",
    "margenBruto": 0.84744,
    "margenOperativo": 0.45638,
    "margenNeto": 0.50343,
@@ -808,9 +808,9 @@
    "analysts": 49,
    "pe": 101.07906,
    "forwardPE": 26.797327,
-   "peg": 13.47,
+   "peg": 13.36,
    "source": "Yahoo Finance",
-   "updated": "2026-12-31T00:29:51.624Z",
+   "updated": "2026-12-31T07:59:52.020Z",
    "margenBruto": 0.56,
    "margenOperativo": 0.17820999,
    "margenNeto": 0.16769,
@@ -834,7 +834,7 @@
    "forwardPE": 41.66797,
    "peg": null,
    "source": "Yahoo Finance",
-   "updated": "2026-12-31T00:29:52.063Z",
+   "updated": "2026-12-31T07:59:52.487Z",
    "margenBruto": 0.85321,
    "margenOperativo": 0.00124,
    "margenNeto": -0.12894,
@@ -858,7 +858,7 @@
     "date": "2026-11",
     "action": "Lowers",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    },
    {
     "bank": "DA Davidson",
@@ -868,7 +868,7 @@
     "date": "2026-11",
     "action": "Lowers",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    },
    {
     "bank": "Craig-Hallum",
@@ -878,7 +878,7 @@
     "date": "2026-11",
     "action": "Announces",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    },
    {
     "bank": "B of A Securities",
@@ -888,7 +888,7 @@
     "date": "2026-11",
     "action": "Lowers",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    },
    {
     "bank": "BMO Capital",
@@ -898,7 +898,7 @@
     "date": "2026-11",
     "action": "Lowers",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    },
    {
     "bank": "Baird",
@@ -908,7 +908,7 @@
     "date": "2026-11",
     "action": "Maintains",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    },
    {
     "bank": "Goldman Sachs",
@@ -918,7 +918,7 @@
     "date": "2026-11",
     "action": "Lowers",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    },
    {
     "bank": "Citigroup",
@@ -928,7 +928,7 @@
     "date": "2026-11",
     "action": "Lowers",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    }
   ],
   "META": [
@@ -940,7 +940,7 @@
     "date": "2026-10",
     "action": "Raises",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    },
    {
     "bank": "Citigroup",
@@ -950,7 +950,7 @@
     "date": "2026-10",
     "action": "Raises",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    },
    {
     "bank": "DA Davidson",
@@ -960,7 +960,7 @@
     "date": "2026-10",
     "action": "Raises",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    },
    {
     "bank": "BMO Capital",
@@ -970,7 +970,7 @@
     "date": "2026-10",
     "action": "Raises",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    },
    {
     "bank": "Evercore ISI Group",
@@ -980,7 +980,7 @@
     "date": "2026-10",
     "action": "Raises",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    },
    {
     "bank": "Mizuho",
@@ -990,7 +990,7 @@
     "date": "2026-10",
     "action": "Raises",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    },
    {
     "bank": "Barclays",
@@ -1000,7 +1000,7 @@
     "date": "2026-10",
     "action": "Raises",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    },
    {
     "bank": "RBC Capital",
@@ -1010,7 +1010,7 @@
     "date": "2026-10",
     "action": "Raises",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    }
   ],
   "MSFT": [
@@ -1022,7 +1022,7 @@
     "date": "2026-10",
     "action": "Raises",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    },
    {
     "bank": "RBC Capital",
@@ -1032,7 +1032,7 @@
     "date": "2026-10",
     "action": "Maintains",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    },
    {
     "bank": "Citigroup",
@@ -1042,7 +1042,7 @@
     "date": "2026-10",
     "action": "Raises",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    },
    {
     "bank": "DA Davidson",
@@ -1052,7 +1052,7 @@
     "date": "2026-10",
     "action": "Raises",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    },
    {
     "bank": "TD Cowen",
@@ -1062,7 +1062,7 @@
     "date": "2026-10",
     "action": "Raises",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    },
    {
     "bank": "Scotiabank",
@@ -1072,7 +1072,7 @@
     "date": "2026-10",
     "action": "Raises",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    },
    {
     "bank": "Citizens",
@@ -1082,7 +1082,7 @@
     "date": "2026-10",
     "action": "Raises",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    },
    {
     "bank": "Truist Securities",
@@ -1092,7 +1092,7 @@
     "date": "2026-10",
     "action": "Raises",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    }
   ],
   "ADBE": [
@@ -1104,7 +1104,7 @@
     "date": "2026-11",
     "action": "Maintains",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    },
    {
     "bank": "Citigroup",
@@ -1114,7 +1114,7 @@
     "date": "2026-11",
     "action": "Lowers",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    },
    {
     "bank": "HSBC",
@@ -1124,7 +1124,7 @@
     "date": "2026-10",
     "action": "Lowers",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    },
    {
     "bank": "Wells Fargo",
@@ -1134,7 +1134,7 @@
     "date": "2026-10",
     "action": "Lowers",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    },
    {
     "bank": "DA Davidson",
@@ -1144,7 +1144,7 @@
     "date": "2026-09",
     "action": "Raises",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    },
    {
     "bank": "JP Morgan",
@@ -1154,7 +1154,7 @@
     "date": "2026-09",
     "action": "Lowers",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    },
    {
     "bank": "Jefferies",
@@ -1164,7 +1164,7 @@
     "date": "2026-09",
     "action": "Lowers",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    },
    {
     "bank": "TD Cowen",
@@ -1174,7 +1174,7 @@
     "date": "2026-09",
     "action": "Maintains",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    }
   ],
   "MU": [
@@ -1186,7 +1186,7 @@
     "date": "2026-10",
     "action": "Maintains",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    },
    {
     "bank": "Needham",
@@ -1196,7 +1196,7 @@
     "date": "2026-10",
     "action": "Maintains",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    },
    {
     "bank": "Mizuho",
@@ -1206,7 +1206,7 @@
     "date": "2026-10",
     "action": "Raises",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    },
    {
     "bank": "Morgan Stanley",
@@ -1216,7 +1216,7 @@
     "date": "2026-10",
     "action": "Maintains",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    },
    {
     "bank": "TD Cowen",
@@ -1226,7 +1226,7 @@
     "date": "2026-10",
     "action": "Maintains",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    },
    {
     "bank": "RBC Capital",
@@ -1236,7 +1236,7 @@
     "date": "2026-10",
     "action": "Maintains",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    },
    {
     "bank": "Cantor Fitzgerald",
@@ -1246,7 +1246,7 @@
     "date": "2026-10",
     "action": "Maintains",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    },
    {
     "bank": "Wedbush",
@@ -1256,7 +1256,7 @@
     "date": "2026-09",
     "action": "Maintains",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    }
   ],
   "PANW": [
@@ -1268,7 +1268,7 @@
     "date": "2026-11",
     "action": "Lowers",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    },
    {
     "bank": "Citigroup",
@@ -1278,7 +1278,7 @@
     "date": "2026-10",
     "action": "Raises",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    },
    {
     "bank": "Wells Fargo",
@@ -1288,7 +1288,7 @@
     "date": "2026-10",
     "action": "Raises",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    },
    {
     "bank": "TD Cowen",
@@ -1298,7 +1298,7 @@
     "date": "2026-10",
     "action": "Raises",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    },
    {
     "bank": "BTIG",
@@ -1308,7 +1308,7 @@
     "date": "2026-09",
     "action": "Raises",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    },
    {
     "bank": "Morgan Stanley",
@@ -1318,7 +1318,7 @@
     "date": "2026-09",
     "action": "Raises",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    },
    {
     "bank": "Bernstein",
@@ -1328,7 +1328,7 @@
     "date": "2026-09",
     "action": "Raises",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    },
    {
     "bank": "Argus Research",
@@ -1338,7 +1338,7 @@
     "date": "2026-09",
     "action": "Maintains",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    }
   ],
   "MELI": [
@@ -1350,7 +1350,7 @@
     "date": "2026-11",
     "action": "Lowers",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    },
    {
     "bank": "JP Morgan",
@@ -1360,7 +1360,7 @@
     "date": "2026-11",
     "action": "Lowers",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    },
    {
     "bank": "Scotiabank",
@@ -1370,7 +1370,7 @@
     "date": "2026-11",
     "action": "Lowers",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    },
    {
     "bank": "StoneX",
@@ -1380,7 +1380,7 @@
     "date": "2026-11",
     "action": "Lowers",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    },
    {
     "bank": "Cantor Fitzgerald",
@@ -1390,7 +1390,7 @@
     "date": "2026-11",
     "action": "Lowers",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    },
    {
     "bank": "BTIG",
@@ -1400,7 +1400,7 @@
     "date": "2026-11",
     "action": "Lowers",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    },
    {
     "bank": "Citigroup",
@@ -1410,7 +1410,7 @@
     "date": "2026-10",
     "action": "Lowers",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    },
    {
     "bank": "Susquehanna",
@@ -1420,7 +1420,7 @@
     "date": "2026-10",
     "action": "Raises",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    }
   ],
   "ACN": [
@@ -1432,7 +1432,7 @@
     "date": "2026-10",
     "action": "Raises",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    },
    {
     "bank": "Baird",
@@ -1442,7 +1442,7 @@
     "date": "2026-10",
     "action": "Raises",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    },
    {
     "bank": "TD Cowen",
@@ -1452,7 +1452,7 @@
     "date": "2026-10",
     "action": "Raises",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    },
    {
     "bank": "Susquehanna",
@@ -1462,7 +1462,7 @@
     "date": "2026-10",
     "action": "Raises",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    },
    {
     "bank": "Mizuho",
@@ -1472,7 +1472,7 @@
     "date": "2026-10",
     "action": "Raises",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    },
    {
     "bank": "Goldman Sachs",
@@ -1482,7 +1482,7 @@
     "date": "2026-10",
     "action": "Raises",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    },
    {
     "bank": "Truist Securities",
@@ -1492,7 +1492,7 @@
     "date": "2026-10",
     "action": "Raises",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    },
    {
     "bank": "RBC Capital",
@@ -1502,7 +1502,7 @@
     "date": "2026-10",
     "action": "Raises",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    }
   ],
   "MCD": [
@@ -1514,7 +1514,7 @@
     "date": "2026-11",
     "action": "Raises",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    },
    {
     "bank": "Freedom Broker",
@@ -1524,7 +1524,7 @@
     "date": "2026-11",
     "action": "Lowers",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    },
    {
     "bank": "JP Morgan",
@@ -1534,7 +1534,7 @@
     "date": "2026-11",
     "action": "Raises",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    },
    {
     "bank": "Citigroup",
@@ -1544,7 +1544,7 @@
     "date": "2026-11",
     "action": "Raises",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    },
    {
     "bank": "RBC Capital",
@@ -1554,7 +1554,7 @@
     "date": "2026-11",
     "action": "Raises",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    },
    {
     "bank": "Bernstein",
@@ -1564,7 +1564,7 @@
     "date": "2026-11",
     "action": "Raises",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    },
    {
     "bank": "Keybanc",
@@ -1574,7 +1574,7 @@
     "date": "2026-11",
     "action": "Raises",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    },
    {
     "bank": "Wells Fargo",
@@ -1584,7 +1584,7 @@
     "date": "2026-11",
     "action": "Raises",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    }
   ],
   "NU": [
@@ -1596,7 +1596,7 @@
     "date": "2026-10",
     "action": "Raises",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    },
    {
     "bank": "JP Morgan",
@@ -1606,7 +1606,7 @@
     "date": "2026-10",
     "action": "Raises",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    },
    {
     "bank": "Needham",
@@ -1616,7 +1616,7 @@
     "date": "2026-09",
     "action": "Maintains",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    },
    {
     "bank": "Itau BBA",
@@ -1626,7 +1626,7 @@
     "date": "2026-09",
     "action": "Lowers",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    },
    {
     "bank": "Wolfe Research",
@@ -1636,7 +1636,7 @@
     "date": "2026-08",
     "action": "Lowers",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    },
    {
     "bank": "Susquehanna",
@@ -1646,7 +1646,7 @@
     "date": "2026-08",
     "action": "Raises",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    }
   ],
   "PAMP": [
@@ -1658,7 +1658,7 @@
     "date": "2026-11",
     "action": "Lowers",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    }
   ],
   "VIST": [
@@ -1670,7 +1670,7 @@
     "date": "2026-10",
     "action": "Lowers",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    }
   ],
   "GGAL": [
@@ -1682,7 +1682,7 @@
     "date": "2026-10",
     "action": "Lowers",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    }
   ],
   "YPF": [
@@ -1694,7 +1694,7 @@
     "date": "2026-10",
     "action": "Lowers",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    },
    {
     "bank": "UBS",
@@ -1704,7 +1704,7 @@
     "date": "2026-08",
     "action": "Raises",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    }
   ],
   "NFLX": [
@@ -1716,7 +1716,7 @@
     "date": "2026-10",
     "action": "Lowers",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    },
    {
     "bank": "Pivotal Research",
@@ -1726,7 +1726,7 @@
     "date": "2026-10",
     "action": "Lowers",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    },
    {
     "bank": "UBS",
@@ -1736,7 +1736,7 @@
     "date": "2026-10",
     "action": "Lowers",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    },
    {
     "bank": "Citigroup",
@@ -1746,7 +1746,7 @@
     "date": "2026-10",
     "action": "Lowers",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    },
    {
     "bank": "Oppenheimer",
@@ -1756,7 +1756,7 @@
     "date": "2026-10",
     "action": "Lowers",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    },
    {
     "bank": "Morgan Stanley",
@@ -1766,7 +1766,7 @@
     "date": "2026-10",
     "action": "Lowers",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    },
    {
     "bank": "JP Morgan",
@@ -1776,7 +1776,7 @@
     "date": "2026-10",
     "action": "Lowers",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    },
    {
     "bank": "TD Cowen",
@@ -1786,7 +1786,7 @@
     "date": "2026-10",
     "action": "Maintains",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    }
   ],
   "UBER": [
@@ -1798,7 +1798,7 @@
     "date": "2026-11",
     "action": "Raises",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    },
    {
     "bank": "Rosenblatt",
@@ -1808,7 +1808,7 @@
     "date": "2026-11",
     "action": "Lowers",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    },
    {
     "bank": "Barclays",
@@ -1818,7 +1818,7 @@
     "date": "2026-11",
     "action": "Lowers",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    },
    {
     "bank": "Bernstein",
@@ -1828,7 +1828,7 @@
     "date": "2026-11",
     "action": "Lowers",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    },
    {
     "bank": "Wells Fargo",
@@ -1838,7 +1838,7 @@
     "date": "2026-11",
     "action": "Lowers",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    },
    {
     "bank": "Guggenheim",
@@ -1848,7 +1848,7 @@
     "date": "2026-11",
     "action": "Maintains",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    },
    {
     "bank": "Keybanc",
@@ -1858,7 +1858,7 @@
     "date": "2026-11",
     "action": "Lowers",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    },
    {
     "bank": "Wedbush",
@@ -1868,7 +1868,7 @@
     "date": "2026-11",
     "action": "Maintains",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    }
   ],
   "VST": [
@@ -1880,7 +1880,7 @@
     "date": "2026-11",
     "action": "Lowers",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    },
    {
     "bank": "Bernstein",
@@ -1890,7 +1890,7 @@
     "date": "2026-11",
     "action": "Maintains",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    },
    {
     "bank": "CIBC",
@@ -1900,7 +1900,7 @@
     "date": "2026-10",
     "action": "Lowers",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    },
    {
     "bank": "Wells Fargo",
@@ -1910,7 +1910,7 @@
     "date": "2026-10",
     "action": "Lowers",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    },
    {
     "bank": "B of A Securities",
@@ -1920,7 +1920,7 @@
     "date": "2026-10",
     "action": "Lowers",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    },
    {
     "bank": "HSBC",
@@ -1930,7 +1930,7 @@
     "date": "2026-10",
     "action": "Announces",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    },
    {
     "bank": "Morgan Stanley",
@@ -1940,7 +1940,7 @@
     "date": "2026-10",
     "action": "Lowers",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    },
    {
     "bank": "BMO Capital",
@@ -1950,7 +1950,7 @@
     "date": "2026-10",
     "action": "Lowers",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    }
   ],
   "KO": [
@@ -1962,7 +1962,7 @@
     "date": "2026-10",
     "action": "Raises",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    },
    {
     "bank": "UBS",
@@ -1972,7 +1972,7 @@
     "date": "2026-10",
     "action": "Raises",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    },
    {
     "bank": "Citigroup",
@@ -1982,7 +1982,7 @@
     "date": "2026-10",
     "action": "Raises",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    },
    {
     "bank": "JP Morgan",
@@ -1992,7 +1992,7 @@
     "date": "2026-10",
     "action": "Raises",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    },
    {
     "bank": "TD Cowen",
@@ -2002,7 +2002,7 @@
     "date": "2026-10",
     "action": "Raises",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    },
    {
     "bank": "Piper Sandler",
@@ -2012,7 +2012,7 @@
     "date": "2026-10",
     "action": "Raises",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    },
    {
     "bank": "Wells Fargo",
@@ -2022,7 +2022,7 @@
     "date": "2026-10",
     "action": "Raises",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    },
    {
     "bank": "RBC Capital",
@@ -2032,7 +2032,7 @@
     "date": "2026-10",
     "action": "Maintains",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    }
   ],
   "JNJ": [
@@ -2044,7 +2044,7 @@
     "date": "2026-10",
     "action": "Raises",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    },
    {
     "bank": "Morgan Stanley",
@@ -2054,7 +2054,7 @@
     "date": "2026-10",
     "action": "Lowers",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    },
    {
     "bank": "Leerink Partners",
@@ -2064,7 +2064,7 @@
     "date": "2026-10",
     "action": "Lowers",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    },
    {
     "bank": "RBC Capital",
@@ -2074,7 +2074,7 @@
     "date": "2026-10",
     "action": "Lowers",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    },
    {
     "bank": "Guggenheim",
@@ -2084,7 +2084,7 @@
     "date": "2026-10",
     "action": "Maintains",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    },
    {
     "bank": "Citigroup",
@@ -2094,7 +2094,7 @@
     "date": "2026-10",
     "action": "Raises",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    },
    {
     "bank": "JP Morgan",
@@ -2104,7 +2104,7 @@
     "date": "2026-09",
     "action": "Raises",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    },
    {
     "bank": "HSBC",
@@ -2114,7 +2114,7 @@
     "date": "2026-09",
     "action": "Raises",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    }
   ],
   "PG": [
@@ -2126,7 +2126,7 @@
     "date": "2026-10",
     "action": "Raises",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    },
    {
     "bank": "Piper Sandler",
@@ -2136,7 +2136,7 @@
     "date": "2026-10",
     "action": "Raises",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    },
    {
     "bank": "Freedom Broker",
@@ -2146,7 +2146,7 @@
     "date": "2026-10",
     "action": "Announces",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    },
    {
     "bank": "UBS",
@@ -2156,7 +2156,7 @@
     "date": "2026-10",
     "action": "Raises",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    },
    {
     "bank": "Citigroup",
@@ -2166,7 +2166,7 @@
     "date": "2026-10",
     "action": "Raises",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    },
    {
     "bank": "BNP Paribas",
@@ -2176,7 +2176,7 @@
     "date": "2026-10",
     "action": "Raises",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    },
    {
     "bank": "JP Morgan",
@@ -2186,7 +2186,7 @@
     "date": "2026-10",
     "action": "Raises",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    },
    {
     "bank": "Evercore ISI Group",
@@ -2196,7 +2196,7 @@
     "date": "2026-10",
     "action": "Raises",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    }
   ],
   "WMT": [
@@ -2208,7 +2208,7 @@
     "date": "2026-11",
     "action": "Maintains",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    },
    {
     "bank": "Mizuho",
@@ -2218,7 +2218,7 @@
     "date": "2026-11",
     "action": "Raises",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    },
    {
     "bank": "UBS",
@@ -2228,7 +2228,7 @@
     "date": "2026-11",
     "action": "Raises",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    },
    {
     "bank": "JP Morgan",
@@ -2238,7 +2238,7 @@
     "date": "2026-11",
     "action": "Raises",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    },
    {
     "bank": "Evercore ISI Group",
@@ -2248,7 +2248,7 @@
     "date": "2026-10",
     "action": "Raises",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    },
    {
     "bank": "Deutsche Bank",
@@ -2258,7 +2258,7 @@
     "date": "2026-10",
     "action": "Raises",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    },
    {
     "bank": "DA Davidson",
@@ -2268,7 +2268,7 @@
     "date": "2026-09",
     "action": "Maintains",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    },
    {
     "bank": "Tigress Financial",
@@ -2278,7 +2278,7 @@
     "date": "2026-08",
     "action": "Raises",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    }
   ],
   "GOOGL": [
@@ -2290,7 +2290,7 @@
     "date": "2026-11",
     "action": "Lowers",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    },
    {
     "bank": "Citigroup",
@@ -2300,7 +2300,7 @@
     "date": "2026-10",
     "action": "Lowers",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    },
    {
     "bank": "Bernstein",
@@ -2310,7 +2310,7 @@
     "date": "2026-10",
     "action": "Lowers",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    },
    {
     "bank": "RBC Capital",
@@ -2320,7 +2320,7 @@
     "date": "2026-10",
     "action": "Lowers",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    },
    {
     "bank": "UBS",
@@ -2330,7 +2330,7 @@
     "date": "2026-10",
     "action": "Lowers",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    },
    {
     "bank": "Morgan Stanley",
@@ -2340,7 +2340,7 @@
     "date": "2026-10",
     "action": "Lowers",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    },
    {
     "bank": "DA Davidson",
@@ -2350,7 +2350,7 @@
     "date": "2026-10",
     "action": "Lowers",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    },
    {
     "bank": "Barclays",
@@ -2360,7 +2360,7 @@
     "date": "2026-10",
     "action": "Lowers",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    }
   ],
   "V": [
@@ -2372,7 +2372,7 @@
     "date": "2026-11",
     "action": "Raises",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    },
    {
     "bank": "Citigroup",
@@ -2382,7 +2382,7 @@
     "date": "2026-11",
     "action": "Raises",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    },
    {
     "bank": "Truist Securities",
@@ -2392,7 +2392,7 @@
     "date": "2026-11",
     "action": "Raises",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    },
    {
     "bank": "Cantor Fitzgerald",
@@ -2402,7 +2402,7 @@
     "date": "2026-10",
     "action": "Raises",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    },
    {
     "bank": "Macquarie",
@@ -2412,7 +2412,7 @@
     "date": "2026-10",
     "action": "Raises",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    },
    {
     "bank": "Wells Fargo",
@@ -2422,7 +2422,7 @@
     "date": "2026-10",
     "action": "Raises",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    },
    {
     "bank": "JP Morgan",
@@ -2432,7 +2432,7 @@
     "date": "2026-10",
     "action": "Raises",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    },
    {
     "bank": "BMO Capital",
@@ -2442,7 +2442,7 @@
     "date": "2026-10",
     "action": "Raises",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    }
   ],
   "COST": [
@@ -2454,7 +2454,7 @@
     "date": "2026-11",
     "action": "Raises",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    },
    {
     "bank": "JP Morgan",
@@ -2464,7 +2464,7 @@
     "date": "2026-11",
     "action": "Raises",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    },
    {
     "bank": "CICC",
@@ -2474,7 +2474,7 @@
     "date": "2026-10",
     "action": "Announces",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    },
    {
     "bank": "Tigress Financial",
@@ -2484,7 +2484,7 @@
     "date": "2026-10",
     "action": "Raises",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    },
    {
     "bank": "RBC Capital",
@@ -2494,7 +2494,7 @@
     "date": "2026-10",
     "action": "Maintains",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    },
    {
     "bank": "Deutsche Bank",
@@ -2504,7 +2504,7 @@
     "date": "2026-09",
     "action": "Lowers",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    },
    {
     "bank": "Argus Research",
@@ -2514,7 +2514,7 @@
     "date": "2026-09",
     "action": "Maintains",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    },
    {
     "bank": "Freedom Broker",
@@ -2524,7 +2524,7 @@
     "date": "2026-09",
     "action": "Lowers",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    }
   ],
   "JPM": [
@@ -2536,7 +2536,7 @@
     "date": "2026-11",
     "action": "Raises",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    },
    {
     "bank": "Citigroup",
@@ -2546,7 +2546,7 @@
     "date": "2026-10",
     "action": "Lowers",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    },
    {
     "bank": "Truist Securities",
@@ -2556,7 +2556,7 @@
     "date": "2026-10",
     "action": "Raises",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    },
    {
     "bank": "Barclays",
@@ -2566,7 +2566,7 @@
     "date": "2026-10",
     "action": "Raises",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    },
    {
     "bank": "RBC Capital",
@@ -2576,7 +2576,7 @@
     "date": "2026-10",
     "action": "Maintains",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    },
    {
     "bank": "Morgan Stanley",
@@ -2586,7 +2586,7 @@
     "date": "2026-10",
     "action": "Raises",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    },
    {
     "bank": "Baird",
@@ -2596,7 +2596,7 @@
     "date": "2026-10",
     "action": "Raises",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    },
    {
     "bank": "HSBC",
@@ -2606,7 +2606,7 @@
     "date": "2026-09",
     "action": "Raises",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    }
   ],
   "ORCL": [
@@ -2618,7 +2618,7 @@
     "date": "2026-11",
     "action": "Raises",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    },
    {
     "bank": "TD Cowen",
@@ -2628,7 +2628,7 @@
     "date": "2026-10",
     "action": "Maintains",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    },
    {
     "bank": "Oppenheimer",
@@ -2638,7 +2638,7 @@
     "date": "2026-10",
     "action": "Maintains",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    },
    {
     "bank": "Piper Sandler",
@@ -2648,7 +2648,7 @@
     "date": "2026-10",
     "action": "Maintains",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    },
    {
     "bank": "Wells Fargo",
@@ -2658,7 +2658,7 @@
     "date": "2026-10",
     "action": "Lowers",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    },
    {
     "bank": "Goldman Sachs",
@@ -2668,7 +2668,7 @@
     "date": "2026-10",
     "action": "Lowers",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    },
    {
     "bank": "Cantor Fitzgerald",
@@ -2678,7 +2678,7 @@
     "date": "2026-10",
     "action": "Maintains",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    },
    {
     "bank": "Citizens",
@@ -2688,7 +2688,7 @@
     "date": "2026-10",
     "action": "Maintains",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    }
   ],
   "PLTR": [
@@ -2700,7 +2700,7 @@
     "date": "2026-11",
     "action": "Raises",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    },
    {
     "bank": "Citigroup",
@@ -2710,7 +2710,7 @@
     "date": "2026-11",
     "action": "Raises",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    },
    {
     "bank": "Truist Securities",
@@ -2720,7 +2720,7 @@
     "date": "2026-11",
     "action": "Raises",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    },
    {
     "bank": "DA Davidson",
@@ -2730,7 +2730,7 @@
     "date": "2026-11",
     "action": "Maintains",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    },
    {
     "bank": "RBC Capital",
@@ -2740,7 +2740,7 @@
     "date": "2026-11",
     "action": "Raises",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    },
    {
     "bank": "Rosenblatt",
@@ -2750,7 +2750,7 @@
     "date": "2026-11",
     "action": "Maintains",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    },
    {
     "bank": "Cantor Fitzgerald",
@@ -2760,7 +2760,7 @@
     "date": "2026-11",
     "action": "Maintains",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    },
    {
     "bank": "Morgan Stanley",
@@ -2770,7 +2770,7 @@
     "date": "2026-11",
     "action": "Raises",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    }
   ],
   "AMD": [
@@ -2782,7 +2782,7 @@
     "date": "2026-11",
     "action": "Raises",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    },
    {
     "bank": "RBC Capital",
@@ -2792,7 +2792,7 @@
     "date": "2026-11",
     "action": "Maintains",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    },
    {
     "bank": "Oppenheimer",
@@ -2802,7 +2802,7 @@
     "date": "2026-11",
     "action": "Announces",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    },
    {
     "bank": "UBS",
@@ -2812,7 +2812,7 @@
     "date": "2026-11",
     "action": "Lowers",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    },
    {
     "bank": "JP Morgan",
@@ -2822,7 +2822,7 @@
     "date": "2026-11",
     "action": "Raises",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    },
    {
     "bank": "Morgan Stanley",
@@ -2832,7 +2832,7 @@
     "date": "2026-11",
     "action": "Raises",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    },
    {
     "bank": "Piper Sandler",
@@ -2842,7 +2842,7 @@
     "date": "2026-11",
     "action": "Raises",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    },
    {
     "bank": "Wells Fargo",
@@ -2852,7 +2852,7 @@
     "date": "2026-11",
     "action": "Lowers",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    }
   ],
   "COIN": [
@@ -2864,7 +2864,7 @@
     "date": "2026-11",
     "action": "Lowers",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    },
    {
     "bank": "Freedom Broker",
@@ -2874,7 +2874,7 @@
     "date": "2026-11",
     "action": "Lowers",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    },
    {
     "bank": "Keefe, Bruyette & Woods",
@@ -2884,7 +2884,7 @@
     "date": "2026-11",
     "action": "Lowers",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    },
    {
     "bank": "Cantor Fitzgerald",
@@ -2894,7 +2894,7 @@
     "date": "2026-11",
     "action": "Lowers",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    },
    {
     "bank": "Morgan Stanley",
@@ -2904,7 +2904,7 @@
     "date": "2026-11",
     "action": "Lowers",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    },
    {
     "bank": "Rosenblatt",
@@ -2914,7 +2914,7 @@
     "date": "2026-10",
     "action": "Lowers",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    },
    {
     "bank": "Canaccord Genuity",
@@ -2924,7 +2924,7 @@
     "date": "2026-10",
     "action": "Lowers",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    },
    {
     "bank": "JP Morgan",
@@ -2934,7 +2934,7 @@
     "date": "2026-10",
     "action": "Lowers",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    }
   ]
  },
@@ -2946,7 +2946,7 @@
     "type": "earnings",
     "importance": "high",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    }
   ],
   "ACN": [
@@ -2956,7 +2956,7 @@
     "type": "earnings",
     "importance": "high",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    }
   ],
   "MSFT": [
@@ -2966,7 +2966,7 @@
     "type": "earnings",
     "importance": "high",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    }
   ],
   "PANW": [
@@ -2976,7 +2976,7 @@
     "type": "earnings",
     "importance": "high",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    }
   ],
   "ADBE": [
@@ -2986,7 +2986,7 @@
     "type": "earnings",
     "importance": "high",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    }
   ],
   "GGAL": [
@@ -2996,7 +2996,7 @@
     "type": "earnings",
     "importance": "medium",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    }
   ],
   "NFLX": [
@@ -3006,7 +3006,7 @@
     "type": "earnings",
     "importance": "medium",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    }
   ],
   "UBER": [
@@ -3016,7 +3016,7 @@
     "type": "earnings",
     "importance": "medium",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    }
   ],
   "PG": [
@@ -3026,7 +3026,7 @@
     "type": "earnings",
     "importance": "medium",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    }
   ],
   "WMT": [
@@ -3036,7 +3036,7 @@
     "type": "earnings",
     "importance": "medium",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    }
   ],
   "V": [
@@ -3046,7 +3046,7 @@
     "type": "earnings",
     "importance": "medium",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    }
   ],
   "COST": [
@@ -3056,7 +3056,7 @@
     "type": "earnings",
     "importance": "medium",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    }
   ],
   "JPM": [
@@ -3066,7 +3066,7 @@
     "type": "earnings",
     "importance": "medium",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    }
   ],
   "ORCL": [
@@ -3076,7 +3076,7 @@
     "type": "earnings",
     "importance": "medium",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    }
   ],
   "PLTR": [
@@ -3086,7 +3086,7 @@
     "type": "earnings",
     "importance": "medium",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    }
   ],
   "AMD": [
@@ -3096,7 +3096,7 @@
     "type": "earnings",
     "importance": "medium",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    }
   ],
   "META": [
@@ -3106,7 +3106,7 @@
     "type": "earnings",
     "importance": "high",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    }
   ],
   "JNJ": [
@@ -3116,7 +3116,7 @@
     "type": "earnings",
     "importance": "medium",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    }
   ],
   "MCD": [
@@ -3126,7 +3126,7 @@
     "type": "earnings",
     "importance": "medium",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    }
   ],
   "YPF": [
@@ -3136,7 +3136,7 @@
     "type": "earnings",
     "importance": "medium",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    }
   ],
   "KO": [
@@ -3146,7 +3146,7 @@
     "type": "earnings",
     "importance": "medium",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    }
   ],
   "GOOGL": [
@@ -3156,7 +3156,7 @@
     "type": "earnings",
     "importance": "medium",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    }
   ],
   "COIN": [
@@ -3166,7 +3166,7 @@
     "type": "earnings",
     "importance": "medium",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    }
   ],
   "NVDA": [
@@ -3176,7 +3176,7 @@
     "type": "earnings",
     "importance": "high",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    }
   ],
   "MELI": [
@@ -3186,7 +3186,7 @@
     "type": "earnings",
     "importance": "high",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    }
   ],
   "NU": [
@@ -3196,7 +3196,7 @@
     "type": "earnings",
     "importance": "high",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    }
   ],
   "PAMP": [
@@ -3206,7 +3206,7 @@
     "type": "earnings",
     "importance": "medium",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    }
   ],
   "VIST": [
@@ -3216,7 +3216,7 @@
     "type": "earnings",
     "importance": "medium",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    }
   ],
   "VST": [
@@ -3226,14 +3226,14 @@
     "type": "earnings",
     "importance": "medium",
     "fuente": "Yahoo",
-    "traido": "2026-12-31T00:29:38.905Z"
+    "traido": "2026-12-31T07:59:37.787Z"
    }
   ]
  },
  "directivos": {
   "NVDA": {
    "fuente": "Yahoo",
-   "traido": "2026-12-31T00:29:38.905Z",
+   "traido": "2026-12-31T07:59:37.787Z",
    "compras": 0,
    "ventas": 8,
    "montoCompras": 0,
@@ -3265,7 +3265,7 @@
   },
   "META": {
    "fuente": "Yahoo",
-   "traido": "2026-12-31T00:29:38.905Z",
+   "traido": "2026-12-31T07:59:37.787Z",
    "compras": 0,
    "ventas": 27,
    "montoCompras": 0,
@@ -3297,7 +3297,7 @@
   },
   "MSFT": {
    "fuente": "Yahoo",
-   "traido": "2026-12-31T00:29:38.905Z",
+   "traido": "2026-12-31T07:59:37.787Z",
    "compras": 0,
    "ventas": 7,
    "montoCompras": 0,
@@ -3329,7 +3329,7 @@
   },
   "ADBE": {
    "fuente": "Yahoo",
-   "traido": "2026-12-31T00:29:38.905Z",
+   "traido": "2026-12-31T07:59:37.787Z",
    "compras": 0,
    "ventas": 2,
    "montoCompras": 0,
@@ -3361,7 +3361,7 @@
   },
   "MU": {
    "fuente": "Yahoo",
-   "traido": "2026-12-31T00:29:38.905Z",
+   "traido": "2026-12-31T07:59:37.787Z",
    "compras": 0,
    "ventas": 7,
    "montoCompras": 0,
@@ -3393,7 +3393,7 @@
   },
   "PANW": {
    "fuente": "Yahoo",
-   "traido": "2026-12-31T00:29:38.905Z",
+   "traido": "2026-12-31T07:59:37.787Z",
    "compras": 0,
    "ventas": 17,
    "montoCompras": 0,
@@ -3425,7 +3425,7 @@
   },
   "MELI": {
    "fuente": "Yahoo",
-   "traido": "2026-12-31T00:29:38.905Z",
+   "traido": "2026-12-31T07:59:37.787Z",
    "compras": 1,
    "ventas": 0,
    "montoCompras": 5027851,
@@ -3443,7 +3443,7 @@
   },
   "ACN": {
    "fuente": "Yahoo",
-   "traido": "2026-12-31T00:29:38.905Z",
+   "traido": "2026-12-31T07:59:37.787Z",
    "compras": 2,
    "ventas": 2,
    "montoCompras": 3200889,
@@ -3475,7 +3475,7 @@
   },
   "MCD": {
    "fuente": "Yahoo",
-   "traido": "2026-12-31T00:29:38.905Z",
+   "traido": "2026-12-31T07:59:37.787Z",
    "compras": 0,
    "ventas": 2,
    "montoCompras": 0,
@@ -3507,7 +3507,7 @@
   },
   "NU": {
    "fuente": "Yahoo",
-   "traido": "2026-12-31T00:29:38.905Z",
+   "traido": "2026-12-31T07:59:37.787Z",
    "compras": 0,
    "ventas": 9,
    "montoCompras": 0,
@@ -3539,7 +3539,7 @@
   },
   "PAMP": {
    "fuente": "Yahoo",
-   "traido": "2026-12-31T00:29:38.905Z",
+   "traido": "2026-12-31T07:59:37.787Z",
    "compras": 12,
    "ventas": 1,
    "montoCompras": 57367656,
@@ -3571,7 +3571,7 @@
   },
   "YPF": {
    "fuente": "Yahoo",
-   "traido": "2026-12-31T00:29:38.905Z",
+   "traido": "2026-12-31T07:59:37.787Z",
    "compras": 5,
    "ventas": 0,
    "montoCompras": 1655867,
@@ -3603,7 +3603,7 @@
   },
   "NFLX": {
    "fuente": "Yahoo",
-   "traido": "2026-12-31T00:29:38.905Z",
+   "traido": "2026-12-31T07:59:37.787Z",
    "compras": 0,
    "ventas": 12,
    "montoCompras": 0,
@@ -3635,7 +3635,7 @@
   },
   "UBER": {
    "fuente": "Yahoo",
-   "traido": "2026-12-31T00:29:38.905Z",
+   "traido": "2026-12-31T07:59:37.787Z",
    "compras": 2,
    "ventas": 2,
    "montoCompras": 15314016,
@@ -3667,7 +3667,7 @@
   },
   "VST": {
    "fuente": "Yahoo",
-   "traido": "2026-12-31T00:29:38.905Z",
+   "traido": "2026-12-31T07:59:37.787Z",
    "compras": 2,
    "ventas": 5,
    "montoCompras": 1173069,
@@ -3699,7 +3699,7 @@
   },
   "KO": {
    "fuente": "Yahoo",
-   "traido": "2026-12-31T00:29:38.905Z",
+   "traido": "2026-12-31T07:59:37.787Z",
    "compras": 0,
    "ventas": 11,
    "montoCompras": 0,
@@ -3731,7 +3731,7 @@
   },
   "JNJ": {
    "fuente": "Yahoo",
-   "traido": "2026-12-31T00:29:38.905Z",
+   "traido": "2026-12-31T07:59:37.787Z",
    "compras": 0,
    "ventas": 6,
    "montoCompras": 0,
@@ -3763,7 +3763,7 @@
   },
   "PG": {
    "fuente": "Yahoo",
-   "traido": "2026-12-31T00:29:38.905Z",
+   "traido": "2026-12-31T07:59:37.787Z",
    "compras": 0,
    "ventas": 11,
    "montoCompras": 0,
@@ -3795,7 +3795,7 @@
   },
   "WMT": {
    "fuente": "Yahoo",
-   "traido": "2026-12-31T00:29:38.905Z",
+   "traido": "2026-12-31T07:59:37.787Z",
    "compras": 0,
    "ventas": 13,
    "montoCompras": 0,
@@ -3827,7 +3827,7 @@
   },
   "GOOGL": {
    "fuente": "Yahoo",
-   "traido": "2026-12-31T00:29:38.905Z",
+   "traido": "2026-12-31T07:59:37.787Z",
    "compras": 0,
    "ventas": 0,
    "montoCompras": 0,
@@ -3859,7 +3859,7 @@
   },
   "V": {
    "fuente": "Yahoo",
-   "traido": "2026-12-31T00:29:38.905Z",
+   "traido": "2026-12-31T07:59:37.787Z",
    "compras": 0,
    "ventas": 16,
    "montoCompras": 0,
@@ -3891,7 +3891,7 @@
   },
   "COST": {
    "fuente": "Yahoo",
-   "traido": "2026-12-31T00:29:38.905Z",
+   "traido": "2026-12-31T07:59:37.787Z",
    "compras": 0,
    "ventas": 9,
    "montoCompras": 0,
@@ -3923,7 +3923,7 @@
   },
   "JPM": {
    "fuente": "Yahoo",
-   "traido": "2026-12-31T00:29:38.905Z",
+   "traido": "2026-12-31T07:59:37.787Z",
    "compras": 0,
    "ventas": 2,
    "montoCompras": 0,
@@ -3955,7 +3955,7 @@
   },
   "ORCL": {
    "fuente": "Yahoo",
-   "traido": "2026-12-31T00:29:38.905Z",
+   "traido": "2026-12-31T07:59:37.787Z",
    "compras": 1,
    "ventas": 3,
    "montoCompras": 3483800,
@@ -3987,7 +3987,7 @@
   },
   "PLTR": {
    "fuente": "Yahoo",
-   "traido": "2026-12-31T00:29:38.905Z",
+   "traido": "2026-12-31T07:59:37.787Z",
    "compras": 1,
    "ventas": 27,
    "montoCompras": 122253519,
@@ -4019,7 +4019,7 @@
   },
   "AMD": {
    "fuente": "Yahoo",
-   "traido": "2026-12-31T00:29:38.905Z",
+   "traido": "2026-12-31T07:59:37.787Z",
    "compras": 0,
    "ventas": 17,
    "montoCompras": 0,
@@ -4051,7 +4051,7 @@
   },
   "COIN": {
    "fuente": "Yahoo",
-   "traido": "2026-12-31T00:29:38.905Z",
+   "traido": "2026-12-31T07:59:37.787Z",
    "compras": 0,
    "ventas": 8,
    "montoCompras": 0,
@@ -4113,7 +4113,7 @@
    "superados": 4,
    "total": 4,
    "fuente": "Yahoo",
-   "traido": "2026-12-31T00:29:38.905Z"
+   "traido": "2026-12-31T07:59:37.787Z"
   },
   "META": {
    "trimestres": [
@@ -4145,7 +4145,7 @@
    "superados": 2,
    "total": 4,
    "fuente": "Yahoo",
-   "traido": "2026-12-31T00:29:38.905Z"
+   "traido": "2026-12-31T07:59:37.787Z"
   },
   "MSFT": {
    "trimestres": [
@@ -4177,7 +4177,7 @@
    "superados": 4,
    "total": 4,
    "fuente": "Yahoo",
-   "traido": "2026-12-31T00:29:38.905Z"
+   "traido": "2026-12-31T07:59:37.787Z"
   },
   "ADBE": {
    "trimestres": [
@@ -4209,7 +4209,7 @@
    "superados": 3,
    "total": 4,
    "fuente": "Yahoo",
-   "traido": "2026-12-31T00:29:38.905Z"
+   "traido": "2026-12-31T07:59:37.787Z"
   },
   "MU": {
    "trimestres": [
@@ -4241,7 +4241,7 @@
    "superados": 4,
    "total": 4,
    "fuente": "Yahoo",
-   "traido": "2026-12-31T00:29:38.905Z"
+   "traido": "2026-12-31T07:59:37.787Z"
   },
   "PANW": {
    "trimestres": [
@@ -4273,7 +4273,7 @@
    "superados": 4,
    "total": 4,
    "fuente": "Yahoo",
-   "traido": "2026-12-31T00:29:38.905Z"
+   "traido": "2026-12-31T07:59:37.787Z"
   },
   "MELI": {
    "trimestres": [
@@ -4305,7 +4305,7 @@
    "superados": 2,
    "total": 4,
    "fuente": "Yahoo",
-   "traido": "2026-12-31T00:29:38.905Z"
+   "traido": "2026-12-31T07:59:37.787Z"
   },
   "ACN": {
    "trimestres": [
@@ -4337,7 +4337,7 @@
    "superados": 4,
    "total": 4,
    "fuente": "Yahoo",
-   "traido": "2026-12-31T00:29:38.905Z"
+   "traido": "2026-12-31T07:59:37.787Z"
   },
   "MCD": {
    "trimestres": [
@@ -4369,7 +4369,7 @@
    "superados": 4,
    "total": 4,
    "fuente": "Yahoo",
-   "traido": "2026-12-31T00:29:38.905Z"
+   "traido": "2026-12-31T07:59:37.787Z"
   },
   "NU": {
    "trimestres": [
@@ -4401,7 +4401,7 @@
    "superados": 2,
    "total": 4,
    "fuente": "Yahoo",
-   "traido": "2026-12-31T00:29:38.905Z"
+   "traido": "2026-12-31T07:59:37.787Z"
   },
   "PAMP": {
    "trimestres": [
@@ -4433,7 +4433,7 @@
    "superados": 4,
    "total": 4,
    "fuente": "Yahoo",
-   "traido": "2026-12-31T00:29:38.905Z"
+   "traido": "2026-12-31T07:59:37.787Z"
   },
   "VIST": {
    "trimestres": [
@@ -4465,7 +4465,7 @@
    "superados": 0,
    "total": 4,
    "fuente": "Yahoo",
-   "traido": "2026-12-31T00:29:38.905Z"
+   "traido": "2026-12-31T07:59:37.787Z"
   },
   "GGAL": {
    "trimestres": [
@@ -4497,7 +4497,7 @@
    "superados": 1,
    "total": 4,
    "fuente": "Yahoo",
-   "traido": "2026-12-31T00:29:38.905Z"
+   "traido": "2026-12-31T07:59:37.787Z"
   },
   "YPF": {
    "trimestres": [
@@ -4529,7 +4529,7 @@
    "superados": 3,
    "total": 4,
    "fuente": "Yahoo",
-   "traido": "2026-12-31T00:29:38.905Z"
+   "traido": "2026-12-31T07:59:37.787Z"
   },
   "NFLX": {
    "trimestres": [
@@ -4561,7 +4561,7 @@
    "superados": 3,
    "total": 4,
    "fuente": "Yahoo",
-   "traido": "2026-12-31T00:29:38.905Z"
+   "traido": "2026-12-31T07:59:37.787Z"
   },
   "UBER": {
    "trimestres": [
@@ -4593,7 +4593,7 @@
    "superados": 1,
    "total": 4,
    "fuente": "Yahoo",
-   "traido": "2026-12-31T00:29:38.905Z"
+   "traido": "2026-12-31T07:59:37.787Z"
   },
   "VST": {
    "trimestres": [
@@ -4625,7 +4625,7 @@
    "superados": 2,
    "total": 4,
    "fuente": "Yahoo",
-   "traido": "2026-12-31T00:29:38.905Z"
+   "traido": "2026-12-31T07:59:37.787Z"
   },
   "KO": {
    "trimestres": [
@@ -4657,7 +4657,7 @@
    "superados": 4,
    "total": 4,
    "fuente": "Yahoo",
-   "traido": "2026-12-31T00:29:38.905Z"
+   "traido": "2026-12-31T07:59:37.787Z"
   },
   "JNJ": {
    "trimestres": [
@@ -4689,7 +4689,7 @@
    "superados": 3,
    "total": 4,
    "fuente": "Yahoo",
-   "traido": "2026-12-31T00:29:38.905Z"
+   "traido": "2026-12-31T07:59:37.787Z"
   },
   "PG": {
    "trimestres": [
@@ -4721,7 +4721,7 @@
    "superados": 4,
    "total": 4,
    "fuente": "Yahoo",
-   "traido": "2026-12-31T00:29:38.905Z"
+   "traido": "2026-12-31T07:59:37.787Z"
   },
   "WMT": {
    "trimestres": [
@@ -4753,7 +4753,7 @@
    "superados": 4,
    "total": 4,
    "fuente": "Yahoo",
-   "traido": "2026-12-31T00:29:38.905Z"
+   "traido": "2026-12-31T07:59:37.787Z"
   },
   "GOOGL": {
    "trimestres": [
@@ -4785,7 +4785,7 @@
    "superados": 3,
    "total": 4,
    "fuente": "Yahoo",
-   "traido": "2026-12-31T00:29:38.905Z"
+   "traido": "2026-12-31T07:59:37.787Z"
   },
   "V": {
    "trimestres": [
@@ -4817,7 +4817,7 @@
    "superados": 4,
    "total": 4,
    "fuente": "Yahoo",
-   "traido": "2026-12-31T00:29:38.905Z"
+   "traido": "2026-12-31T07:59:37.787Z"
   },
   "COST": {
    "trimestres": [
@@ -4849,7 +4849,7 @@
    "superados": 3,
    "total": 4,
    "fuente": "Yahoo",
-   "traido": "2026-12-31T00:29:38.905Z"
+   "traido": "2026-12-31T07:59:37.787Z"
   },
   "JPM": {
    "trimestres": [
@@ -4881,7 +4881,7 @@
    "superados": 2,
    "total": 4,
    "fuente": "Yahoo",
-   "traido": "2026-12-31T00:29:38.905Z"
+   "traido": "2026-12-31T07:59:37.787Z"
   },
   "ORCL": {
    "trimestres": [
@@ -4913,7 +4913,7 @@
    "superados": 4,
    "total": 4,
    "fuente": "Yahoo",
-   "traido": "2026-12-31T00:29:38.905Z"
+   "traido": "2026-12-31T07:59:37.787Z"
   },
   "PLTR": {
    "trimestres": [
@@ -4945,7 +4945,7 @@
    "superados": 4,
    "total": 4,
    "fuente": "Yahoo",
-   "traido": "2026-12-31T00:29:38.905Z"
+   "traido": "2026-12-31T07:59:37.787Z"
   },
   "AMD": {
    "trimestres": [
@@ -4977,7 +4977,7 @@
    "superados": 4,
    "total": 4,
    "fuente": "Yahoo",
-   "traido": "2026-12-31T00:29:38.905Z"
+   "traido": "2026-12-31T07:59:37.787Z"
   },
   "COIN": {
    "trimestres": [
@@ -5009,48 +5009,62 @@
    "superados": 1,
    "total": 4,
    "fuente": "Yahoo",
-   "traido": "2026-12-31T00:29:38.905Z"
+   "traido": "2026-12-31T07:59:37.787Z"
   }
  },
  "news": {
   "NVDA": [
    {
-    "title": "Hydra Host co-founder thinks OpenAI Jalapeno chip unlikely to dent Nvidia's lead",
-    "url": "https://finance.yahoo.com/video/hydra-host-co-founder-thinks-220500391.html?.tsrc=rss",
+    "title": "Nvidia Stock Is Down About 25% This Year, but Vanguard's Tech ETF Is Up About 15%. Here's My Pick.",
+    "url": "https://www.fool.com/investing/2026/12/31/nvidia-stock-is-down-about-25-this-year-but-vanguard-s-tech-etf-is-up-about-15-here-s-my-pick/?.tsrc=rss",
     "source": "Yahoo Finance",
-    "published": "Wed, 30 Dec 2026 22:05:00 +0000",
-    "titleEs": "El cofundador de Hydra Host cree que es poco probable que el chip OpenAI Jalapeno afecte el liderazgo de Nvidia"
+    "published": "Thu, 31 Dec 2026 06:23:01 +0000",
+    "titleEs": "Las acciones de Nvidia han bajado aproximadamente un 25% este año, pero el ETF tecnológico de Vanguard ha subido aproximadamente un 15%. Aquí está mi elección."
    },
    {
-    "title": "OpenAI's chip bet could change its IPO story",
-    "url": "https://finance.yahoo.com/video/openais-chip-bet-could-change-its-ipo-story-220355143.html?.tsrc=rss",
+    "title": "Cash, Bribes And Restricted Nvidia Chips: Super Micro Lawsuit Lifts Lid On Alleged $2.5 Billion China Smuggling Scheme",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/cash-bribes-restricted-nvidia-chips-061321451.html?.tsrc=rss",
     "source": "Yahoo Finance",
-    "published": "Wed, 30 Dec 2026 22:03:55 +0000",
-    "titleEs": "La apuesta en fichas de OpenAI podría cambiar su historia de IPO"
+    "published": "Thu, 31 Dec 2026 06:13:21 +0000",
+    "titleEs": "Efectivo, sobornos y chips Nvidia restringidos: la demanda por supermicro levanta la tapa sobre un presunto plan de contrabando de 2.500 millones de dólares en China"
    },
    {
-    "title": "S&P 500, Nasdaq Drop For Third Session Amid Broader Tech Weakness, While Fed Minutes Reveal Lingering Inflation —  ANT, UBER, INTC, NVDA, SPCX In Focus",
-    "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-drop-for-third-session-amid-broader-tech-weakness-while-fed-minutes-reveal-lingering-inflation-ant-uber-intc-nvda-spcx-in-focus/cNdzimRRaXP?.tsrc=rss",
+    "title": "Michael Burry sends a strong signal to Nvidia stock investors",
+    "url": "https://www.thestreet.com/investing/stocks/michael-burry-nvidia-stock-investors-message?.tsrc=rss",
     "source": "Yahoo Finance",
-    "published": "Wed, 30 Dec 2026 23:51:20 +0000",
-    "titleEs": "S&P 500 y Nasdaq caen por tercera sesión en medio de una debilidad tecnológica más amplia, mientras que las actas de la Fed revelan una inflación persistente: ANT, UBER, INTC, NVDA, SPCX en foco"
+    "published": "Thu, 31 Dec 2026 06:07:00 +0000",
+    "titleEs": "Michael Burry envía una fuerte señal a los inversores en acciones de Nvidia"
    },
    {
-    "title": "Google Could Match Nvidia's AI Chip Production in 2027",
-    "url": "https://finance.yahoo.com/technology/ai/articles/google-could-match-nvidias-ai-231510180.html?.tsrc=rss",
+    "title": "IREN Co-CEO Touts Microsoft, Nvidia Wins As Bitcoin Mining Era Winds Down — So Why Are Investors Still Worried?",
+    "url": "https://stocktwits.com/news-articles/markets/equity/iren-ceo-touts-microsoft-nvidia-wins-bitcoin-mining-era-winds-down-investors-worried/cN3GwOMRaXj?.tsrc=rss",
     "source": "Yahoo Finance",
-    "published": "Wed, 30 Dec 2026 23:15:10 +0000",
-    "titleEs": "Google podría igualar la producción de chips AI de Nvidia en 2027"
+    "published": "Thu, 31 Dec 2026 05:29:48 +0000",
+    "titleEs": "El codirector ejecutivo de IREN promociona a Microsoft y Nvidia gana a medida que la era de la minería de Bitcoin llega a su fin. Entonces, ¿por qué siguen preocupados los inversores?"
    },
    {
-    "title": "Nvidia, Microsoft and Alphabet Just Got Major Vote of Confidence From Options Traders",
-    "url": "https://finance.yahoo.com/markets/options/articles/nvidia-microsoft-alphabet-just-got-231325292.html?.tsrc=rss",
+    "title": "AMD Could Steal The Spotlight From Nvidia And Intel In 2027, Says SemiAnalysis — Sees AI’s ‘Most Underappreciated’ Trade Taking Off",
+    "url": "https://stocktwits.com/news-articles/markets/equity/amd-steal-spotlight-nvidia-intel-2027-semianalysis-ai-most-underappreciated-trade-taking-off/cN3GHcuRaXK?.tsrc=rss",
     "source": "Yahoo Finance",
-    "published": "Wed, 30 Dec 2026 23:13:25 +0000",
-    "titleEs": "Nvidia, Microsoft y Alphabet acaban de obtener un importante voto de confianza de los operadores de opciones"
+    "published": "Thu, 31 Dec 2026 04:43:31 +0000",
+    "titleEs": "AMD podría arrebatarle el protagonismo a Nvidia e Intel en 2027, dice SemiAnalysis: ve despegar el comercio \"más subestimado\" de la IA"
    }
   ],
   "META": [
+   {
+    "title": "Google to Appeal as California’s Crackdown on Addictive Social Media Features Clears Legal Hurdle: Report (UPDATED)",
+    "url": "https://finance.yahoo.com/media-advertising/articles/google-appeal-california-crackdown-addictive-041834230.html?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "published": "Thu, 31 Dec 2026 04:18:34 +0000",
+    "titleEs": "Google apelará mientras la represión de California contra las funciones adictivas de las redes sociales supera el obstáculo legal: informe (ACTUALIZADO)"
+   },
+   {
+    "title": "Why AI hardware wins or loses before customers ever use it",
+    "url": "https://www.thestreet.com/technology/ai-hardware-chip-verification-validation-critical-before-customers-ever-use-it?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "published": "Thu, 31 Dec 2026 02:03:00 +0000",
+    "titleEs": "Por qué el hardware de IA gana o pierde antes de que los clientes lo utilicen"
+   },
    {
     "title": "US Stocks Fall For Third Day as Tech Drops on Mounting AI Worry",
     "url": "https://finance.yahoo.com/video/us-stocks-fall-third-day-212436391.html?.tsrc=rss",
@@ -5071,60 +5085,53 @@
     "source": "Yahoo Finance",
     "published": "Wed, 30 Dec 2026 18:54:43 +0000",
     "titleEs": "El desarrollo de la IA es “un problema crediticio, no el problema subyacente de las tasas”. Los titulares de Oracle y Meta deberían vigilar los diferenciales"
-   },
-   {
-    "title": "European Equities Higher in Wednesday Trading; Stellantis Sells StarPlus Energy Stake to Samsung SDI",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/european-equities-higher-wednesday-trading-170208256.html?.tsrc=rss",
-    "source": "Yahoo Finance",
-    "published": "Wed, 30 Dec 2026 17:02:08 +0000",
-    "titleEs": "Las acciones europeas suben en las operaciones del miércoles; Stellantis vende participación en StarPlus Energy a Samsung SDI"
-   },
-   {
-    "title": "Snap To Pay $350M, Launch In-App Protections In Teen Addiction Settlement",
-    "url": "https://www.mediapost.com/publications/article/420406/snap-to-pay-350m-launch-in-app-protections-in-te.html?.tsrc=rss",
-    "source": "Yahoo Finance",
-    "published": "Wed, 30 Dec 2026 18:11:35 +0000",
-    "titleEs": "Snap pagará 350 millones de dólares y lanzará protecciones en la aplicación en un acuerdo sobre adicción a adolescentes"
    }
   ],
   "MSFT": [
+   {
+    "title": "IREN Co-CEO Touts Microsoft, Nvidia Wins As Bitcoin Mining Era Winds Down — So Why Are Investors Still Worried?",
+    "url": "https://stocktwits.com/news-articles/markets/equity/iren-ceo-touts-microsoft-nvidia-wins-bitcoin-mining-era-winds-down-investors-worried/cN3GwOMRaXj?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "published": "Thu, 31 Dec 2026 05:29:48 +0000",
+    "titleEs": "El codirector ejecutivo de IREN promociona a Microsoft y Nvidia gana a medida que la era de la minería de Bitcoin llega a su fin. Entonces, ¿por qué siguen preocupados los inversores?"
+   },
+   {
+    "title": "Dan Ives Says MSFT Could Be A $700 Stock Despite A Rough 2026 — Calls It ‘Probably The Most Underestimated’ Large Cap",
+    "url": "https://stocktwits.com/news-articles/markets/equity/dan-ives-msft-700-stock-rough-2026-probably-most-underestimated-large-cap/cN3GuI2RaXg?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "published": "Thu, 31 Dec 2026 04:09:37 +0000",
+    "titleEs": "Dan Ives dice que MSFT podría ser una acción de $ 700 a pesar de un difícil 2026; la llama \"probablemente la gran capitalización más subestimada\""
+   },
+   {
+    "title": "Why AI hardware wins or loses before customers ever use it",
+    "url": "https://www.thestreet.com/technology/ai-hardware-chip-verification-validation-critical-before-customers-ever-use-it?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "published": "Thu, 31 Dec 2026 02:03:00 +0000",
+    "titleEs": "Por qué el hardware de IA gana o pierde antes de que los clientes lo utilicen"
+   },
+   {
+    "title": "What Is Microsoft (MSFT) Signaling With Mustafa Suleyman’s 15 AI Predictions?",
+    "url": "https://finance.yahoo.com/technology/ai/articles/microsoft-msft-signaling-mustafa-suleyman-010955633.html?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "published": "Thu, 31 Dec 2026 01:09:55 +0000",
+    "titleEs": "¿Qué está indicando Microsoft (MSFT) con las 15 predicciones de inteligencia artificial de Mustafa Suleyman?"
+   },
    {
     "title": "Microsoft Stock Lagged in 2026. Is 2027 the Year It Catches Up?",
     "url": "https://www.fool.com/investing/2026/12/30/microsoft-stock-lagged-in-2026-is-2027-the-year-it-catches-up/?.tsrc=rss",
     "source": "Yahoo Finance",
     "published": "Wed, 30 Dec 2026 23:20:02 +0000",
     "titleEs": "Las acciones de Microsoft se quedaron rezagadas en 2026. ¿Será 2027 el año en que se ponga al día?"
-   },
-   {
-    "title": "Nvidia, Microsoft and Alphabet Just Got Major Vote of Confidence From Options Traders",
-    "url": "https://finance.yahoo.com/markets/options/articles/nvidia-microsoft-alphabet-just-got-231325292.html?.tsrc=rss",
-    "source": "Yahoo Finance",
-    "published": "Wed, 30 Dec 2026 23:13:25 +0000",
-    "titleEs": "Nvidia, Microsoft y Alphabet acaban de obtener un importante voto de confianza de los operadores de opciones"
-   },
-   {
-    "title": "Microsoft’s AI Monetization Push Is Gaining Momentum. Hedge Funds Are Taking Notice",
-    "url": "https://finance.yahoo.com/technology/ai/articles/microsoft-ai-monetization-push-gaining-202211339.html?.tsrc=rss",
-    "source": "Yahoo Finance",
-    "published": "Wed, 30 Dec 2026 20:22:11 +0000",
-    "titleEs": "El impulso de monetización de la IA de Microsoft está ganando impulso. Los fondos de cobertura se están dando cuenta"
-   },
-   {
-    "title": "Don’t wait: Buy these stocks before a 10–15% rally",
-    "url": "https://www.thestreet.com/video/dont-wait-buy-these-stocks-before-a-10-15-rally?.tsrc=rss",
-    "source": "Yahoo Finance",
-    "published": "Wed, 30 Dec 2026 19:41:19 +0000",
-    "titleEs": "No espere: compre estas acciones antes de un repunte del 10 al 15 %"
-   },
-   {
-    "title": "Microsoft Could Cut 111,500 Jobs By 2028. History Says It Won't",
-    "url": "https://www.trefis.com/stock/msft/articles/631650/microsoft-could-cut-111-500-jobs-by-2028-history-says-it-won-t/2026-12-30?.tsrc=rss",
-    "source": "Yahoo Finance",
-    "published": "Wed, 30 Dec 2026 16:35:15 +0000",
-    "titleEs": "Microsoft podría eliminar 111.500 puestos de trabajo para 2028. La historia dice que no lo hará"
    }
   ],
   "ADBE": [
+   {
+    "title": "The Zacks Analyst Blog Highlights Sanmina, Taiwan, Adobe and Applied Materials",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-sanmina-064500557.html?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "published": "Thu, 31 Dec 2026 06:45:00 +0000",
+    "titleEs": "El blog de analistas de Zacks destaca Sanmina, Taiwán, Adobe y Applied Materials"
+   },
    {
     "title": "Does Adobe (ADBE) Trade At A Discount After Its AI Push?",
     "url": "https://finance.yahoo.com/markets/stocks/articles/does-adobe-adbe-trade-discount-160710058.html?.tsrc=rss",
@@ -5152,13 +5159,6 @@
     "source": "Yahoo Finance",
     "published": "Tue, 29 Dec 2026 12:47:26 +0000",
     "titleEs": "Adobe Stock tiene una segunda oportunidad de recuperar Wall Street"
-   },
-   {
-    "title": "Adobe Is “Losing Users and Pricing Flexibility” to AI Copies, per Steve Eisman. Is There a Floor Under the Stock?",
-    "url": "https://www.tikr.com/blog/adobe-is-losing-users-and-pricing-flexibility-to-ai-copies-per-steve-eisman-is-there-a-floor-under-the-stock?ref=yahoofinance&amp;tlnk=yf-261229-x42x2xjp&amp;.tsrc=rss",
-    "source": "Yahoo Finance",
-    "published": "Tue, 29 Dec 2026 10:17:20 +0000",
-    "titleEs": "Adobe está \"perdiendo usuarios y flexibilidad de precios\" debido a las copias de IA, según Steve Eisman. ¿Hay un piso debajo de las acciones?"
    }
   ],
   "MU": [
@@ -5170,32 +5170,32 @@
     "titleEs": "Los costos de la memoria de Apple están aumentando: ¿por qué es una advertencia para Micron y Samsung?"
    },
    {
+    "title": "MU, SKHY, SNDK In Focus As TrendForce Says Soaring Memory Costs Dent Gadget Sales — Flags January 2027 Demand Risks",
+    "url": "https://stocktwits.com/news-articles/markets/equity/mu-skhy-sndk-trendforce-soaring-memory-costs-dent-gadget-sales-january-2027-demand-risks/cN3GtgPRaXX?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "published": "Thu, 31 Dec 2026 03:39:32 +0000",
+    "titleEs": "MU, SKHY y SNDK en el foco mientras TrendForce dice que los crecientes costos de la memoria afectan las ventas de dispositivos: señala los riesgos de demanda de enero de 2027"
+   },
+   {
+    "title": "Micron Stock And Other AI Chip Names Outside China Investors Should Watch",
+    "url": "https://finance.yahoo.com/technology/ai/articles/micron-stock-other-ai-chip-031328676.html?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "published": "Thu, 31 Dec 2026 03:13:28 +0000",
+    "titleEs": "Las acciones de Micron y otros nombres de chips de IA fuera de China deben estar atentos a los inversores"
+   },
+   {
+    "title": "Chamath Palihapitiya Crowns Micron, Samsung And SK Hynix 2026’s Big Winners — Says MU CEO Made Investors Nearly $600B",
+    "url": "https://stocktwits.com/news-articles/markets/equity/chamath-palihapitiya-micron-samsung-sk-hynix-2026-winners-mu-ceo-investors-600b/cN3GAWxRaXI?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "published": "Thu, 31 Dec 2026 02:25:12 +0000",
+    "titleEs": "Chamath Palihapitiya corona a Micron, Samsung y SK Hynix 2026 como los grandes ganadores: dice que el director ejecutivo de MU hizo que los inversores ganaran casi 600 mil millones de dólares"
+   },
+   {
     "title": "Micron stock has a 2027 pricing problem",
     "url": "https://www.thestreet.com/investing/stocks/micron-stock-2027-pricing-problem-trendforce?.tsrc=rss",
     "source": "Yahoo Finance",
     "published": "Wed, 30 Dec 2026 22:33:00 +0000",
     "titleEs": "Las acciones de Micron tienen un problema de precios en 2027"
-   },
-   {
-    "title": "TrendForce Sees DRAM Prices Rising Up to 8%. What It Means for Micron Stock",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/trendforce-sees-dram-prices-rising-220836412.html?.tsrc=rss",
-    "source": "Yahoo Finance",
-    "published": "Wed, 30 Dec 2026 22:08:36 +0000",
-    "titleEs": "TrendForce prevé que los precios de las DRAM aumentarán hasta un 8%. Qué significa para las acciones de micrones"
-   },
-   {
-    "title": "Micron Is Up 150% in 2026, and Its CEO Doesn’t “See When Supply Catches Up.” Take Profits, or Buy More?",
-    "url": "https://www.tikr.com/blog/micron-is-up-150-in-2026-and-its-ceo-doesnt-see-when-supply-catches-up-take-profits-or-buy-more?ref=yahoofinance&amp;tlnk=yf-261230-p7qjrxjq&amp;.tsrc=rss",
-    "source": "Yahoo Finance",
-    "published": "Wed, 30 Dec 2026 21:36:43 +0000",
-    "titleEs": "Micron aumentará un 150% en 2026 y su director ejecutivo no \"ve cuándo se pone al día la oferta\". ¿Obtener ganancias o comprar más?"
-   },
-   {
-    "title": "Even if Micron’s 2027 Profits “Go Down 50%,” It Would Still Out-Earn Broadcom. So Which One Is Mispriced?",
-    "url": "https://www.tikr.com/blog/even-if-microns-2027-profits-go-down-50-it-would-still-out-earn-broadcom-so-which-one-is-mispriced?ref=yahoofinance&amp;tlnk=yf-261230-6h56c9jq&amp;.tsrc=rss",
-    "source": "Yahoo Finance",
-    "published": "Wed, 30 Dec 2026 20:15:53 +0000",
-    "titleEs": "Incluso si las ganancias de Micron en 2027 “bajaran un 50%”, seguiría superando a Broadcom. Entonces, ¿cuál tiene un precio incorrecto?"
    }
   ],
   "PANW": [
@@ -5385,6 +5385,13 @@
   ],
   "IBIT": [
    {
+    "title": "The Zacks Analyst Blog Highlights IBIT, FBTC,BTC and MSBT",
+    "url": "https://finance.yahoo.com/markets/crypto/articles/zacks-analyst-blog-highlights-ibit-063700608.html?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "published": "Thu, 31 Dec 2026 06:37:00 +0000",
+    "titleEs": "El blog de analistas de Zacks destaca IBIT, FBTC, BTC y MSBT"
+   },
+   {
     "title": "BlackRock Canada Announces Final December Cash Distributions for iShares ETFs",
     "url": "https://canadianmarkets.news/blackrock-canada-announces-final-december-cash-distributions-for-ishares-etfs/?.tsrc=rss",
     "source": "Yahoo Finance",
@@ -5411,13 +5418,6 @@
     "source": "Yahoo Finance",
     "published": "Tue, 22 Dec 2026 11:10:17 +0000",
     "titleEs": "El IBIT está a la mitad. Bitcoin generalmente cayó más primero"
-   },
-   {
-    "title": "$100,000 In Bitcoin Fund GBTC Costs $1,250 A Year Extra. Leaving May Now Be Free Of Tax",
-    "url": "https://www.trefis.com/stock/gbtc/articles/639486/100-000-in-bitcoin-fund-gbtc-costs-1-250-a-year-extra-leaving-may-now-be-free-of-tax/2026-12-29?.tsrc=rss",
-    "source": "Yahoo Finance",
-    "published": "Tue, 29 Dec 2026 12:05:41 +0000",
-    "titleEs": "$ 100 000 en el fondo Bitcoin GBTC cuestan $ 1250 adicionales al año. Salir ahora puede estar libre de impuestos"
    }
   ],
   "NU": [
@@ -5866,42 +5866,49 @@
   ],
   "GOOGL": [
    {
-    "title": "Cisco Systems (CSCO) Sees Fresh Cybersecurity Demand From AI Security Concerns",
-    "url": "https://finance.yahoo.com/technology/ai/articles/cisco-systems-csco-sees-fresh-000931989.html?.tsrc=rss",
+    "title": "Should You Sell Alphabet Stock After an Attacker Copied Code From 2 Gemini Models?",
+    "url": "https://www.fool.com/investing/2026/12/30/should-you-sell-alphabet-stock-after-an-attacker-copied-code-from-2-gemini-models/?.tsrc=rss",
     "source": "Yahoo Finance",
-    "published": "Thu, 31 Dec 2026 00:09:31 +0000",
-    "titleEs": "Cisco Systems (CSCO) ve una nueva demanda de ciberseguridad debido a las preocupaciones sobre la seguridad de la IA"
+    "published": "Thu, 31 Dec 2026 04:28:02 +0000",
+    "titleEs": "¿Debería vender acciones de Alphabet después de que un atacante copiara el código de dos modelos Gemini?"
    },
    {
-    "title": "S&P 500, Nasdaq Drop For Third Session Amid Broader Tech Weakness, While Fed Minutes Reveal Lingering Inflation —  ANT, UBER, INTC, NVDA, SPCX In Focus",
-    "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-drop-for-third-session-amid-broader-tech-weakness-while-fed-minutes-reveal-lingering-inflation-ant-uber-intc-nvda-spcx-in-focus/cNdzimRRaXP?.tsrc=rss",
+    "title": "Google to Appeal as California’s Crackdown on Addictive Social Media Features Clears Legal Hurdle: Report (UPDATED)",
+    "url": "https://finance.yahoo.com/media-advertising/articles/google-appeal-california-crackdown-addictive-041834230.html?.tsrc=rss",
     "source": "Yahoo Finance",
-    "published": "Wed, 30 Dec 2026 23:51:20 +0000",
-    "titleEs": "S&P 500 y Nasdaq caen por tercera sesión en medio de una debilidad tecnológica más amplia, mientras que las actas de la Fed revelan una inflación persistente: ANT, UBER, INTC, NVDA, SPCX en foco"
+    "published": "Thu, 31 Dec 2026 04:18:34 +0000",
+    "titleEs": "Google apelará mientras la represión de California contra las funciones adictivas de las redes sociales supera el obstáculo legal: informe (ACTUALIZADO)"
    },
    {
-    "title": "Rubrik stock hits record high, leaving bullish Wall Street analysts behind",
-    "url": "https://www.thestreet.com/investing/stocks/rubrik-stock-hits-record-high-leaving-bullish-wall-street-analysts-behind?.tsrc=rss",
+    "title": "Gen Digital (GEN) Breaks New Ground With Shares at an All-Time High",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/gen-digital-gen-breaks-ground-040644184.html?.tsrc=rss",
     "source": "Yahoo Finance",
-    "published": "Wed, 30 Dec 2026 23:33:00 +0000",
-    "titleEs": "Las acciones de Rubrik alcanzan un máximo histórico, dejando atrás a los analistas alcistas de Wall Street"
+    "published": "Thu, 31 Dec 2026 04:06:44 +0000",
+    "titleEs": "Gen Digital (GEN) abre nuevos caminos con acciones en un máximo histórico"
    },
    {
-    "title": "Gemini Code Theft Triggers Cybersecurity Stock Rally: CRWD, OKTA, FTNT, PANW Longs Up Nearly $1B, Says S3 Partners",
-    "url": "https://stocktwits.com/news-articles/markets/equity/gemini-code-theft-triggers-cybersecurity-stock-rally-crwd-okta-ftnt-panw-longs-up-nearly-1-b-says-s3-partners/cNdzLMARaXc?.tsrc=rss",
+    "title": "Okta Inc. (OKTA) Just Surged to Fresh Records Ahead of 2027. Here’s What Lifted Sentiment",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/okta-inc-okta-just-surged-040423018.html?.tsrc=rss",
     "source": "Yahoo Finance",
-    "published": "Wed, 30 Dec 2026 23:22:50 +0000",
-    "titleEs": "El robo de códigos Gemini desencadena un repunte de las acciones de ciberseguridad: CRWD, OKTA, FTNT y PANW esperan casi mil millones de dólares, dicen los socios de S3"
+    "published": "Thu, 31 Dec 2026 04:04:23 +0000",
+    "titleEs": "Okta Inc. (OKTA) acaba de alcanzar nuevos récords antes de 2027. Esto es lo que levantó el sentimiento"
    },
    {
-    "title": "The Biggest Stock Market Losers of 2026 Could Be 2027's Winners. Here Are 3 to Watch.",
-    "url": "https://www.fool.com/investing/2026/12/30/the-biggest-stock-market-losers-of-2026-could-be-2027-s-winners-here-are-3-to-watch/?.tsrc=rss",
+    "title": "SentinelOne (S) Smashes Record Ahead of 2027",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/sentinelone-smashes-record-ahead-2027-035551782.html?.tsrc=rss",
     "source": "Yahoo Finance",
-    "published": "Wed, 30 Dec 2026 23:21:01 +0000",
-    "titleEs": "Los mayores perdedores del mercado de valores de 2026 podrían ser los ganadores de 2027. Aquí hay 3 para mirar."
+    "published": "Thu, 31 Dec 2026 03:55:51 +0000",
+    "titleEs": "SentinelOne (S) bate récord antes de 2027"
    }
   ],
   "V": [
+   {
+    "title": "Is Visa Stock a Buy, Sell, or Hold Within 1% of Its 52-Week High?",
+    "url": "https://www.fool.com/investing/2026/12/30/is-visa-stock-a-buy-sell-or-hold-within-5-of-its-52-week-high/?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "published": "Thu, 31 Dec 2026 03:20:02 +0000",
+    "titleEs": "¿Se pueden comprar, vender o mantener las acciones de Visa dentro del 1% de su máximo de 52 semanas?"
+   },
    {
     "title": "Metaplanet plans a Bitcoin rewards card weeks after dropping its 100,000 BTC target",
     "url": "https://www.coinspeaker.com/metaplanet-nudge-bitcoin-rewards-card/?.tsrc=rss",
@@ -5929,13 +5936,6 @@
     "source": "Yahoo Finance",
     "published": "Wed, 30 Dec 2026 21:08:27 +0000",
     "titleEs": "General Electric (GE) vuelve a estar en el centro de atención, pero ¿qué está atrayendo la atención?"
-   },
-   {
-    "title": "A $50 Billion Hedge Fund Has 30% of Its Stock Portfolio in GE Aerospace. It’s Climbed 14% Since Sept. 30",
-    "url": "https://www.tikr.com/blog/a-50-billion-hedge-fund-has-30-of-its-stock-portfolio-in-ge-aerospace-its-climbed-15-since-sept-30?ref=yahoofinance&amp;tlnk=yf-261230-cpc7c35c&amp;.tsrc=rss",
-    "source": "Yahoo Finance",
-    "published": "Wed, 30 Dec 2026 11:06:33 +0000",
-    "titleEs": "Un fondo de cobertura de 50 mil millones de dólares tiene el 30% de su cartera de acciones en GE Aerospace. Ha subido un 14% desde el 30 de septiembre"
    }
   ],
   "COST": [
@@ -5977,6 +5977,13 @@
   ],
   "JPM": [
    {
+    "title": "JPMorgan CEO Jamie Dimon warns ‘someone’s gonna get hurt’ as one debt triggers big risk for retirees",
+    "url": "https://www.thestreet.com/economy/jamie-dimon-warns-someones-gonna-get-hurt-as-ai-debt-hits-your-retirement-fund?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "published": "Thu, 31 Dec 2026 03:03:00 +0000",
+    "titleEs": "El director ejecutivo de JPMorgan, Jamie Dimon, advierte que \"alguien saldrá lastimado\" ya que una deuda genera un gran riesgo para los jubilados"
+   },
+   {
     "title": "SI-BONE To Present at J.P. Morgan 45th Annual Healthcare Conference on January 13, 2027",
     "url": "https://finance.yahoo.com/healthcare/articles/si-bone-present-j-p-210900026.html?.tsrc=rss",
     "source": "Yahoo Finance",
@@ -6003,13 +6010,6 @@
     "source": "Yahoo Finance",
     "published": "Wed, 30 Dec 2026 21:05:00 +0000",
     "titleEs": "CONMED Corporation participará en la conferencia de atención médica de J.P. Morgan"
-   },
-   {
-    "title": "Heartflow to Participate in the 45th Annual J.P. Morgan Healthcare Conference",
-    "url": "https://finance.yahoo.com/healthcare/articles/heartflow-participate-45th-annual-j-210100793.html?.tsrc=rss",
-    "source": "Yahoo Finance",
-    "published": "Wed, 30 Dec 2026 21:01:00 +0000",
-    "titleEs": "Heartflow participará en la 45ª Conferencia Anual de Atención Médica de J.P. Morgan"
    }
   ],
   "ORCL": [
@@ -6021,35 +6021,42 @@
     "titleEs": "El cofundador de Hydra Host cree que es poco probable que el chip OpenAI Jalapeno afecte el liderazgo de Nvidia"
    },
    {
+    "title": "Why AI hardware wins or loses before customers ever use it",
+    "url": "https://www.thestreet.com/technology/ai-hardware-chip-verification-validation-critical-before-customers-ever-use-it?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "published": "Thu, 31 Dec 2026 02:03:00 +0000",
+    "titleEs": "Por qué el hardware de IA gana o pierde antes de que los clientes lo utilicen"
+   },
+   {
+    "title": "Should You Buy Broadcom Stock After It Reportedly Agreed to Lend Oracle Up to $15.7 Billion?",
+    "url": "https://www.fool.com/investing/2026/12/30/should-you-buy-broadcom-stock-after-it-reportedly-agreed-to-lend-oracle-up-to-usd15-7-billion/?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "published": "Thu, 31 Dec 2026 00:52:01 +0000",
+    "titleEs": "¿Debería comprar acciones de Broadcom después de que, según se informa, acordó prestarle a Oracle hasta 15.700 millones de dólares?"
+   },
+   {
+    "title": "5 things you probably didn’t know about Oracle co-founder Larry Ellison",
+    "url": "https://www.thestreet.com/personalities/little-known-facts-about-larry-ellison?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "published": "Thu, 31 Dec 2026 00:37:42 +0000",
+    "titleEs": "5 cosas que probablemente no sabías sobre el cofundador de Oracle, Larry Ellison"
+   },
+   {
     "title": "Oracle Could Borrow $15.7 Billion at 5.5% for OpenAI's Chips",
     "url": "https://finance.yahoo.com/technology/ai/articles/oracle-could-borrow-15-7-220739716.html?.tsrc=rss",
     "source": "Yahoo Finance",
     "published": "Wed, 30 Dec 2026 22:07:39 +0000",
     "titleEs": "Oracle podría pedir prestado 15.700 millones de dólares al 5,5% para los chips de OpenAI"
-   },
-   {
-    "title": "Oracle Is “Done With the Capital Raising” for Four Years, per Jim Lebenthal. That Takes Away the Bears’ Favorite Argument",
-    "url": "https://www.tikr.com/blog/oracle-is-done-with-the-capital-raising-for-four-years-per-jim-lebenthal-that-takes-away-the-bears-favorite-argument?ref=yahoofinance&amp;tlnk=yf-261230-6f2g7x8m&amp;.tsrc=rss",
-    "source": "Yahoo Finance",
-    "published": "Wed, 30 Dec 2026 21:50:36 +0000",
-    "titleEs": "Oracle ha “terminado con la recaudación de capital” durante cuatro años, según Jim Lebenthal. Eso elimina el argumento favorito de los Bears"
-   },
-   {
-    "title": "Oracle Is Down 40% in 2026 While Palantir Is Up 28%: Which Is the Better Buy?",
-    "url": "https://www.tikr.com/blog/oracle-is-down-40-in-2026-while-palantir-is-up-28-which-is-the-better-buy?ref=yahoofinance&amp;tlnk=yf-261230-79g655w4&amp;.tsrc=rss",
-    "source": "Yahoo Finance",
-    "published": "Wed, 30 Dec 2026 20:20:40 +0000",
-    "titleEs": "Oracle ha bajado un 40% en 2026, mientras que Palantir ha subido un 28%: ¿cuál es la mejor compra?"
-   },
-   {
-    "title": "AI’s Build-Out Is “a Credit Problem, Not the Underlying Rate Problem.” Oracle and Meta Holders Should Watch Spreads",
-    "url": "https://www.tikr.com/blog/ais-build-out-is-a-credit-problem-not-the-underlying-rate-problem-oracle-and-meta-holders-should-watch-spreads?ref=yahoofinance&amp;tlnk=yf-261230-p8744586&amp;.tsrc=rss",
-    "source": "Yahoo Finance",
-    "published": "Wed, 30 Dec 2026 18:54:43 +0000",
-    "titleEs": "El desarrollo de la IA es “un problema crediticio, no el problema subyacente de las tasas”. Los titulares de Oracle y Meta deberían vigilar los diferenciales"
    }
   ],
   "PLTR": [
+   {
+    "title": "PLTR Stock Hits Record High As Beth Kindig Flags ‘Rare’ AI Growth — Analyst Sees Pentagon AI Business Doubling In 2027",
+    "url": "https://stocktwits.com/news-articles/markets/equity/pltr-stock-hits-record-high-as-beth-kindig-flags-rare-ai-growth-analyst-sees-pentagon-ai-business-doubling-in-2027/cN3GweeRaXS?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "published": "Thu, 31 Dec 2026 05:25:39 +0000",
+    "titleEs": "Las acciones de PLTR alcanzan un nivel récord mientras Beth Kindig señala un crecimiento de IA 'raro': un analista prevé que el negocio de IA del Pentágono se duplicará en 2027"
+   },
    {
     "title": "Palantir Stock Climbs to an Intraday All-Time High",
     "url": "https://finance.yahoo.com/markets/stocks/articles/palantir-stock-climbs-intraday-time-221558338.html?.tsrc=rss",
@@ -6077,16 +6084,23 @@
     "source": "Yahoo Finance",
     "published": "Wed, 30 Dec 2026 21:09:27 +0000",
     "titleEs": "Descubra por qué el argumento alcista para las acciones de Palantir podría cambiar tras el aumento de orientación"
-   },
-   {
-    "title": "Oracle Is Down 40% in 2026 While Palantir Is Up 28%: Which Is the Better Buy?",
-    "url": "https://www.tikr.com/blog/oracle-is-down-40-in-2026-while-palantir-is-up-28-which-is-the-better-buy?ref=yahoofinance&amp;tlnk=yf-261230-79g655w4&amp;.tsrc=rss",
-    "source": "Yahoo Finance",
-    "published": "Wed, 30 Dec 2026 20:20:40 +0000",
-    "titleEs": "Oracle ha bajado un 40% en 2026, mientras que Palantir ha subido un 28%: ¿cuál es la mejor compra?"
    }
   ],
   "AMD": [
+   {
+    "title": "AMD Could Steal The Spotlight From Nvidia And Intel In 2027, Says SemiAnalysis — Sees AI’s ‘Most Underappreciated’ Trade Taking Off",
+    "url": "https://stocktwits.com/news-articles/markets/equity/amd-steal-spotlight-nvidia-intel-2027-semianalysis-ai-most-underappreciated-trade-taking-off/cN3GHcuRaXK?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "published": "Thu, 31 Dec 2026 04:43:31 +0000",
+    "titleEs": "AMD podría arrebatarle el protagonismo a Nvidia e Intel en 2027, dice SemiAnalysis: ve despegar el comercio \"más subestimado\" de la IA"
+   },
+   {
+    "title": "Why AI hardware wins or loses before customers ever use it",
+    "url": "https://www.thestreet.com/technology/ai-hardware-chip-verification-validation-critical-before-customers-ever-use-it?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "published": "Thu, 31 Dec 2026 02:03:00 +0000",
+    "titleEs": "Por qué el hardware de IA gana o pierde antes de que los clientes lo utilicen"
+   },
    {
     "title": "Not Nvidia. Not AMD. This Is the AI Computing Stock I'm Eyeing in 2027.",
     "url": "https://www.fool.com/investing/2026/12/30/not-nvidia-not-amd-this-is-the-ai-computing-stock-i-m-eyeing-in-2027/?.tsrc=rss",
@@ -6107,36 +6121,15 @@
     "source": "Yahoo Finance",
     "published": "Wed, 30 Dec 2026 16:35:01 +0000",
     "titleEs": "Nvidia frente a AMD: mi predicción es que una inversión de $ 5000 en esta valdrá más para finales de 2027"
-   },
-   {
-    "title": "OpenAI Reportedly Weighs ‘Full Vertical Integration’ As AI Reshapes Silicon and Data Centers",
-    "url": "https://stocktwits.com/news-articles/markets/equity/open-ai-reportedly-weighs-full-vertical-integration-as-ai-reshapes-silicon-and-data-centers/cNdzLKLRaXT?.tsrc=rss",
-    "source": "Yahoo Finance",
-    "published": "Wed, 30 Dec 2026 23:09:28 +0000",
-    "titleEs": "Se informa que OpenAI sopesa la “integración vertical total” a medida que la IA remodela el silicio y los centros de datos"
-   },
-   {
-    "title": "‘We Now Have Over 1.2M Blackwells, of Which 1M Are GB300s, Operational,’ Says Elon Musk. NVIDIA Is Down 26% This Year. Here’s What It Means for a 62-Year-Old With $200,000 in NVIDIA",
-    "url": "https://247wallst.com/investing/2026/12/30/we-now-have-over-1-2m-blackwells-of-which-1m-are-gb300s-operational-says-elon-musk-nvidia-is-down-26-this-year-heres-what-it-means-for-a-62-year-old-with-200000-in-nvidia/?.tsrc=rss",
-    "source": "Yahoo Finance",
-    "published": "Wed, 30 Dec 2026 17:52:32 +0000",
-    "titleEs": "\"Ahora tenemos más de 1,2 millones de Blackwell, de los cuales 1 millón son GB300, operativos\", dice Elon Musk. NVIDIA ha bajado un 26% este año. Esto es lo que significa para una persona de 62 años con 200.000 dólares en NVIDIA"
    }
   ],
   "COIN": [
    {
-    "title": "Coinbase, Kraken single-stock perpetual futures temporarily blocked",
-    "url": "https://finance.yahoo.com/video/coinbase-kraken-single-stock-perpetual-futures-temporarily-blocked-145007962.html?.tsrc=rss",
+    "title": "Coinbase’s CEO Says SpaceX And Anthropic IPOs Were ‘Great For The Companies’ and ‘Not So Great For Average Investors Who Can Only Buy At IPO Prices’",
+    "url": "https://www.barchart.com/story/news/9483601/coinbases-ceo-says-spacex-and-anthropic-ipos-were-great-for-the-companies-and-not-so-great-for-average-investors-who-can-only-buy-at-ipo-prices?.tsrc=rss",
     "source": "Yahoo Finance",
-    "published": "Wed, 30 Dec 2026 14:50:07 +0000",
-    "titleEs": "Los futuros perpetuos de acciones únicas de Coinbase y Kraken están temporalmente bloqueados"
-   },
-   {
-    "title": "The Q-day threat became real this year. It might get even more real in 2027.",
-    "url": "https://finance.yahoo.com/technology/article/the-q-day-threat-became-real-this-year-it-might-get-even-more-real-in-2027-110000565.html?.tsrc=rss",
-    "source": "Yahoo Finance",
-    "published": "Wed, 30 Dec 2026 11:00:00 +0000",
-    "titleEs": "La amenaza del día Q se hizo real este año. Podría volverse aún más real en 2027."
+    "published": "Wed, 30 Dec 2026 19:24:42 +0000",
+    "titleEs": "El director ejecutivo de Coinbase dice que las IPO de SpaceX y Anthropic fueron \"excelentes para las empresas\" y \"no tan buenas para los inversores promedio que solo pueden comprar a precios de IPO\""
    },
    {
     "title": "TAO Token Drops After Coinbase, Upbit, Bithumb Suspend TAO Deposits, Withdrawals Following $36M Hack",
@@ -6158,6 +6151,13 @@
     "source": "Yahoo Finance",
     "published": "Wed, 30 Dec 2026 15:02:16 +0000",
     "titleEs": "Coinbase confirma el exploit Solana de 87,5 millones de dólares: los piratas informáticos comenzaron a probar el ataque hace 19 meses"
+   },
+   {
+    "title": "Coinbase, Kraken single-stock perpetual futures temporarily blocked",
+    "url": "https://finance.yahoo.com/video/coinbase-kraken-single-stock-perpetual-futures-temporarily-blocked-145007962.html?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "published": "Wed, 30 Dec 2026 14:50:07 +0000",
+    "titleEs": "Los futuros perpetuos de acciones únicas de Coinbase y Kraken están temporalmente bloqueados"
    }
   ]
  },
@@ -6220,6 +6220,20 @@
  "discovery_news": {
   "TSLA": [
    {
+    "title": "Jeff Bezos-backed Tesla rival gives buyers a July 2027 problem",
+    "url": "https://www.thestreet.com/automotive/jeff-bezos-backed-tesla-rival-gives-buyers-a-july-2027-problem?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "published": "Thu, 31 Dec 2026 04:33:00 +0000",
+    "titleEs": "El rival de Tesla respaldado por Jeff Bezos ofrece a los compradores un problema para julio de 2027"
+   },
+   {
+    "title": "Elon Musk’s Nvidia post misses a big 2027 stock warning",
+    "url": "https://www.thestreet.com/investing/stocks/elon-musk-nvidia-post-misses-2027-stock-warning?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "published": "Thu, 31 Dec 2026 00:37:00 +0000",
+    "titleEs": "La publicación de Elon Musk sobre Nvidia pasa por alto una gran advertencia sobre acciones de 2027"
+   },
+   {
     "title": "Longtime Tesla Skeptic Says Years Of Underperformance Are Fueling His Newfound Bull Case",
     "url": "https://stocktwits.com/news-articles/markets/equity/longtime-tesla-skeptic-says-years-of-underperformance-are-fueling-his-newfound-bull-case/cNdzikoRaX2?.tsrc=rss",
     "source": "Yahoo Finance",
@@ -6232,50 +6246,36 @@
     "source": "Yahoo Finance",
     "published": "Wed, 30 Dec 2026 23:36:28 +0000",
     "titleEs": "Mal momento para Tesla: su sonda de manija de puerta ahora cubre 3,7 millones de vehículos en 5 modelos"
-   },
-   {
-    "title": "The Biggest Stock Market Losers of 2026 Could Be 2027's Winners. Here Are 3 to Watch.",
-    "url": "https://www.fool.com/investing/2026/12/30/the-biggest-stock-market-losers-of-2026-could-be-2027-s-winners-here-are-3-to-watch/?.tsrc=rss",
-    "source": "Yahoo Finance",
-    "published": "Wed, 30 Dec 2026 23:21:01 +0000",
-    "titleEs": "Los mayores perdedores del mercado de valores de 2026 podrían ser los ganadores de 2027. Aquí hay 3 para mirar."
-   },
-   {
-    "title": "Cathie Wood's $3.3 Million Tesla Stock Sale Hides a Big Twist",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/cathie-woods-3-3-million-231249478.html?.tsrc=rss",
-    "source": "Yahoo Finance",
-    "published": "Wed, 30 Dec 2026 23:12:49 +0000",
-    "titleEs": "La venta de acciones de Tesla por 3,3 millones de dólares de Cathie Wood esconde un gran giro"
    }
   ],
   "AMZN": [
+   {
+    "title": "Citadel's Griffin maps AI to a bubble that turned $10,000 into millions",
+    "url": "https://www.thestreet.com/investing/ken-griffin-amazon-ai-bubble?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "published": "Thu, 31 Dec 2026 03:47:00 +0000",
+    "titleEs": "Griffin de Citadel asigna IA a una burbuja que convirtió 10.000 dólares en millones"
+   },
+   {
+    "title": "Why AI hardware wins or loses before customers ever use it",
+    "url": "https://www.thestreet.com/technology/ai-hardware-chip-verification-validation-critical-before-customers-ever-use-it?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "published": "Thu, 31 Dec 2026 02:03:00 +0000",
+    "titleEs": "Por qué el hardware de IA gana o pierde antes de que los clientes lo utilicen"
+   },
+   {
+    "title": "Amazon’s Instinct Deal Will Likely Have a Small Sales Impact, But It Offers Big Strategic Leverage",
+    "url": "https://www.barchart.com/story/news/9485171/amazons-instinct-deal-will-likely-have-a-small-sales-impact-but-it-offers-big-strategic-leverage?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "published": "Wed, 30 Dec 2026 21:48:07 +0000",
+    "titleEs": "El acuerdo Instinct de Amazon probablemente tendrá un pequeño impacto en las ventas, pero ofrece una gran influencia estratégica"
+   },
    {
     "title": "Goldman Sees Amazon’s AI Business at About $137 Billion in 2028, More Than All of AWS in 2025",
     "url": "https://www.tikr.com/blog/goldman-sees-amazons-ai-business-at-about-137-billion-in-2028-more-than-all-of-aws-in-2025?ref=yahoofinance&amp;tlnk=yf-261230-4mrrmq65&amp;.tsrc=rss",
     "source": "Yahoo Finance",
     "published": "Wed, 30 Dec 2026 21:19:59 +0000",
     "titleEs": "Goldman prevé que el negocio de inteligencia artificial de Amazon ascenderá a unos 137.000 millones de dólares en 2028, más que todo AWS en 2025"
-   },
-   {
-    "title": "I Own Alphabet and Amazon Stock. Do I Really Need to Own Anthropic, Too?",
-    "url": "https://www.fool.com/investing/2026/12/30/i-own-alphabet-and-amazon-stock-do-i-really-need-to-own-anthropic-too/?.tsrc=rss",
-    "source": "Yahoo Finance",
-    "published": "Wed, 30 Dec 2026 18:35:01 +0000",
-    "titleEs": "Soy dueño de acciones de Alphabet y Amazon. ¿Realmente necesito tener también Anthropic?"
-   },
-   {
-    "title": "Amazon and 4 Other Tech Giants Could Outspend the Rest of the S&P 500 and Still Disappoint Wall Street",
-    "url": "https://www.benzinga.com/markets/prediction-markets/26/12/64513545/big-tech-sp500-spending-2027?utm_source=yahooFinance&amp;utm_campaign=partner_feed&amp;utm_medium=referral&amp;.tsrc=rss",
-    "source": "Yahoo Finance",
-    "published": "Wed, 30 Dec 2026 18:23:19 +0000",
-    "titleEs": "Amazon y otros cuatro gigantes tecnológicos podrían gastar más que el resto del S&P 500 y seguir decepcionando a Wall Street"
-   },
-   {
-    "title": "Chinese electric cars. Would you buy?",
-    "url": "https://ca.finance.yahoo.com/video/chinese-electric-cars-buy-181235156.html?.tsrc=rss",
-    "source": "Yahoo Finance",
-    "published": "Wed, 30 Dec 2026 18:12:35 +0000",
-    "titleEs": "Coches eléctricos chinos. ¿Comprarías?"
    }
   ],
   "AAPL": [
@@ -6294,51 +6294,65 @@
     "titleEs": "Los costos de la memoria de Apple están aumentando: ¿por qué es una advertencia para Micron y Samsung?"
    },
    {
-    "title": "Wall Street's year-end momentum loss, Cyber risks afoot, Meta's AI Chief in hot water",
-    "url": "https://finance.yahoo.com/video/wall-streets-year-end-momentum-loss-cyber-risks-afoot-metas-ai-chief-in-hot-water-150510316.html?.tsrc=rss",
-    "source": "Yahoo Finance",
-    "published": "Wed, 30 Dec 2026 15:05:10 +0000",
-    "titleEs": "Pérdida de impulso de fin de año en Wall Street, riesgos cibernéticos en marcha, jefe de IA de Meta en problemas"
-   },
-   {
     "title": "Jim Cramer Has Been Picking Stocks for Decades but Says Your First $10,000 Belongs in an Index Fund",
     "url": "https://247wallst.com/investing/2026/12/30/jim-cramer-has-been-picking-stocks-for-decades-but-says-your-first-10000-belongs-in-an-index-fund/?.tsrc=rss",
     "source": "Yahoo Finance",
     "published": "Thu, 31 Dec 2026 00:07:19 +0000",
     "titleEs": "Jim Cramer ha estado seleccionando acciones durante décadas, pero dice que sus primeros $ 10,000 pertenecen a un fondo indexado"
+   },
+   {
+    "title": "Report: Apple Accepts Stunning 30% Samsung Memory Price Hike",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/report-apple-accepts-stunning-30-231131001.html?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "published": "Wed, 30 Dec 2026 23:11:31 +0000",
+    "titleEs": "Informe: Apple acepta un impresionante aumento del 30% en el precio de la memoria Samsung"
    }
   ],
   "GOOGL": [
    {
-    "title": "Cisco Systems (CSCO) Sees Fresh Cybersecurity Demand From AI Security Concerns",
-    "url": "https://finance.yahoo.com/technology/ai/articles/cisco-systems-csco-sees-fresh-000931989.html?.tsrc=rss",
+    "title": "Should You Sell Alphabet Stock After an Attacker Copied Code From 2 Gemini Models?",
+    "url": "https://www.fool.com/investing/2026/12/30/should-you-sell-alphabet-stock-after-an-attacker-copied-code-from-2-gemini-models/?.tsrc=rss",
     "source": "Yahoo Finance",
-    "published": "Thu, 31 Dec 2026 00:09:31 +0000",
-    "titleEs": "Cisco Systems (CSCO) ve una nueva demanda de ciberseguridad debido a las preocupaciones sobre la seguridad de la IA"
+    "published": "Thu, 31 Dec 2026 04:28:02 +0000",
+    "titleEs": "¿Debería vender acciones de Alphabet después de que un atacante copiara el código de dos modelos Gemini?"
    },
    {
-    "title": "S&P 500, Nasdaq Drop For Third Session Amid Broader Tech Weakness, While Fed Minutes Reveal Lingering Inflation —  ANT, UBER, INTC, NVDA, SPCX In Focus",
-    "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-drop-for-third-session-amid-broader-tech-weakness-while-fed-minutes-reveal-lingering-inflation-ant-uber-intc-nvda-spcx-in-focus/cNdzimRRaXP?.tsrc=rss",
+    "title": "Google to Appeal as California’s Crackdown on Addictive Social Media Features Clears Legal Hurdle: Report (UPDATED)",
+    "url": "https://finance.yahoo.com/media-advertising/articles/google-appeal-california-crackdown-addictive-041834230.html?.tsrc=rss",
     "source": "Yahoo Finance",
-    "published": "Wed, 30 Dec 2026 23:51:20 +0000",
-    "titleEs": "S&P 500 y Nasdaq caen por tercera sesión en medio de una debilidad tecnológica más amplia, mientras que las actas de la Fed revelan una inflación persistente: ANT, UBER, INTC, NVDA, SPCX en foco"
+    "published": "Thu, 31 Dec 2026 04:18:34 +0000",
+    "titleEs": "Google apelará mientras la represión de California contra las funciones adictivas de las redes sociales supera el obstáculo legal: informe (ACTUALIZADO)"
    },
    {
-    "title": "Rubrik stock hits record high, leaving bullish Wall Street analysts behind",
-    "url": "https://www.thestreet.com/investing/stocks/rubrik-stock-hits-record-high-leaving-bullish-wall-street-analysts-behind?.tsrc=rss",
+    "title": "Gen Digital (GEN) Breaks New Ground With Shares at an All-Time High",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/gen-digital-gen-breaks-ground-040644184.html?.tsrc=rss",
     "source": "Yahoo Finance",
-    "published": "Wed, 30 Dec 2026 23:33:00 +0000",
-    "titleEs": "Las acciones de Rubrik alcanzan un máximo histórico, dejando atrás a los analistas alcistas de Wall Street"
+    "published": "Thu, 31 Dec 2026 04:06:44 +0000",
+    "titleEs": "Gen Digital (GEN) abre nuevos caminos con acciones en un máximo histórico"
    },
    {
-    "title": "Gemini Code Theft Triggers Cybersecurity Stock Rally: CRWD, OKTA, FTNT, PANW Longs Up Nearly $1B, Says S3 Partners",
-    "url": "https://stocktwits.com/news-articles/markets/equity/gemini-code-theft-triggers-cybersecurity-stock-rally-crwd-okta-ftnt-panw-longs-up-nearly-1-b-says-s3-partners/cNdzLMARaXc?.tsrc=rss",
+    "title": "Okta Inc. (OKTA) Just Surged to Fresh Records Ahead of 2027. Here’s What Lifted Sentiment",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/okta-inc-okta-just-surged-040423018.html?.tsrc=rss",
     "source": "Yahoo Finance",
-    "published": "Wed, 30 Dec 2026 23:22:50 +0000",
-    "titleEs": "El robo de códigos Gemini desencadena un repunte de las acciones de ciberseguridad: CRWD, OKTA, FTNT y PANW esperan casi mil millones de dólares, dicen los socios de S3"
+    "published": "Thu, 31 Dec 2026 04:04:23 +0000",
+    "titleEs": "Okta Inc. (OKTA) acaba de alcanzar nuevos récords antes de 2027. Esto es lo que levantó el sentimiento"
    }
   ],
   "AMD": [
+   {
+    "title": "AMD Could Steal The Spotlight From Nvidia And Intel In 2027, Says SemiAnalysis — Sees AI’s ‘Most Underappreciated’ Trade Taking Off",
+    "url": "https://stocktwits.com/news-articles/markets/equity/amd-steal-spotlight-nvidia-intel-2027-semianalysis-ai-most-underappreciated-trade-taking-off/cN3GHcuRaXK?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "published": "Thu, 31 Dec 2026 04:43:31 +0000",
+    "titleEs": "AMD podría arrebatarle el protagonismo a Nvidia e Intel en 2027, dice SemiAnalysis: ve despegar el comercio \"más subestimado\" de la IA"
+   },
+   {
+    "title": "Why AI hardware wins or loses before customers ever use it",
+    "url": "https://www.thestreet.com/technology/ai-hardware-chip-verification-validation-critical-before-customers-ever-use-it?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "published": "Thu, 31 Dec 2026 02:03:00 +0000",
+    "titleEs": "Por qué el hardware de IA gana o pierde antes de que los clientes lo utilicen"
+   },
    {
     "title": "Not Nvidia. Not AMD. This Is the AI Computing Stock I'm Eyeing in 2027.",
     "url": "https://www.fool.com/investing/2026/12/30/not-nvidia-not-amd-this-is-the-ai-computing-stock-i-m-eyeing-in-2027/?.tsrc=rss",
@@ -6352,20 +6366,6 @@
     "source": "Yahoo Finance",
     "published": "Wed, 30 Dec 2026 19:42:00 +0000",
     "titleEs": "Las acciones de AMD han superado a las de Nvidia este año. ¿Podrá aplastar a su rival una vez más en 2027?"
-   },
-   {
-    "title": "Nvidia vs. AMD: My Prediction Is That a $5,000 Investment in This One Will Be Worth More by Year-End 2027",
-    "url": "https://www.fool.com/investing/2026/12/30/nvidia-vs-amd-my-prediction-is-that-a-usd5-000-investment-in-this-stock-will-be-worth-more-by-year-end-2027/?.tsrc=rss",
-    "source": "Yahoo Finance",
-    "published": "Wed, 30 Dec 2026 16:35:01 +0000",
-    "titleEs": "Nvidia frente a AMD: mi predicción es que una inversión de $ 5000 en esta valdrá más para finales de 2027"
-   },
-   {
-    "title": "OpenAI Reportedly Weighs ‘Full Vertical Integration’ As AI Reshapes Silicon and Data Centers",
-    "url": "https://stocktwits.com/news-articles/markets/equity/open-ai-reportedly-weighs-full-vertical-integration-as-ai-reshapes-silicon-and-data-centers/cNdzLKLRaXT?.tsrc=rss",
-    "source": "Yahoo Finance",
-    "published": "Wed, 30 Dec 2026 23:09:28 +0000",
-    "titleEs": "Se informa que OpenAI sopesa la “integración vertical total” a medida que la IA remodela el silicio y los centros de datos"
    }
   ],
   "AVGO": [
@@ -6384,51 +6384,58 @@
     "titleEs": "La apuesta en fichas de OpenAI podría cambiar su historia de IPO"
    },
    {
-    "title": "Why Broadcom’s $15.7B AI Loan Deserves a Closer Look",
-    "url": "https://www.trefis.com/stock/avgo/articles/640270/broadcom-sells-ai-chips-faster-than-buyers-pay/2026-12-30?.tsrc=rss",
+    "title": "Broadcom vs. Dell Technologies: Which AI-Driven Stock Is a Better Buy for 2027?",
+    "url": "https://www.fool.com/coverage/better-buy/2026/12/30/broadcom-vs-dell-technologies-which-ai-driven-stock-is-a-better-buy-for-2027/?.tsrc=rss",
     "source": "Yahoo Finance",
-    "published": "Wed, 30 Dec 2026 21:33:00 +0000",
-    "titleEs": "Por qué el préstamo de IA de 15.700 millones de dólares de Broadcom merece una mirada más cercana"
+    "published": "Thu, 31 Dec 2026 01:20:03 +0000",
+    "titleEs": "Broadcom frente a Dell Technologies: ¿Qué acciones impulsadas por IA son una mejor compra para 2027?"
    },
    {
-    "title": "Not Nvidia. Not AMD. This Is the AI Computing Stock I'm Eyeing in 2027.",
-    "url": "https://www.fool.com/investing/2026/12/30/not-nvidia-not-amd-this-is-the-ai-computing-stock-i-m-eyeing-in-2027/?.tsrc=rss",
+    "title": "Should You Buy Broadcom Stock After It Reportedly Agreed to Lend Oracle Up to $15.7 Billion?",
+    "url": "https://www.fool.com/investing/2026/12/30/should-you-buy-broadcom-stock-after-it-reportedly-agreed-to-lend-oracle-up-to-usd15-7-billion/?.tsrc=rss",
     "source": "Yahoo Finance",
-    "published": "Wed, 30 Dec 2026 20:50:02 +0000",
-    "titleEs": "No Nvidia. No AMD. Este es el stock de informática con IA que estoy considerando en 2027."
+    "published": "Thu, 31 Dec 2026 00:52:01 +0000",
+    "titleEs": "¿Debería comprar acciones de Broadcom después de que, según se informa, acordó prestarle a Oracle hasta 15.700 millones de dólares?"
    }
   ],
   "SNOW": [
+   {
+    "title": "The Zacks Analyst Blog Highlights Snowflake, Howmet, United Parcel, BranchOut Food and Zeo",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-snowflake-064100646.html?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "published": "Thu, 31 Dec 2026 06:41:00 +0000",
+    "titleEs": "El blog de analistas de Zacks destaca Snowflake, Howmet, United Parcel, BranchOut Food y Zeo"
+   },
+   {
+    "title": "Missed Snowflake (SNOW)'s Run? What Holders Had To Believe",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/missed-snowflake-snow-run-holders-031242461.html?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "published": "Thu, 31 Dec 2026 03:12:42 +0000",
+    "titleEs": "¿Se perdió la carrera de Snowflake (SNOW)? Lo que los titulares tenían que creer"
+   },
+   {
+    "title": "Fastly vs. Snowflake: Which Tech Stock Is a Better Buy for 2027?",
+    "url": "https://www.fool.com/coverage/better-buy/2026/12/30/fastly-vs-snowflake-which-tech-stock-is-a-better-buy-for-2027/?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "published": "Thu, 31 Dec 2026 03:05:02 +0000",
+    "titleEs": "Fastly frente a Snowflake: ¿Qué acciones tecnológicas son una mejor compra para 2027?"
+   },
    {
     "title": "Top Stock Reports for Snowflake, Howmet & UPS",
     "url": "https://finance.yahoo.com/markets/stocks/articles/top-stock-reports-snowflake-howmet-205900857.html?.tsrc=rss",
     "source": "Yahoo Finance",
     "published": "Wed, 30 Dec 2026 20:59:00 +0000",
     "titleEs": "Informes de acciones principales para Snowflake, Howmet y UPS"
-   },
-   {
-    "title": "Snowflake Was Left for Dead. Now It’s Up 40% in 2026, and Our Model Sees 46% More",
-    "url": "https://247wallst.com/investing/2026/12/30/snowflake-was-left-for-dead-now-its-up-40-in-2026-and-our-model-sees-46-more/?.tsrc=rss",
-    "source": "Yahoo Finance",
-    "published": "Wed, 30 Dec 2026 16:33:03 +0000",
-    "titleEs": "El copo de nieve fue dado por muerto. Ahora aumentará un 40% en 2026 y nuestro modelo ve un 46% más"
-   },
-   {
-    "title": "Snowflake's Product Revenues Accelerate: Can It Outpace AVGO & ORCL?",
-    "url": "https://finance.yahoo.com/technology/articles/snowflakes-product-revenues-accelerate-outpace-141800128.html?.tsrc=rss",
-    "source": "Yahoo Finance",
-    "published": "Wed, 30 Dec 2026 14:18:00 +0000",
-    "titleEs": "Los ingresos por productos de Snowflake se aceleran: ¿pueden superar a AVGO y ORCL?"
-   },
-   {
-    "title": "Snowflake Is Up 40% in 2026. Its February Report Has to Show AI Isn’t Eating Its Margins",
-    "url": "https://www.tikr.com/blog/snowflake-is-up-40-in-2026-its-february-report-has-to-show-ai-isnt-eating-its-margins?ref=yahoofinance&amp;tlnk=yf-261230-jhc9j4m9&amp;.tsrc=rss",
-    "source": "Yahoo Finance",
-    "published": "Wed, 30 Dec 2026 06:48:41 +0000",
-    "titleEs": "Snowflake aumentará un 40% en 2026. Su informe de febrero debe mostrar que la IA no está consumiendo sus márgenes"
    }
   ],
   "PLTR": [
+   {
+    "title": "PLTR Stock Hits Record High As Beth Kindig Flags ‘Rare’ AI Growth — Analyst Sees Pentagon AI Business Doubling In 2027",
+    "url": "https://stocktwits.com/news-articles/markets/equity/pltr-stock-hits-record-high-as-beth-kindig-flags-rare-ai-growth-analyst-sees-pentagon-ai-business-doubling-in-2027/cN3GweeRaXS?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "published": "Thu, 31 Dec 2026 05:25:39 +0000",
+    "titleEs": "Las acciones de PLTR alcanzan un nivel récord mientras Beth Kindig señala un crecimiento de IA 'raro': un analista prevé que el negocio de IA del Pentágono se duplicará en 2027"
+   },
    {
     "title": "Palantir Stock Climbs to an Intraday All-Time High",
     "url": "https://finance.yahoo.com/markets/stocks/articles/palantir-stock-climbs-intraday-time-221558338.html?.tsrc=rss",
@@ -6449,29 +6456,15 @@
     "source": "Yahoo Finance",
     "published": "Wed, 30 Dec 2026 21:45:05 +0000",
     "titleEs": "Palantir Technologies Inc. (PLTR) gana a medida que cae el mercado: lo que debe saber"
-   },
-   {
-    "title": "Learn Why The Bull Case For Palantir Stock Could Change Following Guidance Raise",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/learn-why-bull-case-palantir-210927655.html?.tsrc=rss",
-    "source": "Yahoo Finance",
-    "published": "Wed, 30 Dec 2026 21:09:27 +0000",
-    "titleEs": "Descubra por qué el argumento alcista para las acciones de Palantir podría cambiar tras el aumento de orientación"
    }
   ],
   "COIN": [
    {
-    "title": "Coinbase, Kraken single-stock perpetual futures temporarily blocked",
-    "url": "https://finance.yahoo.com/video/coinbase-kraken-single-stock-perpetual-futures-temporarily-blocked-145007962.html?.tsrc=rss",
+    "title": "Coinbase’s CEO Says SpaceX And Anthropic IPOs Were ‘Great For The Companies’ and ‘Not So Great For Average Investors Who Can Only Buy At IPO Prices’",
+    "url": "https://www.barchart.com/story/news/9483601/coinbases-ceo-says-spacex-and-anthropic-ipos-were-great-for-the-companies-and-not-so-great-for-average-investors-who-can-only-buy-at-ipo-prices?.tsrc=rss",
     "source": "Yahoo Finance",
-    "published": "Wed, 30 Dec 2026 14:50:07 +0000",
-    "titleEs": "Los futuros perpetuos de acciones únicas de Coinbase y Kraken están temporalmente bloqueados"
-   },
-   {
-    "title": "The Q-day threat became real this year. It might get even more real in 2027.",
-    "url": "https://finance.yahoo.com/technology/article/the-q-day-threat-became-real-this-year-it-might-get-even-more-real-in-2027-110000565.html?.tsrc=rss",
-    "source": "Yahoo Finance",
-    "published": "Wed, 30 Dec 2026 11:00:00 +0000",
-    "titleEs": "La amenaza del día Q se hizo real este año. Podría volverse aún más real en 2027."
+    "published": "Wed, 30 Dec 2026 19:24:42 +0000",
+    "titleEs": "El director ejecutivo de Coinbase dice que las IPO de SpaceX y Anthropic fueron \"excelentes para las empresas\" y \"no tan buenas para los inversores promedio que solo pueden comprar a precios de IPO\""
    },
    {
     "title": "TAO Token Drops After Coinbase, Upbit, Bithumb Suspend TAO Deposits, Withdrawals Following $36M Hack",
@@ -6486,6 +6479,13 @@
     "source": "Yahoo Finance",
     "published": "Wed, 30 Dec 2026 16:18:00 +0000",
     "titleEs": "Una nueva investigación realizada por Coinbase Exec agrega $1 mil millones al alijo estimado de Satoshi Bitcoin"
+   },
+   {
+    "title": "Coinbase Confirms $87.5M Solana Exploit — Hackers Began Testing the Attack 19 Months Ago",
+    "url": "https://www.ccn.com/news/crypto/coinbase-87-million-solana-exploit-christmas-day-hack/?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "published": "Wed, 30 Dec 2026 15:02:16 +0000",
+    "titleEs": "Coinbase confirma el exploit Solana de 87,5 millones de dólares: los piratas informáticos comenzaron a probar el ataque hace 19 meses"
    }
   ],
   "ARM": [
@@ -6859,7 +6859,7 @@
     "rho": -0.27
    }
   ],
-  "actualizado": "2026-12-31T00:31:17.106Z",
+  "actualizado": "2026-12-31T08:01:01.739Z",
   "totalPosiciones": 18,
   "sinSerie": [
    "IOLDOLD",
@@ -6897,7 +6897,7 @@
     }
    ],
    "zona": "compra",
-   "actualizado": "2026-12-31T00:30:47.556Z"
+   "actualizado": "2026-12-31T08:00:35.686Z"
   },
   "META": {
    "precio": 705.19,
@@ -6917,7 +6917,7 @@
     }
    ],
    "zona": "neutral",
-   "actualizado": "2026-12-31T00:30:48.118Z"
+   "actualizado": "2026-12-31T08:00:36.275Z"
   },
   "MSFT": {
    "precio": 462.17,
@@ -6937,7 +6937,7 @@
     }
    ],
    "zona": "neutral",
-   "actualizado": "2026-12-31T00:30:48.697Z"
+   "actualizado": "2026-12-31T08:00:36.882Z"
   },
   "ADBE": {
    "precio": 201.79,
@@ -6965,7 +6965,7 @@
     }
    ],
    "zona": "compra",
-   "actualizado": "2026-12-31T00:30:49.288Z"
+   "actualizado": "2026-12-31T08:00:37.484Z"
   },
   "MU": {
    "precio": 698.22,
@@ -6993,7 +6993,7 @@
     }
    ],
    "zona": "neutral",
-   "actualizado": "2026-12-31T00:30:49.873Z"
+   "actualizado": "2026-12-31T08:00:38.107Z"
   },
   "PANW": {
    "precio": 522.92,
@@ -7025,7 +7025,7 @@
     }
    ],
    "zona": "venta",
-   "actualizado": "2026-12-31T00:30:50.425Z"
+   "actualizado": "2026-12-31T08:00:38.716Z"
   },
   "MELI": {
    "precio": 1465.02,
@@ -7053,7 +7053,7 @@
     }
    ],
    "zona": "compra",
-   "actualizado": "2026-12-31T00:30:50.984Z"
+   "actualizado": "2026-12-31T08:00:39.317Z"
   },
   "SPY": {
    "precio": 729.61,
@@ -7077,7 +7077,7 @@
     }
    ],
    "zona": "neutral",
-   "actualizado": "2026-12-31T00:30:51.597Z"
+   "actualizado": "2026-12-31T08:00:39.841Z"
   },
   "ACN": {
    "precio": 231.25,
@@ -7097,7 +7097,7 @@
     }
    ],
    "zona": "neutral",
-   "actualizado": "2026-12-31T00:30:57.832Z"
+   "actualizado": "2026-12-31T08:00:42.954Z"
   },
   "MCD": {
    "precio": 288.72,
@@ -7117,7 +7117,7 @@
     }
    ],
    "zona": "neutral",
-   "actualizado": "2026-12-31T00:30:58.415Z"
+   "actualizado": "2026-12-31T08:00:43.583Z"
   },
   "IBIT": {
    "precio": 27.3,
@@ -7145,7 +7145,7 @@
     }
    ],
    "zona": "compra",
-   "actualizado": "2026-12-31T00:30:58.964Z"
+   "actualizado": "2026-12-31T08:00:44.172Z"
   },
   "NU": {
    "precio": 12.81,
@@ -7173,7 +7173,7 @@
     }
    ],
    "zona": "compra",
-   "actualizado": "2026-12-31T00:30:59.516Z"
+   "actualizado": "2026-12-31T08:00:44.758Z"
   },
   "PAMP": {
    "precio": 71.28,
@@ -7197,7 +7197,7 @@
     }
    ],
    "zona": "neutral",
-   "actualizado": "2026-12-31T00:31:00.102Z"
+   "actualizado": "2026-12-31T08:00:45.348Z"
   },
   "VIST": {
    "precio": 51.64,
@@ -7225,7 +7225,7 @@
     }
    ],
    "zona": "compra",
-   "actualizado": "2026-12-31T00:31:00.659Z"
+   "actualizado": "2026-12-31T08:00:45.934Z"
   },
   "GGAL": {
    "precio": 31.48,
@@ -7253,7 +7253,7 @@
     }
    ],
    "zona": "compra",
-   "actualizado": "2026-12-31T00:31:01.226Z"
+   "actualizado": "2026-12-31T08:00:46.538Z"
   },
   "YPF": {
    "precio": 38.03,
@@ -7277,7 +7277,7 @@
     }
    ],
    "zona": "neutral",
-   "actualizado": "2026-12-31T00:31:01.794Z"
+   "actualizado": "2026-12-31T08:00:47.138Z"
   },
   "NFLX": {
    "precio": 62.28,
@@ -7305,7 +7305,7 @@
     }
    ],
    "zona": "compra",
-   "actualizado": "2026-12-31T00:31:05.911Z"
+   "actualizado": "2026-12-31T08:00:50.235Z"
   },
   "UBER": {
    "precio": 58.27,
@@ -7333,7 +7333,7 @@
     }
    ],
    "zona": "compra",
-   "actualizado": "2026-12-31T00:31:06.466Z"
+   "actualizado": "2026-12-31T08:00:50.825Z"
   },
   "VST": {
    "precio": 142.48,
@@ -7357,7 +7357,7 @@
     }
    ],
    "zona": "neutral",
-   "actualizado": "2026-12-31T00:31:07.029Z"
+   "actualizado": "2026-12-31T08:00:51.422Z"
   },
   "KO": {
    "precio": 94.11,
@@ -7377,7 +7377,7 @@
     }
    ],
    "zona": "neutral",
-   "actualizado": "2026-12-31T00:31:07.688Z"
+   "actualizado": "2026-12-31T08:00:52.049Z"
   },
   "JNJ": {
    "precio": 257.93,
@@ -7397,7 +7397,7 @@
     }
    ],
    "zona": "neutral",
-   "actualizado": "2026-12-31T00:31:08.285Z"
+   "actualizado": "2026-12-31T08:00:52.692Z"
   },
   "PG": {
    "precio": 173.85,
@@ -7421,7 +7421,7 @@
     }
    ],
    "zona": "venta",
-   "actualizado": "2026-12-31T00:31:08.878Z"
+   "actualizado": "2026-12-31T08:00:53.322Z"
   },
   "WMT": {
    "precio": 123.3,
@@ -7441,7 +7441,7 @@
     }
    ],
    "zona": "neutral",
-   "actualizado": "2026-12-31T00:31:09.464Z"
+   "actualizado": "2026-12-31T08:00:53.944Z"
   },
   "GOOGL": {
    "precio": 282.05,
@@ -7469,7 +7469,7 @@
     }
    ],
    "zona": "compra",
-   "actualizado": "2026-12-31T00:31:10.049Z"
+   "actualizado": "2026-12-31T08:00:54.530Z"
   },
   "V": {
    "precio": 443.11,
@@ -7493,7 +7493,7 @@
     }
    ],
    "zona": "venta",
-   "actualizado": "2026-12-31T00:31:13.121Z"
+   "actualizado": "2026-12-31T08:00:57.636Z"
   },
   "COST": {
    "precio": 1053.83,
@@ -7513,7 +7513,7 @@
     }
    ],
    "zona": "neutral",
-   "actualizado": "2026-12-31T00:31:13.690Z"
+   "actualizado": "2026-12-31T08:00:58.241Z"
   },
   "JPM": {
    "precio": 308.22,
@@ -7537,7 +7537,7 @@
     }
    ],
    "zona": "neutral",
-   "actualizado": "2026-12-31T00:31:14.340Z"
+   "actualizado": "2026-12-31T08:00:58.858Z"
   },
   "ORCL": {
    "precio": 113.42,
@@ -7569,7 +7569,7 @@
     }
    ],
    "zona": "compra",
-   "actualizado": "2026-12-31T00:31:14.899Z"
+   "actualizado": "2026-12-31T08:00:59.458Z"
   },
   "PLTR": {
    "precio": 212.92,
@@ -7601,7 +7601,7 @@
     }
    ],
    "zona": "venta",
-   "actualizado": "2026-12-31T00:31:15.455Z"
+   "actualizado": "2026-12-31T08:01:00.049Z"
   },
   "AMD": {
    "precio": 473.05,
@@ -7625,7 +7625,7 @@
     }
    ],
    "zona": "neutral",
-   "actualizado": "2026-12-31T00:31:16.050Z"
+   "actualizado": "2026-12-31T08:01:00.642Z"
   },
   "COIN": {
    "precio": 93.3,
@@ -7657,8 +7657,8 @@
     }
    ],
    "zona": "compra",
-   "actualizado": "2026-12-31T00:31:16.600Z"
+   "actualizado": "2026-12-31T08:01:01.235Z"
   }
  },
- "tecnicos_ts": "2026-12-31T00:31:17.106Z"
+ "tecnicos_ts": "2026-12-31T08:01:01.739Z"
 }
