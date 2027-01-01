@@ -1,5 +1,5 @@
 {
- "ts": "2027-01-01T01:56:55.817Z",
+ "ts": "2027-01-01T09:25:07.780Z",
  "avisadas": [
   "reb-Tecnologia e IA-2026-10",
   "justo-UBER-70",
@@ -116,7 +116,9 @@
   "mov-ACN-2026-12-18",
   "manual-2026-10-30-5",
   "tesis-ACN-atencion-crecimiento",
-  "manual-2026-10-30-6"
+  "manual-2026-10-30-6",
+  "reb-Nucleo-2027-01",
+  "reb-Tecnologia e IA-2027-01"
  ],
  "alertas": [
   {
@@ -157,13 +159,13 @@
   },
   {
    "tipo": "rebalanceo",
-   "clave": "reb-Nucleo-2026-12",
+   "clave": "reb-Nucleo-2027-01",
    "titulo": "Nucleo esta en 9.4% y tu objetivo es 20%",
    "texto": "Son 1.224.402 pesos de diferencia."
   },
   {
    "tipo": "rebalanceo",
-   "clave": "reb-Tecnologia e IA-2026-12",
+   "clave": "reb-Tecnologia e IA-2027-01",
    "titulo": "Tecnologia e IA esta en 48.0% y tu objetivo es 35%",
    "texto": "Son 1.497.495 pesos de diferencia."
   }
